@@ -90792,6 +90792,1241 @@ lumps|masses|growths
 pigmented lesions|discoloration
 `, "2026-12-01");
 
+/* ---- NEW STANDARD DAILY PROMPTS: MEDICINE (batch 2026-11-29, board-first) ---- */
+P("Name an autosomal recessive disease","science","",`
+cystic fibrosis|cf
+sickle cell disease|sickle cell anemia|hbss|sickle cell
+phenylketonuria|pku
+tay-sachs disease|tay sachs
+hemochromatosis|hereditary hemochromatosis|hfe hemochromatosis
+wilson disease|hepatolenticular degeneration|wilsons disease
+beta thalassemia|beta thalassemia major|cooley anemia|thalassemia major
+alpha thalassemia|hemoglobin h disease|hb barts hydrops
+spinal muscular atrophy|sma|werdnig-hoffmann disease
+friedreich ataxia|friedreichs ataxia
+congenital adrenal hyperplasia|cah|21-hydroxylase deficiency
+gaucher disease|gauchers disease
+niemann-pick disease|niemann pick
+krabbe disease|globoid cell leukodystrophy
+metachromatic leukodystrophy|mld|arylsulfatase a deficiency
+hurler syndrome|mps i|mucopolysaccharidosis type i
+galactosemia|classic galactosemia|galactose-1-phosphate uridyltransferase deficiency
+maple syrup urine disease|msud
+homocystinuria|cystathionine beta synthase deficiency
+alkaptonuria|ochronosis
+albinism|oculocutaneous albinism
+von gierke disease|gsd type i|glucose-6-phosphatase deficiency
+pompe disease|gsd type ii|acid maltase deficiency
+cori disease|gsd type iii|debranching enzyme deficiency
+mcardle disease|gsd type v|myophosphorylase deficiency
+andersen disease|gsd type iv|branching enzyme deficiency
+hers disease|gsd type vi|liver phosphorylase deficiency
+tarui disease|gsd type vii|phosphofructokinase deficiency
+medium-chain acyl-coa dehydrogenase deficiency|mcad deficiency|mcad
+carnitine deficiency|primary carnitine deficiency|carnitine transporter deficiency
+cpt ii deficiency|carnitine palmitoyltransferase ii deficiency
+cpt i deficiency|carnitine palmitoyltransferase i deficiency
+methylmalonic acidemia|methylmalonic aciduria
+propionic acidemia
+isovaleric acidemia
+cystinuria
+hartnup disease
+xeroderma pigmentosum|xp
+ataxia-telangiectasia|ataxia telangiectasia|louis-bar syndrome
+fanconi anemia
+bloom syndrome
+werner syndrome
+chediak-higashi syndrome|chediak higashi
+autosomal recessive chronic granulomatous disease|autosomal recessive cgd|p47phox deficiency
+leukocyte adhesion deficiency|lad
+adenosine deaminase deficiency|ada deficiency|ada-scid|ada scid
+kartagener syndrome|primary ciliary dyskinesia|immotile cilia syndrome
+autosomal recessive polycystic kidney disease|arpkd|infantile polycystic kidney disease
+gilbert syndrome
+crigler-najjar syndrome|crigler najjar
+dubin-johnson syndrome|dubin johnson
+rotor syndrome
+juvenile hemochromatosis
+familial mediterranean fever|fmf
+sandhoff disease
+i-cell disease|mucolipidosis ii|inclusion cell disease
+zellweger syndrome|cerebrohepatorenal syndrome
+refsum disease
+abetalipoproteinemia|bassen-kornzweig syndrome
+usher syndrome
+pendred syndrome
+jervell and lange-nielsen syndrome|jervell lange-nielsen
+bartter syndrome
+gitelman syndrome
+systemic pseudohypoaldosteronism type 1|recessive pseudohypoaldosteronism
+nephropathic cystinosis|cystinosis
+primary hyperoxaluria
+carbamoyl phosphate synthetase i deficiency|cps1 deficiency|cps i deficiency
+citrullinemia|argininosuccinate synthetase deficiency
+argininosuccinic aciduria|argininosuccinate lyase deficiency
+argininemia|arginase deficiency
+n-acetylglutamate synthase deficiency|nags deficiency
+tyrosinemia|hereditary tyrosinemia|fumarylacetoacetate hydrolase deficiency
+nonketotic hyperglycinemia|glycine encephalopathy
+biotinidase deficiency
+holocarboxylase synthetase deficiency
+hereditary fructose intolerance|aldolase b deficiency
+essential fructosuria|fructokinase deficiency
+galactokinase deficiency
+pyruvate kinase deficiency
+pyruvate carboxylase deficiency
+congenital hypothyroidism due to dyshormonogenesis|thyroid dyshormonogenesis
+5-alpha-reductase deficiency|5 alpha reductase deficiency
+11-beta-hydroxylase deficiency|11 beta hydroxylase deficiency
+17-alpha-hydroxylase deficiency|17 alpha hydroxylase deficiency
+3-beta-hydroxysteroid dehydrogenase deficiency|3 beta hsd deficiency
+aromatase deficiency
+congenital insensitivity to pain with anhidrosis|cipa|hereditary sensory and autonomic neuropathy type iv
+familial dysautonomia|riley-day syndrome
+ataxia with vitamin e deficiency
+smith-lemli-opitz syndrome|slos
+ellis-van creveld syndrome
+sanfilippo syndrome|mps iii
+morquio syndrome|mps iv
+maroteaux-lamy syndrome|mps vi
+sly syndrome|mps vii
+scheie syndrome|mps i s
+wolman disease|lysosomal acid lipase deficiency
+farber disease
+alpha-mannosidosis
+fucosidosis
+sialidosis
+galactosialidosis
+batten disease|neuronal ceroid lipofuscinosis
+canavan disease
+vanishing white matter disease
+aicardi-goutieres syndrome
+fukuyama walker-warburg syndrome
+glanzmann thrombasthenia
+bernard-soulier syndrome
+factor xi deficiency|hemophilia c
+factor xiii deficiency
+factor vii deficiency
+afibrinogenemia|congenital afibrinogenemia
+type 3 von willebrand disease|von willebrand disease type 3
+congenital erythropoietic porphyria|gunther disease
+shwachman-diamond syndrome
+kostmann syndrome
+familial hemophagocytic lymphohistiocytosis|familial hlh
+griscelli syndrome
+hermansky-pudlak syndrome
+omenn syndrome
+zap-70 deficiency
+mhc class ii deficiency|bare lymphocyte syndrome
+autoimmune polyendocrine syndrome type 1|aps-1|apeced
+dock8 deficiency|autosomal recessive hyper ige syndrome
+il-12 receptor deficiency|ifn-gamma receptor deficiency|mendelian susceptibility to mycobacterial disease
+complement deficiency|c2 deficiency|c3 deficiency
+autosomal recessive hypophosphatemic rickets
+vitamin d-dependent rickets|vitamin d dependent rickets|pseudovitamin d deficiency rickets
+infantile hypophosphatasia
+infantile malignant osteopetrosis|infantile osteopetrosis
+achromatopsia
+leber congenital amaurosis
+stargardt disease
+gyrate atrophy
+congenital nephrotic syndrome of the finnish type|finnish type nephrotic syndrome
+nephronophthisis
+bardet-biedl syndrome
+joubert syndrome
+meckel-gruber syndrome
+alstrom syndrome
+wolfram syndrome|didmoad
+lipoid congenital adrenal hyperplasia
+congenital lactase deficiency
+sucrase-isomaltase deficiency|congenital sucrase isomaltase deficiency
+acrodermatitis enteropathica
+congenital chloride diarrhea
+xanthinuria
+adenine phosphoribosyltransferase deficiency|aprt deficiency
+pseudocholinesterase deficiency|butyrylcholinesterase deficiency
+glucose-galactose malabsorption
+fanconi-bickel syndrome|gsd type xi
+cockayne syndrome
+gjb2 hearing loss|connexin 26 deafness|connexin 26 hearing loss
+lysinuric protein intolerance
+familial chylomicronemia syndrome|lipoprotein lipase deficiency|type i hyperlipoproteinemia|hyperchylomicronemia
+sitosterolemia
+cerebrotendinous xanthomatosis
+tangier disease
+lchad deficiency|long-chain 3-hydroxyacyl-coa dehydrogenase deficiency
+vlcad deficiency|very long-chain acyl-coa dehydrogenase deficiency
+glutaric acidemia type 1|glutaric aciduria type 1
+congenital disorder of glycosylation|pmm2-cdg
+mevalonate kinase deficiency|hyper igd syndrome|hids
+hemoglobin c disease|hbcc
+ataxia with oculomotor apraxia
+`, "2026-12-01");
+P("Name a metabolite or biochemical intermediate (like pyruvate or acetyl-CoA)","science","",`
+pyruvate|pyruvic acid
+acetyl-coa|acetyl coa|acetyl coenzyme a
+glucose|dextrose
+lactate|lactic acid
+atp|adenosine triphosphate
+nadh|nad+|nad|nicotinamide adenine dinucleotide
+fadh2|fad|flavin adenine dinucleotide
+nadph|nadp+|nadp
+glucose-6-phosphate|glucose 6 phosphate|g6p
+fructose-6-phosphate|fructose 6 phosphate|f6p
+fructose-1,6-bisphosphate|fructose 1,6 bisphosphate|fructose 1 6 bisphosphate
+fructose-2,6-bisphosphate|fructose 2,6 bisphosphate|fructose 2 6 bisphosphate
+glyceraldehyde-3-phosphate|glyceraldehyde 3 phosphate|g3p
+dihydroxyacetone phosphate|dhap
+1,3-bisphosphoglycerate|1,3 bpg|1 3 bisphosphoglycerate
+3-phosphoglycerate|3 phosphoglycerate
+2-phosphoglycerate|2 phosphoglycerate
+phosphoenolpyruvate|pep
+2,3-bisphosphoglycerate|2,3-bpg|2,3-dpg|2 3 bpg
+oxaloacetate|oaa
+citrate|citric acid
+isocitrate
+alpha-ketoglutarate|alpha ketoglutarate|2-oxoglutarate
+succinyl-coa|succinyl coa
+succinate
+fumarate
+malate
+malonyl-coa|malonyl coa
+acyl-coa|fatty acyl coa
+ketone bodies|ketones
+acetoacetate
+beta-hydroxybutyrate|beta hydroxybutyrate|3-hydroxybutyrate
+acetone
+hmg-coa|hmg coa|3-hydroxy-3-methylglutaryl-coa
+mevalonate
+squalene
+lanosterol
+cholesterol
+glycerol
+glycerol-3-phosphate|glycerol 3 phosphate
+triglyceride|triacylglycerol
+free fatty acid|fatty acid|palmitate|palmitic acid
+phosphatidic acid
+diacylglycerol|dag
+ip3|inositol trisphosphate
+camp|cyclic amp
+cgmp|cyclic gmp
+glycogen
+glucose-1-phosphate|glucose 1 phosphate
+udp-glucose|udp glucose
+galactose
+galactose-1-phosphate|galactose 1 phosphate
+fructose
+fructose-1-phosphate|fructose 1 phosphate
+sorbitol
+ribose-5-phosphate|ribose 5 phosphate
+ribulose-5-phosphate|ribulose 5 phosphate
+6-phosphogluconate|6 phosphogluconate
+prpp|phosphoribosyl pyrophosphate
+imp|inosine monophosphate
+amp|adenosine monophosphate
+adp|adenosine diphosphate
+gtp|guanosine triphosphate
+gdp
+ump|orotidine monophosphate|omp
+orotic acid|orotate
+carbamoyl phosphate
+ornithine
+citrulline
+argininosuccinate
+arginine
+urea
+ammonia|ammonium
+glutamate|glutamic acid
+glutamine
+aspartate|aspartic acid
+alanine
+glycine
+serine
+cysteine
+methionine
+s-adenosylmethionine|sam|adomet
+s-adenosylhomocysteine|sah
+homocysteine
+cystathionine
+methylmalonyl-coa|methylmalonyl coa
+methylmalonic acid|mma
+propionyl-coa|propionyl coa
+phenylalanine
+tyrosine
+l-dopa|levodopa|dopa
+dopamine
+norepinephrine|noradrenaline
+epinephrine|adrenaline
+homogentisic acid|homogentisate
+tryptophan
+serotonin|5-ht
+5-hiaa|5-hydroxyindoleacetic acid
+melatonin
+niacin|nicotinic acid
+kynurenine
+histidine
+histamine
+gaba|gamma-aminobutyric acid
+glutathione|gsh
+creatine
+creatine phosphate|phosphocreatine
+creatinine
+carnitine
+uric acid|urate
+hypoxanthine
+xanthine
+heme
+porphobilinogen|pbg
+delta-aminolevulinic acid|aminolevulinic acid|ala|d-ala
+protoporphyrin
+uroporphyrinogen
+coproporphyrinogen
+biliverdin
+bilirubin|unconjugated bilirubin|indirect bilirubin
+conjugated bilirubin|direct bilirubin|bilirubin glucuronide
+urobilinogen
+stercobilin
+urobilin
+tetrahydrofolate|thf
+5-methyltetrahydrofolate|methyl-thf
+dihydrofolate|dhf
+dtmp|thymidylate
+dump|deoxyuridine monophosphate
+pyridoxal phosphate|plp
+thiamine pyrophosphate|tpp
+coenzyme a|coa
+biotin
+lipoic acid
+retinoic acid
+retinal
+calcitriol|1,25-dihydroxyvitamin d
+calcidiol|25-hydroxyvitamin d
+pregnenolone
+progesterone
+17-hydroxyprogesterone|17 ohp
+11-deoxycorticosterone|doc
+corticosterone
+aldosterone
+11-deoxycortisol
+cortisol
+androstenedione
+dhea
+testosterone
+dihydrotestosterone|dht
+estradiol
+estrone
+leukotriene
+prostaglandin
+thromboxane
+arachidonic acid
+sphingosine
+ceramide
+sphingomyelin
+glucocerebroside|glucosylceramide
+galactocerebroside
+ganglioside|gm2 ganglioside
+sulfatide
+glycosaminoglycan|heparan sulfate|dermatan sulfate
+nitric oxide
+acetylcholine
+acetaldehyde
+ethanol
+methanol
+formaldehyde|formic acid
+ethylene glycol|glycolic acid|oxalic acid|oxalate
+octopamine
+hydroxyproline
+hydroxylysine
+glucuronic acid
+n-acetylglutamate
+putrescine|polyamines
+selenocysteine
+taurine
+bile acid|cholic acid|chenodeoxycholic acid
+glycocholic acid|taurocholic acid
+lactose
+sucrose
+maltose
+mannose
+fucose
+sialic acid|n-acetylneuraminic acid
+xylulose
+gluconate
+erythrose-4-phosphate|erythrose 4 phosphate
+sedoheptulose-7-phosphate|sedoheptulose 7 phosphate
+methylcitrate
+phytanic acid
+pristanic acid
+very long chain fatty acids|vlcfa
+succinylacetone
+phenylpyruvate|phenylacetate
+branched-chain alpha-keto acids|alpha-ketoisocaproate
+alpha-ketobutyrate|alpha ketobutyrate
+`, "2026-12-01");
+P("Name a nail finding or nail disorder","clinical","",`
+clubbing|digital clubbing|nail clubbing
+onychomycosis|nail fungus|fungal nail infection|tinea unguium
+paronychia|acute paronychia
+koilonychia|spoon nails
+splinter hemorrhages|splinter haemorrhages
+nail pitting|pitting|pitted nails
+onycholysis
+beau lines|beaus lines|beau's lines
+terry nails|terrys nails|terry's nails
+half-and-half nails|lindsay nails|lindsays nails
+muehrcke lines|muehrckes lines|muehrcke nails
+mees lines|mees' lines|aldrich-mees lines
+oil drop sign|oil spot|salmon patch nail
+subungual hematoma|blood under the nail
+ingrown toenail|onychocryptosis|ingrown nail
+nail psoriasis|psoriatic nail disease
+subungual melanoma|nail melanoma|acral lentiginous melanoma of the nail
+melanonychia|longitudinal melanonychia|brown nail streak
+hutchinson sign|hutchinson nail sign
+yellow nail syndrome|yellow nails
+blue nails|azure lunula|azure lunulae
+red lunula|red lunulae
+leukonychia|white spots on nails|white nails
+apparent leukonychia
+true leukonychia
+transverse leukonychia
+periungual telangiectasia|nailfold capillary changes|dilated nailfold capillaries
+periungual fibroma|koenen tumor|koenen tumour|periungual fibromas
+glomus tumor|subungual glomus tumor
+subungual exostosis
+pincer nail|trumpet nail|omega nail
+onychogryphosis|ram's horn nail|rams horn nail
+onychauxis|thickened nail
+onychoschizia|brittle nails|nail splitting|lamellar dystrophy
+onychorrhexis|longitudinal ridging|nail ridges
+trachyonychia|twenty nail dystrophy|sandpaper nails
+nail lichen planus|lichen planus of the nail
+pterygium unguis|dorsal pterygium|nail pterygium
+anonychia|absent nails
+micronychia
+racquet nail|racket nail|brachyonychia
+nail-patella syndrome|hereditary osteo-onychodysplasia
+pachyonychia congenita
+green nail syndrome|chloronychia|pseudomonas nail infection
+chronic paronychia
+candidal paronychia|candida paronychia
+herpetic whitlow
+felon|pulp space infection
+onychomadesis|nail shedding
+hangnail
+habit tic deformity|washboard nails
+median nail dystrophy|median canaliform dystrophy|dystrophia unguis mediana canaliformis
+nail biting|onychophagia
+onychotillomania
+retronychia
+proximal subungual onychomycosis
+distal lateral subungual onychomycosis
+white superficial onychomycosis
+total dystrophic onychomycosis
+endonyx onychomycosis
+candida onychomycosis
+pseudoclubbing
+hypertrophic pulmonary osteoarthropathy|hpoa
+acrodermatitis continua of hallopeau
+nail changes of darier disease|darier nails|red and white longitudinal streaks
+red streaks in nails|erythronychia|longitudinal erythronychia
+nail fold infarcts|nailfold infarcts|bywaters lesions
+periungual erythema
+ragged cuticles|cuticular hypertrophy|samitz sign
+nail bed cyanosis|blue nail beds
+pale nail beds|nail bed pallor
+delayed capillary refill|prolonged capillary refill
+quincke pulse|quincke's pulse|capillary pulsation in nail bed
+argyria nail discoloration|silver nail discoloration|slate gray nails
+minocycline nail pigmentation
+zidovudine nail pigmentation|azt nails
+chemotherapy nail changes
+arsenic poisoning nail changes
+thallium nail changes
+nail discoloration|nail pigmentation
+yellow nail discoloration|smoker's nails|nicotine staining of nails
+harlequin nail
+plummer nails|plummer's nails|thyroid onycholysis
+squamous cell carcinoma of the nail bed|subungual squamous cell carcinoma
+bowen disease of the nail|subungual bowen disease
+onychomatricoma
+onychopapilloma
+myxoid cyst|digital mucous cyst|mucoid cyst
+pyogenic granuloma of the nail
+subungual wart|periungual wart|periungual warts
+nail matrix nevus|nail nevus
+nail trauma|nail avulsion
+nail dystrophy
+dolichonychia|long nails
+macronychia
+platonychia|flat nails
+hapalonychia|soft nails|eggshell nails
+onychoatrophy
+hyperkeratosis of the nail bed|subungual hyperkeratosis
+onychoheterotopia|ectopic nail
+congenital malalignment of the great toe nail
+nail changes in alopecia areata
+`, "2026-12-01");
+P("Name a brainstem, stroke or spinal cord syndrome (like Wallenberg or Brown-Sequard syndrome)","clinical","",`
+brown-sequard syndrome|brown sequard|spinal cord hemisection|hemisection of the cord
+wallenberg syndrome|lateral medullary syndrome|pica stroke|pica syndrome
+horner syndrome|horners syndrome|oculosympathetic palsy
+cauda equina syndrome
+anterior cord syndrome|anterior spinal artery syndrome|anterior spinal artery infarct
+central cord syndrome
+posterior cord syndrome|dorsal column syndrome
+locked-in syndrome|locked in syndrome
+weber syndrome|medial midbrain syndrome
+medial medullary syndrome|dejerine syndrome|anterior spinal artery stroke of the medulla
+lateral pontine syndrome|aica syndrome|aica stroke|marie-foix syndrome
+medial pontine syndrome|foville syndrome|raymond syndrome
+millard-gubler syndrome|ventral pontine syndrome
+benedikt syndrome|paramedian midbrain syndrome
+claude syndrome
+parinaud syndrome|dorsal midbrain syndrome|pretectal syndrome
+conus medullaris syndrome
+syringomyelia|syrinx
+subacute combined degeneration|subacute combined degeneration of the cord|b12 myelopathy
+tabes dorsalis|tabetic neurosyphilis|locomotor ataxia
+transverse myelitis
+amyotrophic lateral sclerosis|als|lou gehrig disease|motor neuron disease
+spinal muscular atrophy|sma
+poliomyelitis|polio
+spinal cord compression|cord compression|malignant spinal cord compression|metastatic cord compression
+epidural abscess|spinal epidural abscess
+spinal epidural hematoma
+anterior cerebral artery stroke|aca stroke|aca syndrome
+middle cerebral artery stroke|mca stroke|mca syndrome
+posterior cerebral artery stroke|pca stroke|pca syndrome
+lacunar stroke|lacunar infarct|lacunar syndrome
+pure motor stroke|pure motor hemiparesis
+pure sensory stroke
+ataxic hemiparesis
+dysarthria-clumsy hand syndrome|dysarthria clumsy hand
+sensorimotor lacunar stroke|mixed sensorimotor stroke
+basilar artery occlusion|basilar artery thrombosis|top of the basilar syndrome
+vertebrobasilar insufficiency|posterior circulation stroke
+broca aphasia|expressive aphasia|nonfluent aphasia|motor aphasia
+wernicke aphasia|receptive aphasia|fluent aphasia|sensory aphasia
+conduction aphasia
+global aphasia
+transcortical motor aphasia
+transcortical sensory aphasia
+mixed transcortical aphasia|isolation aphasia
+anomic aphasia
+hemineglect|hemispatial neglect|contralateral neglect|neglect syndrome
+gerstmann syndrome
+anton syndrome|anton-babinski syndrome|cortical blindness with denial
+balint syndrome
+alexia without agraphia|pure alexia
+dejerine-roussy syndrome|thalamic pain syndrome|central post-stroke pain
+kluver-bucy syndrome|kluver bucy
+akinetic mutism
+abulia
+anosognosia
+prosopagnosia
+alien hand syndrome|alien limb syndrome
+pseudobulbar palsy|pseudobulbar affect
+bulbar palsy
+internuclear ophthalmoplegia|ino|mlf syndrome
+one-and-a-half syndrome|one and a half syndrome
+central pontine myelinolysis|osmotic demyelination syndrome|cpm
+cerebellopontine angle syndrome|cpa syndrome
+avellis syndrome
+jackson syndrome
+schmidt syndrome
+nothnagel syndrome
+holmes tremor|rubral tremor
+hemiballismus|subthalamic nucleus lesion
+cerebellar vermis syndrome|truncal ataxia from vermis lesion
+cerebellar hemisphere syndrome
+uncal herniation|transtentorial herniation
+central herniation
+subfalcine herniation|cingulate herniation
+tonsillar herniation|cerebellar tonsillar herniation
+duret hemorrhage
+kernohan notch phenomenon|kernohan notch
+opalski syndrome
+babinski-nageotte syndrome
+cestan-chenais syndrome
+gasperini syndrome
+brissaud-sicard syndrome
+artery of percheron infarct|bilateral paramedian thalamic infarct
+thalamic stroke|thalamic syndrome
+watershed infarct|border zone infarct|man in a barrel syndrome
+capsular warning syndrome
+subclavian steal syndrome
+spinal shock
+neurogenic shock
+autonomic dysreflexia
+upper motor neuron lesion|umn lesion
+lower motor neuron lesion|lmn lesion
+tethered cord syndrome
+cervical spondylotic myelopathy|cervical myelopathy
+spinal cord infarction|spinal stroke
+spinal dural arteriovenous fistula|foix-alajouanine syndrome
+hiv vacuolar myelopathy|vacuolar myelopathy
+htlv-1 associated myelopathy|tropical spastic paraparesis|ham/tsp
+copper deficiency myelopathy
+nitrous oxide myelopathy
+radiation myelopathy
+neuromyelitis optica|nmo|devic disease
+hereditary spastic paraplegia|familial spastic paraparesis
+friedreich ataxia
+`, "2026-12-01");
+
+P("Name a leukemia, lymphoma or other blood cancer","clinical","",`
+acute lymphoblastic leukemia|all|acute lymphocytic leukemia|acute lymphoblastic leukaemia
+acute myeloid leukemia|aml|acute myelogenous leukemia|acute myeloid leukaemia
+chronic lymphocytic leukemia|cll|chronic lymphocytic leukaemia
+chronic myeloid leukemia|cml|chronic myelogenous leukemia|chronic myeloid leukaemia
+hodgkin lymphoma|hodgkin disease|hodgkins lymphoma|hodgkin's lymphoma
+non-hodgkin lymphoma|nhl|non hodgkin lymphoma
+multiple myeloma|myeloma|plasma cell myeloma
+diffuse large b-cell lymphoma|dlbcl|diffuse large b cell lymphoma
+follicular lymphoma
+burkitt lymphoma|burkitts lymphoma
+mantle cell lymphoma
+hairy cell leukemia
+acute promyelocytic leukemia|apl|aml m3|apml
+small lymphocytic lymphoma|sll
+marginal zone lymphoma
+malt lymphoma|maltoma|extranodal marginal zone lymphoma
+splenic marginal zone lymphoma
+nodal marginal zone lymphoma
+mycosis fungoides|cutaneous t-cell lymphoma|ctcl
+sezary syndrome
+adult t-cell leukemia/lymphoma|adult t cell leukemia|atll|htlv-1 leukemia
+polycythemia vera|pv
+essential thrombocythemia|essential thrombocytosis|et
+primary myelofibrosis|myelofibrosis|agnogenic myeloid metaplasia
+myeloproliferative neoplasm|myeloproliferative disorder|mpn
+myelodysplastic syndrome|mds|myelodysplasia
+chronic myelomonocytic leukemia|cmml
+juvenile myelomonocytic leukemia|jmml
+waldenstrom macroglobulinemia|lymphoplasmacytic lymphoma|waldenstrom
+plasmacytoma|solitary plasmacytoma
+plasma cell leukemia
+smoldering myeloma|smoldering multiple myeloma
+al amyloidosis|primary amyloidosis|light chain amyloidosis
+poems syndrome
+heavy chain disease
+classical hodgkin lymphoma|nodular sclerosis hodgkin lymphoma
+mixed cellularity hodgkin lymphoma
+lymphocyte-rich hodgkin lymphoma
+lymphocyte-depleted hodgkin lymphoma
+nodular lymphocyte-predominant hodgkin lymphoma|nlphl
+primary mediastinal large b-cell lymphoma|pmbcl
+primary cns lymphoma|primary central nervous system lymphoma|pcnsl
+primary effusion lymphoma
+plasmablastic lymphoma
+t-cell lymphoblastic lymphoma|lymphoblastic lymphoma
+b-lymphoblastic leukemia|b-all|pre-b all
+t-lymphoblastic leukemia|t-all
+peripheral t-cell lymphoma|ptcl
+anaplastic large cell lymphoma|alcl
+breast implant-associated anaplastic large cell lymphoma|bia-alcl
+angioimmunoblastic t-cell lymphoma|aitl
+enteropathy-associated t-cell lymphoma|eatl
+extranodal nk/t-cell lymphoma|nk t cell lymphoma nasal type|lethal midline granuloma
+hepatosplenic t-cell lymphoma
+subcutaneous panniculitis-like t-cell lymphoma
+t-cell prolymphocytic leukemia|t-pll
+b-cell prolymphocytic leukemia|b-pll|prolymphocytic leukemia
+large granular lymphocytic leukemia|lgl leukemia|t-lgl leukemia
+aggressive nk-cell leukemia
+richter transformation|richter syndrome
+double hit lymphoma|high-grade b-cell lymphoma
+lymphomatoid granulomatosis
+post-transplant lymphoproliferative disorder|ptld
+hiv-associated lymphoma|aids-related lymphoma
+primary cutaneous b-cell lymphoma
+lymphomatoid papulosis
+intravascular large b-cell lymphoma
+chronic neutrophilic leukemia
+chronic eosinophilic leukemia
+systemic mastocytosis|mast cell leukemia
+acute monocytic leukemia|aml m5|acute monoblastic leukemia
+acute megakaryoblastic leukemia|aml m7|amkl
+acute erythroid leukemia|aml m6|erythroleukemia
+acute myelomonocytic leukemia|aml m4
+myeloid sarcoma|chloroma|granulocytic sarcoma
+blastic plasmacytoid dendritic cell neoplasm|bpdcn
+mixed phenotype acute leukemia|biphenotypic leukemia
+therapy-related aml|therapy related myeloid neoplasm|secondary aml
+aml with myelodysplasia-related changes
+myeloid leukemia of down syndrome
+langerhans cell histiocytosis|histiocytosis x|eosinophilic granuloma|letterer-siwe disease|hand-schuller-christian disease
+erdheim-chester disease
+histiocytic sarcoma
+follicular dendritic cell sarcoma
+myelodysplastic/myeloproliferative neoplasm|mds/mpn
+mds with ring sideroblasts|refractory anemia with ring sideroblasts
+5q minus syndrome|del 5q mds
+`, "2026-12-01");
+P("Name a brain or spinal cord tumor","clinical","",`
+glioblastoma|glioblastoma multiforme|gbm|grade 4 astrocytoma
+meningioma
+pituitary adenoma|pituitary tumor|pituitary macroadenoma|pituitary microadenoma
+brain metastasis|brain metastases|metastatic brain tumor|cerebral metastasis
+astrocytoma|diffuse astrocytoma|low grade glioma
+glioma
+pilocytic astrocytoma|juvenile pilocytic astrocytoma
+medulloblastoma
+oligodendroglioma
+ependymoma
+schwannoma|vestibular schwannoma|acoustic neuroma
+craniopharyngioma
+hemangioblastoma
+primary cns lymphoma|primary central nervous system lymphoma|pcnsl|cerebral lymphoma
+prolactinoma
+pinealoma|pineal tumor|pineal gland tumor
+germinoma|intracranial germinoma
+anaplastic astrocytoma|grade 3 astrocytoma
+diffuse intrinsic pontine glioma|dipg|diffuse midline glioma
+brainstem glioma
+optic pathway glioma|optic nerve glioma|optic glioma
+neurofibroma|plexiform neurofibroma
+choroid plexus papilloma
+choroid plexus carcinoma
+atypical teratoid/rhabdoid tumor|atrt|atypical teratoid rhabdoid tumor
+subependymal giant cell astrocytoma|sega
+subependymoma
+myxopapillary ependymoma
+spinal ependymoma
+spinal meningioma
+spinal astrocytoma|intramedullary astrocytoma
+spinal schwannoma|nerve sheath tumor of the spine
+spinal cord metastasis|intramedullary metastasis
+spinal epidural metastasis|epidural spinal metastasis
+chordoma
+ganglioglioma
+gangliocytoma|dysplastic gangliocytoma of the cerebellum|lhermitte-duclos disease
+dysembryoplastic neuroepithelial tumor|dnet|dnt
+pleomorphic xanthoastrocytoma|pxa
+central neurocytoma
+pineoblastoma
+pineocytoma
+teratoma|intracranial teratoma
+nongerminomatous germ cell tumor|yolk sac tumor of the brain|intracranial choriocarcinoma
+colloid cyst|colloid cyst of the third ventricle
+epidermoid cyst|intracranial epidermoid
+dermoid cyst|intracranial dermoid
+hypothalamic hamartoma
+gliomatosis cerebri
+gliosarcoma
+anaplastic oligodendroglioma
+anaplastic ependymoma
+idh-mutant astrocytoma
+diffuse midline glioma h3 k27m altered|h3 k27m glioma
+embryonal tumor with multilayered rosettes|etmr
+cns neuroblastoma
+hemangiopericytoma|solitary fibrous tumor
+malignant peripheral nerve sheath tumor|mpnst
+paraganglioma|glomus jugulare|glomus tumor of the jugular foramen
+pituitary carcinoma
+pituicytoma
+gonadotroph adenoma|nonfunctioning pituitary adenoma
+somatotroph adenoma|growth hormone secreting adenoma
+corticotroph adenoma|acth secreting adenoma|cushing disease
+thyrotropinoma|tsh secreting adenoma
+leptomeningeal carcinomatosis|carcinomatous meningitis|leptomeningeal metastasis
+spinal lipoma|intradural lipoma
+rosette-forming glioneuronal tumor
+papillary glioneuronal tumor
+astroblastoma
+angiocentric glioma
+chordoid glioma
+desmoplastic infantile ganglioglioma
+neurocutaneous melanosis|primary cns melanoma
+meningeal melanocytoma
+`, "2026-12-01");
+P("Name a soft tissue tumor or sarcoma","clinical","",`
+lipoma
+liposarcoma
+rhabdomyosarcoma
+leiomyosarcoma
+synovial sarcoma
+kaposi sarcoma
+leiomyoma
+undifferentiated pleomorphic sarcoma|ups|malignant fibrous histiocytoma|mfh
+gastrointestinal stromal tumor|gist
+desmoid tumor|aggressive fibromatosis|desmoid fibromatosis
+neurofibroma
+schwannoma|neurilemmoma
+malignant peripheral nerve sheath tumor|mpnst|neurofibrosarcoma
+angiosarcoma
+hemangioma|soft tissue hemangioma
+lymphangioma|cystic hygroma
+dermatofibrosarcoma protuberans|dfsp
+ewing sarcoma|extraskeletal ewing sarcoma
+fibrosarcoma
+myxoma|intramuscular myxoma
+nodular fasciitis
+ganglion cyst|ganglion
+giant cell tumor of tendon sheath|tenosynovial giant cell tumor|pigmented villonodular synovitis|pvns
+glomus tumor
+myxoid liposarcoma
+well-differentiated liposarcoma|atypical lipomatous tumor
+dedifferentiated liposarcoma
+pleomorphic liposarcoma
+embryonal rhabdomyosarcoma|sarcoma botryoides
+alveolar rhabdomyosarcoma
+pleomorphic rhabdomyosarcoma
+spindle cell rhabdomyosarcoma
+rhabdomyoma|cardiac rhabdomyoma
+angiolipoma
+hibernoma
+lipoblastoma
+spindle cell lipoma
+pleomorphic lipoma
+myelolipoma
+lipomatosis|madelung disease|benign symmetric lipomatosis
+myxofibrosarcoma
+low-grade fibromyxoid sarcoma
+epithelioid sarcoma
+clear cell sarcoma|melanoma of soft parts
+alveolar soft part sarcoma
+desmoplastic small round cell tumor|dsrct
+extraskeletal myxoid chondrosarcoma
+extraskeletal osteosarcoma
+solitary fibrous tumor|hemangiopericytoma
+inflammatory myofibroblastic tumor
+infantile fibrosarcoma|congenital fibrosarcoma
+plantar fibromatosis|ledderhose disease
+palmar fibromatosis|dupuytren contracture|dupuytren disease
+fibromatosis colli
+elastofibroma|elastofibroma dorsi
+fibroma of tendon sheath
+myositis ossificans|heterotopic ossification
+epithelioid hemangioendothelioma
+kaposiform hemangioendothelioma
+pyogenic granuloma|lobular capillary hemangioma
+cherry angioma
+infantile hemangioma
+perivascular epithelioid cell tumor|pecoma
+angiomyolipoma
+intimal sarcoma
+malignant triton tumor
+granular cell tumor
+perineurioma
+neuroma|traumatic neuroma|amputation neuroma
+morton neuroma|interdigital neuroma
+plexiform neurofibroma
+dermatofibroma|benign fibrous histiocytoma
+atypical fibroxanthoma
+proliferative fasciitis
+ischemic fasciitis
+myxoinflammatory fibroblastic sarcoma
+uterine leiomyosarcoma
+endometrial stromal sarcoma
+retroperitoneal sarcoma
+sarcoma|soft tissue sarcoma
+osteosarcoma of soft tissue
+chondroma of soft parts|soft tissue chondroma
+mesenchymal chondrosarcoma
+synovial chondromatosis
+lipofibromatous hamartoma|fibrolipomatous hamartoma
+calcifying aponeurotic fibroma
+fibrous hamartoma of infancy
+digital fibromatosis|infantile digital fibroma
+leiomyoma cutis|piloleiomyoma
+angioleiomyoma
+epithelioid sarcoma-like hemangioendothelioma
+undifferentiated round cell sarcoma|cic-rearranged sarcoma
+`, "2026-12-01");
+P("Name a skin sign of an internal (systemic) disease","clinical","",`
+acanthosis nigricans
+malar rash|butterfly rash
+jaundice|icterus
+erythema nodosum
+pyoderma gangrenosum
+spider angioma|spider angiomas|spider nevi|spider naevi
+palmar erythema|liver palms
+janeway lesions|janeway lesion
+osler nodes|oslers nodes
+splinter hemorrhages
+heliotrope rash
+gottron papules|gottrons papules
+xanthelasma|xanthelasma palpebrarum
+eruptive xanthomas
+tendon xanthomas|tendinous xanthomas|achilles xanthoma
+palmar xanthomas|xanthoma striatum palmare
+tuberous xanthomas
+cafe au lait spots|cafe au lait macules
+neurofibromas|cutaneous neurofibromas
+axillary freckling|crowe sign|inguinal freckling
+ash leaf spots|hypomelanotic macules
+shagreen patch
+facial angiofibromas|adenoma sebaceum
+port wine stain|nevus flammeus
+necrobiosis lipoidica|necrobiosis lipoidica diabeticorum
+diabetic dermopathy|shin spots
+bullosis diabeticorum
+pretibial myxedema|thyroid dermopathy
+leser-trelat sign|sign of leser-trelat
+dermatitis herpetiformis
+necrolytic migratory erythema
+porphyria cutanea tarda|skin fragility and blisters on sun-exposed skin
+caput medusae
+cullen sign|cullens sign
+grey turner sign|grey turners sign
+purpura|palpable purpura
+petechiae
+ecchymoses|easy bruising
+livedo reticularis
+livedo racemosa
+erythema migrans
+erythema marginatum
+erythema chronicum migrans
+erythema multiforme|target lesions
+erythema gyratum repens
+lupus pernio
+cutaneous sarcoidosis|sarcoid papules
+discoid lupus|discoid lesions
+raynaud phenomenon|raynauds phenomenon
+sclerodactyly
+calcinosis cutis
+telangiectasias|telangiectasia
+mat telangiectasias
+digital ulcers|digital pitting scars
+mechanic's hands|mechanics hands
+shawl sign
+v sign
+holster sign
+periungual erythema|nailfold telangiectasia
+hyperpigmentation|bronze skin|bronzing
+addison hyperpigmentation|pigmented palmar creases|buccal hyperpigmentation
+pallor
+cyanosis
+plethora|facial plethora
+purple striae|abdominal striae|violaceous striae
+hirsutism
+acne from cushing syndrome|steroid acne
+skin tags|acrochordons
+flushing|carcinoid flushing
+urticaria pigmentosa|darier sign
+uremic frost
+calciphylaxis|calcific uremic arteriolopathy
+nephrogenic systemic fibrosis
+pruritus|generalized itching
+xanthoderma|carotenemia
+argyria
+generalized hyperpigmentation of hemochromatosis|bronze diabetes
+dry skin|xerosis
+coarse dry skin of hypothyroidism|myxedema
+warm moist skin|hyperhidrosis
+kaposi sarcoma
+bacillary angiomatosis
+giant molluscum contagiosum|giant molluscum
+severe seborrheic dermatitis
+eosinophilic folliculitis
+leukemia cutis
+chloroma|myeloid sarcoma of skin
+sweet syndrome|acute febrile neutrophilic dermatosis
+paraneoplastic pemphigus
+tripe palms
+hypertrichosis lanuginosa acquisita|malignant down
+sister mary joseph nodule|sister mary joseph node
+trousseau sign of malignancy|migratory thrombophlebitis
+dermatomyositis rash
+erythroderma|exfoliative dermatitis
+necrobiotic xanthogranuloma
+scleromyxedema
+scleredema|scleredema diabeticorum
+amyloid purpura|pinch purpura|raccoon eyes of amyloidosis
+waxy papules of amyloidosis
+angiokeratomas|angiokeratoma corporis diffusum
+hereditary hemorrhagic telangiectasia|hht telangiectasias|osler-weber-rendu
+blue rubber bleb nevi
+peutz-jeghers freckles|mucocutaneous pigmentation|perioral freckles
+sebaceous adenomas|muir-torre syndrome
+trichilemmomas|cowden syndrome
+epidermoid cysts of gardner syndrome
+pilomatricomas
+hyperelastic skin|skin hyperextensibility
+cutis laxa
+pseudoxanthoma elasticum|plucked chicken skin
+perforating collagenosis|acquired perforating dermatosis
+keratoderma|palmoplantar keratoderma
+keratoderma blennorrhagicum
+circinate balanitis
+genital ulcers
+pathergy|positive pathergy
+erythema ab igne
+scurvy perifollicular hemorrhages|perifollicular hemorrhages|corkscrew hairs
+pellagra dermatitis|casal necklace
+acrodermatitis enteropathica rash|periorificial dermatitis of zinc deficiency
+phrynoderma|follicular hyperkeratosis
+flaky paint dermatosis|kwashiorkor skin
+cheilitis|angular cheilitis|angular stomatitis
+koilonychia
+clubbing|digital clubbing
+terry nails
+half-and-half nails|lindsay nails
+muehrcke lines
+beau lines
+yellow nail syndrome
+nail pitting
+nail fold capillary dropout
+gouty tophi|tophi
+rheumatoid nodules
+ecthyma gangrenosum
+rose spots
+rash of secondary syphilis|palm and sole rash
+desquamation of fingers and toes|periungual desquamation
+`, "2026-12-01");
+P("Name a pathogen that causes endocarditis or myocarditis","micro","",`
+staphylococcus aureus|staph aureus|s aureus|mssa
+viridans streptococci|viridans strep|strep viridans|streptococcus viridans
+coxsackievirus|coxsackie b virus|coxsackie virus|coxsackievirus b
+enterococcus|enterococcus faecalis|e faecalis|enterococci
+mrsa|methicillin-resistant staphylococcus aureus
+staphylococcus epidermidis|staph epidermidis|s epidermidis|coagulase-negative staphylococci|cons
+streptococcus gallolyticus|streptococcus bovis|strep bovis|s bovis
+streptococcus mutans|s mutans
+streptococcus sanguinis|s sanguinis|streptococcus sanguis
+streptococcus mitis
+trypanosoma cruzi|t cruzi|chagas disease
+hacek organisms|hacek
+haemophilus parainfluenzae|haemophilus species|haemophilus aphrophilus
+aggregatibacter actinomycetemcomitans|actinobacillus actinomycetemcomitans
+cardiobacterium hominis|cardiobacterium
+eikenella corrodens|eikenella
+kingella kingae|kingella
+coxiella burnetii|q fever|coxiella
+bartonella|bartonella henselae|bartonella quintana
+candida|candida albicans|candida parapsilosis|fungal endocarditis
+aspergillus|aspergillus endocarditis
+adenovirus
+parvovirus b19|parvovirus|erythrovirus
+influenza virus|influenza
+sars-cov-2|covid-19|coronavirus
+echovirus|enterovirus
+hiv|human immunodeficiency virus
+hepatitis c virus|hcv
+cytomegalovirus|cmv
+epstein-barr virus|ebv
+human herpesvirus 6|hhv-6
+herpes simplex virus|hsv
+varicella-zoster virus|vzv
+mumps virus|mumps
+measles virus|measles
+rubella virus|rubella
+dengue virus|dengue
+chikungunya virus
+yellow fever virus
+hantavirus
+rsv|respiratory syncytial virus
+corynebacterium diphtheriae|diphtheria
+borrelia burgdorferi|lyme disease|lyme carditis
+toxoplasma gondii|toxoplasmosis
+trichinella spiralis|trichinella|trichinosis|trichinellosis
+streptococcus pyogenes|group a strep|rheumatic fever|rheumatic carditis|gas
+streptococcus pneumoniae|pneumococcus|strep pneumoniae
+streptococcus agalactiae|group b strep|gbs
+group c and g streptococci|streptococcus dysgalactiae
+abiotrophia|nutritionally variant streptococci|granulicatella
+neisseria gonorrhoeae|gonococcus|gonococcal endocarditis
+pseudomonas aeruginosa|pseudomonas
+serratia marcescens|serratia
+escherichia coli|e coli
+klebsiella
+salmonella
+brucella|brucellosis
+legionella
+chlamydia psittaci|psittacosis
+mycoplasma pneumoniae|mycoplasma
+tropheryma whipplei|whipple disease
+listeria monocytogenes|listeria
+erysipelothrix rhusiopathiae|erysipelothrix
+staphylococcus lugdunensis|staph lugdunensis
+cutibacterium acnes|propionibacterium acnes|c acnes
+corynebacterium jeikeium|diphtheroids
+rickettsia rickettsii|rocky mountain spotted fever
+orientia tsutsugamushi|scrub typhus
+rickettsia typhi|murine typhus
+leptospira|leptospirosis
+treponema pallidum|syphilis
+mycobacterium tuberculosis|tuberculosis|tb
+nontuberculous mycobacteria|mycobacterium chimaera|mycobacterium abscessus
+histoplasma capsulatum|histoplasmosis
+cryptococcus|cryptococcus neoformans
+mucor|mucormycosis
+scedosporium
+fusarium
+toxocara|toxocariasis
+trypanosoma brucei|african sleeping sickness
+plasmodium falciparum|malaria
+entamoeba histolytica
+naegleria fowleri
+streptobacillus moniliformis|rat-bite fever
+capnocytophaga canimorsus|capnocytophaga
+pasteurella multocida|pasteurella
+gemella
+lactobacillus
+rothia
+aerococcus
+cardiobacterium valvarum
+yersinia
+campylobacter
+shigella
+clostridium perfringens|clostridium
+bacteroides fragilis|bacteroides
+`, "2026-12-01");
+P("Name an immunohistochemistry (IHC) marker used in pathology","tests","",`
+cytokeratin|keratin|pan-cytokeratin|ae1/ae3|cam5.2
+vimentin
+desmin
+s-100|s100|s-100 protein
+gfap|glial fibrillary acidic protein
+chromogranin|chromogranin a
+synaptophysin
+neuron-specific enolase|nse
+hmb-45|hmb45
+melan-a|mart-1|melan a
+sox10
+ttf-1|thyroid transcription factor 1|ttf1
+napsin a
+cdx2
+ck7|cytokeratin 7
+ck20|cytokeratin 20
+pax8
+wt1
+calretinin
+d2-40|podoplanin
+estrogen receptor|er
+progesterone receptor|pr
+her2|her2/neu|erbb2
+ki-67|ki67|mib-1
+p53
+p16
+p63
+p40
+gata3
+psa|prostate-specific antigen
+psap|prostatic acid phosphatase
+nkx3.1
+afp|alpha-fetoprotein
+beta-hcg|hcg|human chorionic gonadotropin
+inhibin|inhibin alpha
+sall4
+oct3/4|oct4
+plap|placental alkaline phosphatase
+cd30
+cd15
+cd20
+cd3
+cd5
+cd10
+cd19
+cd23
+cd45|leukocyte common antigen|lca
+cd34
+cd31
+cd117|c-kit|kit
+dog1
+cd99
+fli-1
+erg
+cd1a
+langerin|cd207
+cd68
+cd163
+cd138
+kappa and lambda light chains|kappa|lambda
+cyclin d1|bcl-1
+bcl-2
+bcl-6
+mum1|irf4
+tdt|terminal deoxynucleotidyl transferase
+mpo|myeloperoxidase
+cd56
+cd57
+cd4
+cd8
+cd43
+cd79a
+pax5
+alk|alk-1
+ebv-encoded rna|eber|ebv in situ hybridization
+hhv-8|lana|hhv8 lana-1
+myogenin|myf4
+myod1
+smooth muscle actin|sma
+h-caldesmon|caldesmon
+muscle-specific actin|hhf35
+epithelial membrane antigen|ema
+cea|carcinoembryonic antigen
+ca-125|ca125
+ca19-9|ca 19-9
+thyroglobulin
+calcitonin
+parathyroid hormone|pth
+insulin
+glucagon
+gastrin
+serotonin
+somatostatin
+acth
+prolactin
+growth hormone
+arginase-1|arginase 1
+hepar-1|hepatocyte paraffin 1|hep par 1
+glypican-3|glypican 3
+mammaglobin
+gcdfp-15|gross cystic disease fluid protein 15
+uroplakin
+mlh1
+msh2
+msh6
+pms2
+mismatch repair proteins|mmr ihc
+pd-l1
+beta-catenin
+e-cadherin
+ini1|smarcb1|baf47
+brg1|smarca4
+h3 k27m
+idh1 r132h|idh1
+atrx
+olig2
+neun
+neurofilament
+stat6
+mdm2
+cdk4
+tle1
+nut|nut midline carcinoma marker
+cd2
+cd7
+cd25
+cd123
+cd61
+factor viii-related antigen|von willebrand factor
+glut1|glut-1
+prox1
+cd21
+cd35
+cd38
+bob1
+oct2
+sox11
+lef1
+tcl1
+cd200
+annexin a1
+tryptase|mast cell tryptase
+lysozyme
+cd14
+cd33
+cd13
+cd71
+glycophorin a|cd235a
+p57
+c4d
+`, "2026-12-01");
+
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */
 
 /* ---- deeper answer lists for the 2026-10-31 batch (added answers are the rarer ones) ---- */

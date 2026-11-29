@@ -870,6 +870,13 @@
   "Name a medication commonly prescribed for children": "2026-11-22",
   "Name a condition treated with corticosteroids": "2026-11-22",
   "Name a drug that can worsen myasthenia gravis": "2026-11-22",
-  "Name a drug for lupus, inflammatory bowel disease or multiple sclerosis": "2026-11-22"
+  "Name a drug for lupus, inflammatory bowel disease or multiple sclerosis": "2026-11-22",
+  "Name a risk factor for pneumonia": "2026-11-29",
+  "Name a risk factor for sepsis": "2026-11-29",
+  "Name a risk factor for a urinary tract infection": "2026-11-29",
+  "Name a risk factor for chronic kidney disease": "2026-11-29",
+  "Name a symptom of HIV infection or AIDS": "2026-11-29",
+  "Name a symptom of celiac disease": "2026-11-29",
+  "Name a symptom of leukemia": "2026-11-29"
  }
 }

@@ -88685,6 +88685,714 @@ auer rods
 elevated ldh|high ldh
 `, "2026-12-01");
 
+/* ---- NEW STANDARD DAILY PROMPTS: NURSING part 2 (batch 2026-11-29, board-first) ---- */
+P("Name a symptom of premenstrual syndrome (PMS or PMDD)","nursing","",`
+bloating|abdominal bloating|water retention|fluid retention|swollen abdomen|feeling bloated
+breast tenderness|mastalgia|breast pain|breast swelling|tender breasts|sore breasts|breast fullness|breast heaviness
+irritability|irritable|short temper|short tempered|low frustration tolerance|frustration
+mood swings|mood lability|emotional lability|mood changes
+depression|depressed mood|sadness|low mood|feeling down
+anxiety|tension|nervousness|nervous tension|feeling on edge|feeling keyed up|feeling tense|worry|excessive worry
+fatigue|tiredness|lethargy|low energy|lack of energy|exhaustion
+headache|headaches|tension headache
+food cravings|cravings|sugar cravings|salt cravings|carbohydrate cravings|chocolate cravings|sweet cravings|food binges
+weight gain|weight fluctuation
+abdominal cramps|cramps|cramping|pelvic cramping|menstrual cramps
+acne|breakouts|pimples
+insomnia|trouble sleeping|sleep disturbance|difficulty sleeping|sleep changes
+hypersomnia|oversleeping|sleeping too much|daytime sleepiness|sleepiness
+difficulty concentrating|poor concentration|trouble concentrating|brain fog
+anger|angry outbursts|rage|emotional outbursts
+crying spells|tearfulness|crying|weepiness|crying easily
+increased appetite|overeating|binge eating|hyperphagia|appetite changes
+edema|oedema|swelling|peripheral edema|swollen hands|swollen feet|swollen ankles|facial puffiness|puffiness
+back pain|low back pain|backache
+joint pain|arthralgia
+muscle aches|myalgia|muscle pain|sore muscles
+social withdrawal|withdrawal from others|isolation|avoiding social activities|wanting to be alone
+loss of interest|anhedonia|decreased interest in usual activities|apathy
+feeling overwhelmed|feeling out of control|loss of control|fear of losing control
+hopelessness|feeling hopeless
+interpersonal conflict|relationship conflicts|increased interpersonal conflicts
+rejection sensitivity|sensitivity to rejection|emotional sensitivity|hypersensitivity|sensitivity to criticism
+feelings of worthlessness|low self-esteem|self-deprecating thoughts|self-criticism|insecurity
+guilt|feelings of guilt
+suicidal thoughts|suicidal ideation|thoughts of self-harm
+panic attacks
+stress|feeling stressed
+constipation
+diarrhea|diarrhoea|loose stools
+nausea
+vomiting
+abdominal pain|lower abdominal pain|stomach pain
+pelvic pain|pelvic heaviness|pelvic pressure
+gas|flatulence
+upset stomach|gastrointestinal upset|stomach upset|gi upset
+dizziness|lightheadedness
+heart palpitations|palpitations|heart racing
+hot flashes|hot flushes
+sweating|excessive sweating|night sweats
+clumsiness|poor coordination
+forgetfulness|memory problems|poor memory
+confusion|mental confusion
+decreased libido|low libido|low sex drive|loss of libido
+increased libido|increased sex drive
+restlessness|agitation
+hostility
+aggression|aggressive behavior|aggressive behaviour
+impatience
+lack of motivation|low motivation|decreased productivity
+indecisiveness|difficulty making decisions
+decreased appetite|loss of appetite
+migraine|menstrual migraine
+thirst|increased thirst
+frequent urination|increased urination
+oily skin|oily hair
+feeling heavy|heaviness
+sensitivity to noise|sound sensitivity|noise sensitivity
+light sensitivity|photophobia
+increased pain sensitivity|lower pain threshold|low pain tolerance
+tingling hands and feet|numbness and tingling
+alcohol intolerance|lowered alcohol tolerance
+breast lumpiness|cyclic breast nodularity
+nipple sensitivity|sore nipples
+poor body image|feeling unattractive
+leg pain|aching legs|thigh pain
+neck pain|neck and shoulder pain|shoulder pain
+malaise|feeling unwell
+shakiness|tremor|trembling
+skin sensitivity|sensitivity to touch
+irrational thoughts
+`, "2026-12-01");
+
+P("Name a complication of the flu, COVID-19 or pneumonia","nursing","",`
+sepsis|septicemia|septicaemia|blood poisoning
+acute respiratory distress syndrome|ards
+respiratory failure|acute respiratory failure|hypoxemic respiratory failure
+pleural effusion|parapneumonic effusion|fluid around the lungs
+secondary bacterial pneumonia|bacterial pneumonia|secondary bacterial infection|bacterial superinfection
+pneumonia|viral pneumonia|influenza pneumonia|covid pneumonia
+septic shock
+dehydration
+empyema|pyothorax|pus in pleural space
+lung abscess|pulmonary abscess|lung cavitation
+hypoxemia|hypoxia|low oxygen levels
+myocarditis|heart muscle inflammation
+pericarditis
+exacerbation of asthma|asthma exacerbation|asthma attack
+copd exacerbation|exacerbation of copd|aecopd
+heart failure exacerbation|heart failure|congestive heart failure|chf
+myocardial infarction|heart attack|acute mi
+stroke|cva|cerebrovascular accident
+pulmonary embolism|pulmonary embolus
+deep vein thrombosis|dvt|blood clots|venous thromboembolism|vte|thrombosis
+arrhythmias|dysrhythmias|irregular heartbeat|cardiac arrhythmia
+atrial fibrillation|afib|a-fib
+acute kidney injury|aki|kidney failure|renal failure|acute renal failure|kidney damage
+multiple organ failure|multiorgan failure|multiple organ dysfunction syndrome|mods|multi-organ failure
+otitis media|ear infection|middle ear infection
+sinusitis|sinus infection
+bronchitis|acute bronchitis
+encephalitis|brain inflammation
+meningitis|pneumococcal meningitis
+febrile seizures|febrile seizure|febrile convulsion
+seizures|convulsions
+long covid|post-covid syndrome|post-covid condition|post-acute sequelae of covid|pasc|long-haul covid|post covid-19 condition
+multisystem inflammatory syndrome in children|mis-c|pims-ts
+multisystem inflammatory syndrome in adults|mis-a
+guillain-barre syndrome|gbs|guillain barre|guillain-barre
+reye syndrome|reye's syndrome|reyes syndrome
+myositis|viral myositis|benign acute childhood myositis
+rhabdomyolysis|rhabdo|myoglobinuria
+pneumothorax|collapsed lung
+atelectasis
+pulmonary fibrosis|lung scarring|interstitial lung disease|post-covid fibrosis
+bronchiectasis
+death|mortality
+delirium|acute confusion|acute confusional state
+cytokine storm|cytokine release syndrome
+disseminated intravascular coagulation|dic
+thrombocytopenia|low platelets
+coagulopathy|hypercoagulability|covid coagulopathy
+hyperglycemia|hyperglycaemia|worsening diabetes|loss of glucose control
+diabetic ketoacidosis|dka
+new-onset diabetes|new onset diabetes
+hyponatremia|hyponatraemia
+siadh|syndrome of inappropriate antidiuretic hormone
+electrolyte imbalance|electrolyte imbalances
+metabolic acidosis|lactic acidosis
+respiratory acidosis|hypercapnia
+cardiogenic shock
+bacteremia|bacteraemia
+endocarditis|infective endocarditis
+toxic shock syndrome|tss
+necrotizing pneumonia|necrotising pneumonia|lung necrosis
+mrsa pneumonia|staphylococcal pneumonia|staph aureus pneumonia
+pneumatocele
+ventilator-associated pneumonia|vap
+fungal infection|secondary fungal infection
+aspergillosis|covid-associated pulmonary aspergillosis|capa|influenza-associated aspergillosis
+mucormycosis|black fungus
+acute liver injury|hepatitis|elevated liver enzymes|liver injury
+pancreatitis
+stress cardiomyopathy|takotsubo cardiomyopathy|takotsubo
+cardiomyopathy|dilated cardiomyopathy
+myocardial injury|elevated troponin
+pulmonary hypertension
+cerebral venous sinus thrombosis|cvst|cerebral venous thrombosis
+encephalopathy|septic encephalopathy
+acute necrotizing encephalopathy|acute necrotising encephalopathy|ane
+transverse myelitis
+acute disseminated encephalomyelitis|adem
+postural orthostatic tachycardia syndrome|pots|dysautonomia
+chronic fatigue syndrome|myalgic encephalomyelitis|me/cfs|post-viral fatigue
+cognitive impairment|brain fog|memory problems
+persistent loss of smell|persistent anosmia|parosmia
+persistent loss of taste|persistent ageusia|dysgeusia
+chronic cough|persistent cough|post-infectious cough
+sudden hearing loss|sensorineural hearing loss|sudden sensorineural hearing loss
+bronchiolitis
+bronchiolitis obliterans|obliterative bronchiolitis
+organizing pneumonia|organising pneumonia|post-covid organizing pneumonia
+acute chest syndrome
+hemophagocytic lymphohistiocytosis|hlh|secondary hlh
+subacute thyroiditis|thyroiditis
+post-intensive care syndrome|pics
+depression|post-covid depression
+anxiety|post-covid anxiety
+post-traumatic stress disorder|ptsd
+deconditioning|functional decline|muscle weakness|icu-acquired weakness
+telogen effluvium|hair loss|post-covid hair loss
+pulmonary edema|pulmonary oedema|noncardiogenic pulmonary edema
+`, "2026-12-01");
+
+P("Name a complication of tube feeding or TPN","nursing","",`
+aspiration|aspiration pneumonia|pulmonary aspiration|aspiration pneumonitis
+diarrhea|diarrhoea|loose stools
+refeeding syndrome
+hyperglycemia|hyperglycaemia|high blood sugar
+hypoglycemia|hypoglycaemia|rebound hypoglycemia|low blood sugar
+central line-associated bloodstream infection|clabsi|catheter-related bloodstream infection|crbsi|line infection|central line infection|catheter infection
+sepsis|septicemia|line sepsis
+tube dislodgement|tube displacement|tube migration|dislodged tube|accidental tube removal|tube dislodgment
+tube occlusion|clogged tube|tube blockage|blocked tube|occluded tube
+fluid overload|fluid volume excess|hypervolemia|hypervolaemia|overhydration
+dehydration|fluid volume deficit|hypertonic dehydration|tube feeding syndrome
+air embolism|venous air embolism
+pneumothorax
+electrolyte imbalance|electrolyte imbalances|electrolyte disturbance
+hypokalemia|hypokalaemia|low potassium
+hypophosphatemia|hypophosphataemia|low phosphate|low phosphorus
+hypomagnesemia|hypomagnesaemia|low magnesium
+hyperkalemia|hyperkalaemia|high potassium
+hypernatremia|hypernatraemia|high sodium
+hyponatremia|hyponatraemia|low sodium
+hypocalcemia|hypocalcaemia|low calcium
+hypercalcemia|hypercalcaemia|high calcium
+nausea
+vomiting|emesis
+abdominal distension|abdominal distention|bloating|distended abdomen
+abdominal cramping|cramping|abdominal pain|cramps
+constipation
+high gastric residual volume|high residual|high residuals|large gastric residuals
+delayed gastric emptying|gastroparesis
+feeding intolerance|tube feeding intolerance|formula intolerance
+regurgitation|reflux|gastroesophageal reflux|gerd
+dumping syndrome
+tube misplacement|tube in lung|pulmonary placement|bronchial placement|malposition of tube
+peristomal infection|stoma infection|insertion site infection|site infection|cellulitis at site
+leakage around tube|stoma leakage|peristomal leakage|leaking stoma
+skin irritation at site|peristomal skin breakdown|site irritation|skin excoriation
+granulation tissue|hypergranulation|overgranulation
+buried bumper syndrome|buried bumper
+nasal erosion|nasal pressure injury|nasal skin breakdown|nares erosion|nasal irritation
+medical device-related pressure injury|mdrpi|device-related pressure injury
+sinusitis|sinus infection
+epistaxis|nosebleed|nasal bleeding
+sore throat|pharyngeal irritation|throat irritation
+esophagitis|oesophagitis
+esophageal perforation|oesophageal perforation
+peritonitis
+gastrointestinal bleeding|gi bleed|gi bleeding|bleeding at site
+bowel perforation|gastric perforation|perforation
+tube kinking|kinked tube
+balloon rupture|balloon failure|deflated balloon
+balloon migration|gastric outlet obstruction
+fistula|gastrocolic fistula|persistent gastrocutaneous fistula
+liver dysfunction|elevated liver enzymes|hepatotoxicity|liver damage
+fatty liver|hepatic steatosis|steatosis
+parenteral nutrition-associated liver disease|pnald|intestinal failure-associated liver disease|ifald
+cholestasis|tpn cholestasis
+gallstones|cholelithiasis|biliary sludge|gallbladder sludge
+acalculous cholecystitis|cholecystitis
+catheter-related thrombosis|venous thrombosis|deep vein thrombosis|dvt|upper extremity dvt|blood clot
+phlebitis|thrombophlebitis
+catheter occlusion|central line occlusion|occluded catheter
+catheter fracture|catheter embolism|pinch-off syndrome|catheter damage
+infiltration|extravasation
+catheter malposition|catheter misplacement|tip malposition
+hemothorax|haemothorax
+arterial puncture
+cardiac tamponade
+cardiac arrhythmia|dysrhythmia|arrhythmia
+hydrothorax
+chylothorax
+brachial plexus injury|nerve injury
+hypertriglyceridemia|hyperlipidemia|hypertriglyceridaemia|high triglycerides
+fat overload syndrome|lipid overload
+essential fatty acid deficiency|efad|efa deficiency
+vitamin deficiency|micronutrient deficiency
+trace element deficiency|trace mineral deficiency
+zinc deficiency
+copper deficiency
+selenium deficiency
+thiamine deficiency|wernicke encephalopathy|wernicke's encephalopathy
+vitamin k deficiency
+metabolic bone disease|osteoporosis|osteomalacia|bone demineralization
+azotemia|prerenal azotemia|elevated bun
+metabolic acidosis|hyperchloremic metabolic acidosis
+metabolic alkalosis
+hyperosmolar hyperglycemic state|hhs|hyperosmolar nonketotic coma|hhnk|hyperosmolar hyperglycemic nonketotic syndrome
+glycosuria|osmotic diuresis
+overfeeding
+underfeeding|malnutrition|inadequate nutrition
+hypercapnia|carbon dioxide retention|increased co2 production
+fungal infection|candidemia|candida infection
+allergic reaction|anaphylaxis|lipid emulsion allergy
+pulmonary edema|pulmonary oedema
+heart failure exacerbation|congestive heart failure
+bacterial contamination|contaminated formula|formula contamination
+drug-nutrient interaction|drug-formula interaction|medication interaction
+small intestinal bacterial overgrowth|sibo|bacterial overgrowth
+intestinal mucosal atrophy|gut atrophy|villous atrophy
+bacterial translocation
+dry mouth|xerostomia
+body image disturbance|altered body image
+`, "2026-12-01");
+
+P("Name a sign of bleeding or hemorrhage","nursing","",`
+tachycardia|rapid heart rate|increased heart rate|rapid pulse|fast heart rate
+hypotension|low blood pressure|decreased blood pressure|falling blood pressure|dropping blood pressure|low map
+weak thready pulse|thready pulse|weak pulse
+pallor|pale skin|paleness|pale
+cool clammy skin|clammy skin|cool skin|cold clammy skin
+decreased hemoglobin|low hemoglobin|falling hemoglobin|drop in hemoglobin|low hgb|low haemoglobin
+decreased hematocrit|low hematocrit|falling hematocrit|low hct|low haematocrit
+tachypnea|rapid breathing|increased respiratory rate|tachypnoea
+decreased urine output|oliguria|low urine output
+restlessness|anxiety|agitation|apprehension
+confusion|altered mental status|decreased level of consciousness|altered loc|lethargy
+dizziness|lightheadedness
+syncope|fainting|passing out
+delayed capillary refill|prolonged capillary refill|slow capillary refill
+narrowing pulse pressure|narrowed pulse pressure|decreased pulse pressure
+orthostatic hypotension|postural hypotension|orthostatic changes
+diaphoresis|sweating
+thirst
+melena|black tarry stools|tarry stools|black stools|melaena
+hematochezia|bright red blood per rectum|brbpr|rectal bleeding|bloody stool|blood in stool|haematochezia
+hematemesis|vomiting blood|bloody vomit|haematemesis
+coffee ground emesis|coffee-ground vomitus|coffee ground vomit
+hemoptysis|coughing up blood|haemoptysis|blood in sputum
+hematuria|blood in urine|haematuria|red urine|pink urine
+petechiae
+ecchymosis|bruising|bruises|easy bruising
+purpura
+hematoma|haematoma|expanding hematoma
+epistaxis|nosebleed|nose bleed
+bleeding gums|gingival bleeding|gum bleeding
+oozing from puncture sites|oozing from iv site|bleeding from iv site|oozing from line sites
+saturated dressing|blood-soaked dressing|dressing saturated with blood|bleeding through dressing
+frank bleeding|visible bleeding|overt bleeding|active bleeding
+blood pooling under patient|blood under patient|pooling of blood|blood on bed linens
+increased abdominal girth|abdominal distension|abdominal distention|distended abdomen
+abdominal rigidity|rigid abdomen|board-like abdomen
+cullen sign|cullen's sign|periumbilical ecchymosis|periumbilical bruising
+grey turner sign|grey turner's sign|gray turner sign|flank ecchymosis|flank bruising
+kehr sign|kehr's sign|referred left shoulder pain
+flank pain|back pain
+hypovolemic shock|hemorrhagic shock|haemorrhagic shock|shock
+cyanosis
+mottled skin|mottling
+cool extremities|cold extremities
+decreased peripheral pulses|absent peripheral pulses|diminished pulses
+low central venous pressure|decreased cvp|low cvp
+flat neck veins|flat jugular veins|collapsed neck veins
+weakness|fatigue
+shortness of breath|dyspnea|dyspnoea|air hunger
+sense of impending doom|feeling of impending doom
+nausea
+loss of consciousness|unconsciousness
+anemia|anaemia
+elevated lactate|lactic acidosis|metabolic acidosis
+increased base deficit|base deficit
+elevated bun|increased bun|elevated bun to creatinine ratio
+elevated shock index|shock index
+reticulocytosis|elevated reticulocyte count
+positive fecal occult blood|occult blood|guaiac positive stool|positive guaiac|positive fobt|positive hemoccult
+bloody chest tube drainage|increased chest tube drainage|chest tube output over 100 ml per hour
+bloody drain output|increased drain output|bloody wound drainage
+sanguineous drainage|bright red drainage
+bloody ng drainage|bloody nasogastric aspirate|bright red ng output
+heavy vaginal bleeding|vaginal bleeding|postpartum bleeding
+saturated perineal pad|saturating pads|pad saturated in 15 minutes|saturated pad
+boggy uterus|soft uterus|boggy fundus
+rising fundus|fundus above umbilicus|elevated fundal height
+passing clots|large clots|blood clots
+menorrhagia|heavy menstrual bleeding|heavy periods
+vulvar hematoma|perineal hematoma|perineal pressure
+sudden severe headache|thunderclap headache|worst headache of life
+unequal pupils|fixed dilated pupil|pupil changes|anisocoria
+cushing triad|cushing's triad
+beck's triad|beck triad|muffled heart sounds
+decreased breath sounds|absent breath sounds
+dullness to percussion|dull percussion
+hemoperitoneum|free fluid on fast exam|positive fast exam
+subconjunctival hemorrhage|subconjunctival haemorrhage|red eye
+retinal hemorrhage|retinal haemorrhage
+hyphema|blood in anterior chamber|hyphaema
+hemarthrosis|joint bleeding|swollen painful joint|haemarthrosis
+splinter hemorrhages|splinter haemorrhages
+battle sign|battle's sign|mastoid ecchymosis
+raccoon eyes|periorbital ecchymosis|racoon eyes
+otorrhagia|bleeding from ears|blood from ear
+hematospermia|hemospermia|blood in semen
+cephalohematoma|cephalhaematoma|cephalohaematoma
+mucosal bleeding|bleeding from mucous membranes
+oral blood blisters|wet purpura|blood blisters in mouth
+prolonged bleeding|prolonged bleeding from cuts|bleeding that will not stop
+swelling at surgical site|surgical site swelling|incisional swelling
+`, "2026-12-01");
+
+P("Name a nursing documentation or charting term","nursing","",`
+soap|soap note|soap charting|subjective objective assessment plan
+soapie|soapier|soapie note
+sbar|situation background assessment recommendation|isbar|isbarr|sbar report
+dar|focus charting|focus dar|data action response|focus note
+pie|pie charting|problem intervention evaluation
+apie|apie charting|assessment problem intervention evaluation
+charting by exception|cbe|documentation by exception
+narrative charting|narrative note|narrative documentation|narrative
+late entry|late charting
+medication administration record|mar|emar|electronic medication administration record
+flowsheet|flow sheet|flowsheets
+incident report|occurrence report|unusual occurrence report|safety event report|adverse event report
+intake and output record|intake and output|i and o|fluid balance chart|i and o record
+kardex|nursing kardex
+nursing care plan|care plan|plan of care|concept map
+electronic health record|ehr|electronic medical record|emr|electronic charting
+single line through error|error correction|line through error|mistaken entry|correcting an error
+problem-oriented medical record|pomr|problem-oriented charting|problem-oriented record
+source-oriented record|source-oriented charting|source-oriented documentation
+core charting|core documentation
+graphic sheet|graphic record|vital signs flow sheet|vital signs record
+admission assessment|admission note|nursing admission history|admission database|nursing database|nursing history
+discharge summary|discharge note
+discharge instructions|discharge teaching
+shift report|handoff report|hand-off report|handoff|change of shift report|hand-off
+bedside report|bedside shift report
+i-pass|ipass
+transfer report|transfer note|transfer form
+progress notes|progress note
+nurses notes|nursing notes|nurse's notes
+verbal order|verbal orders
+telephone order|phone order|telephone orders
+read back|read-back|repeat back|read back and verify
+standing order|standing orders|protocol orders
+prn order|prn|as needed order
+stat order|stat
+critical pathway|clinical pathway|care map|care pathway|caremap
+pathway variance|variance from clinical pathway|variance
+objective data|objective
+subjective data|subjective
+direct quotes|patient quotes|quoting the patient|quotation marks
+factual documentation|avoid opinions|documenting facts
+military time|24-hour clock|24 hour time
+chronological order|chronological charting
+do not use list|do-not-use list|do not use abbreviations|joint commission do not use list
+approved abbreviations|standard abbreviations
+confidentiality|hipaa|privacy
+informed consent|consent form
+advance directive|living will
+code status
+dnr order|dnr|do not resuscitate|do not resuscitate order|dnar|allow natural death
+polst|molst|physician orders for life-sustaining treatment
+restraint documentation|restraint flowsheet|restraint log
+co-signature|cosign|countersignature|countersign
+addendum
+amended entry|amendment
+signature|sign and date
+credentials|professional title
+date and time|time and date|timed entries
+patient identifiers|two identifiers|patient identification
+allergy documentation|allergy list
+nursing assessment|head-to-toe assessment|focused assessment
+nursing diagnosis|nanda|nanda-i
+expected outcomes|goals|outcome criteria|smart goals
+nursing interventions|interventions
+evaluation
+nursing process|adpie|adpie charting
+problem list
+interdisciplinary notes|multidisciplinary notes|integrated progress notes|collaborative notes
+if it wasn't documented it wasn't done|not documented not done|if it isn't charted it wasn't done
+never chart in advance|charting in advance|pre-charting|charting ahead
+no blank spaces|draw line through blank space|leave no blank lines
+no correction fluid|no white-out|no erasing|never erase
+chart only your own care|never chart for others|document only your own care
+black ink|permanent ink
+legibility|legible handwriting
+point-of-care documentation|bedside charting|point of care charting
+real-time charting|contemporaneous documentation|timely documentation
+medical record|chart|patient chart|health record|clinical record|legal record
+chart audit|chart check|24-hour chart check|documentation audit
+audit trail|access log
+end-of-shift note|shift summary|end of shift summary
+report sheet|brain sheet|worksheet
+minimum data set|mds
+nursing minimum data set|nmds
+oasis|outcome and assessment information set
+nursing interventions classification|nic
+nursing outcomes classification|noc
+standardized nursing language|standardised nursing language
+medication reconciliation|med rec|med reconciliation
+controlled substance count|narcotic count|count sheet|narcotic log|controlled substance record
+witnessed waste|narcotic waste|wasted medication|waste documentation
+blood transfusion record|transfusion record|blood administration record
+wound assessment record|wound documentation|wound flowsheet|wound care record
+blood glucose flowsheet|glucose log|diabetic flowsheet|accu-chek log
+neuro checks|neurological flowsheet|neuro flowsheet|neuro check record
+code record|code sheet|resuscitation record|code blue record
+death documentation|postmortem record|pronouncement of death note
+against medical advice form|ama form|leaving against medical advice|ama
+refusal of treatment form|informed refusal|refusal form
+patient education record|teaching record|education documentation|teach-back documentation
+provider orders|physician orders|doctor's orders|order sheet|prescriber orders
+cpoe|computerized provider order entry|computerised provider order entry
+order transcription|transcription|noting orders
+order clarification|clarify order|clarifying an order
+preoperative checklist|pre-op checklist|surgical checklist
+observation chart|obs chart
+early warning score|news2|mews|modified early warning score|national early warning score
+rhythm strip|ecg strip|ekg strip
+charting templates|smart phrases|dot phrases|templates
+copy and paste|copy-forward|cloning|copy forward
+falsification of records|falsifying documentation|altering a chart|record tampering
+documentation omission|omission|missed documentation
+record retention|retention of records
+release of information|roi
+log off|never share password|password security
+fall risk assessment|morse fall scale
+braden scale|pressure injury risk assessment
+glasgow coma scale|gcs
+pain assessment|pain reassessment|pain scale documentation
+`, "2026-12-01");
+
+P("Name a cause of crying or irritability in an infant","nursing","",`
+hunger|hungry|needs to be fed|needs feeding|feeding time
+wet diaper|dirty diaper|soiled diaper|diaper needs changing|wet nappy|dirty nappy
+colic|infant colic|colicky
+teething|tooth eruption|new teeth
+overtired|tiredness|tired|needs sleep|sleepy|fatigue
+gas|trapped wind|wind|needs burping|air swallowing|gassiness
+overstimulation|overstimulated|too much stimulation
+too hot|overheating|overdressed|hyperthermia
+too cold|chilled|hypothermia|underdressed
+need for comfort|wants to be held|needs to be held|loneliness|wants attention
+boredom|bored|understimulation
+pain
+diaper rash|nappy rash|diaper dermatitis
+otitis media|ear infection|middle ear infection|acute otitis media
+fever|pyrexia
+reflux|gerd|gastroesophageal reflux|infant reflux|spitting up|gastro-oesophageal reflux
+constipation
+cow's milk protein allergy|milk allergy|cmpa|milk protein allergy
+lactose intolerance
+illness|sick|sickness
+common cold|cold|upper respiratory infection|uri|viral infection
+nasal congestion|stuffy nose|blocked nose|stuffy nose from cold
+urinary tract infection|uti
+meningitis|bacterial meningitis
+sepsis|neonatal sepsis
+intussusception
+pyloric stenosis
+hair tourniquet|hair tourniquet syndrome|toe tourniquet
+corneal abrasion|scratched eye
+neonatal abstinence syndrome|nas|neonatal opioid withdrawal syndrome|nows|drug withdrawal|withdrawal|opioid withdrawal
+fracture|fractures|broken bone
+child abuse|abuse|nonaccidental trauma|nat|non-accidental injury|physical abuse
+shaken baby syndrome|abusive head trauma
+incarcerated hernia|incarcerated inguinal hernia|strangulated hernia
+inguinal hernia|hernia
+testicular torsion
+volvulus|midgut volvulus|malrotation
+hirschsprung disease|hirschsprung's disease
+necrotizing enterocolitis|nec|necrotising enterocolitis
+gastroenteritis|stomach bug|stomach flu|vomiting and diarrhea
+thrush|oral thrush|oral candidiasis
+hand foot and mouth disease|hfmd
+herpetic gingivostomatitis|stomatitis|mouth sores
+herpangina
+bronchiolitis|rsv|respiratory syncytial virus
+pneumonia
+influenza|flu
+pertussis|whooping cough
+roseola|roseola infantum
+growth spurt|cluster feeding
+separation anxiety
+stranger anxiety
+immunization|vaccination|shots|vaccine reaction|post-vaccination|vaccines
+circumcision|circumcision pain
+insect bite|bug bite|insect sting|mosquito bite
+tight clothing|uncomfortable clothing|scratchy clothing|clothing too tight|tight diaper
+eczema|atopic dermatitis|itchy skin
+heat rash|prickly heat|miliaria
+sunburn
+hypoglycemia|low blood sugar|hypoglycaemia
+dehydration
+heart failure|congestive heart failure
+supraventricular tachycardia|svt
+anomalous left coronary artery|alcapa
+congenital heart disease|congenital heart defect
+hypocalcemia|hypocalcaemia|neonatal hypocalcemia
+hypernatremia|hypernatraemia
+neonatal thyrotoxicosis|hyperthyroidism|neonatal graves disease
+hydrocephalus
+increased intracranial pressure|raised intracranial pressure|increased icp
+intracranial hemorrhage|subdural hematoma|brain bleed|intracranial haemorrhage
+kernicterus|bilirubin encephalopathy
+phenylketonuria|pku
+inborn error of metabolism|metabolic disorder
+lead poisoning
+caffeine exposure|caffeine in breast milk|maternal caffeine
+formula intolerance|soy protein allergy|soy allergy
+food allergy|allergic reaction
+overfeeding
+low milk supply|insufficient milk|not getting enough milk|underfeeding
+poor latch|latch problems|latching difficulty
+tongue tie|ankyloglossia
+anal fissure
+foreign body in eye|eyelash in eye
+septic arthritis
+osteomyelitis
+cellulitis
+nursemaid's elbow|radial head subluxation
+clavicle fracture|broken collarbone
+birth injury|birth trauma
+infantile spasms|west syndrome
+esophagitis|oesophagitis
+loud noises|noise|loud environment
+bright lights
+change in routine|disrupted routine|change in environment
+parental stress|caregiver stress|stressed parents
+period of purple crying|purple crying|normal crying peak
+evening fussiness|witching hour
+need to suck|sucking need|non-nutritive sucking|wants pacifier
+developmental leap|wonder weeks|developmental milestone
+sleep regression
+abdominal pain|tummy ache|stomach ache
+kawasaki disease
+encephalitis
+paraphimosis
+iron deficiency anemia|iron deficiency anaemia
+rickets|vitamin d deficiency
+prenatal cocaine exposure|cocaine exposure
+neonatal ssri withdrawal|poor neonatal adaptation syndrome|ssri exposure
+fetal alcohol spectrum disorder|fasd|fetal alcohol syndrome
+`, "2026-12-01");
+
+P("Name a cause of dry skin","nursing","",`
+aging|older age|elderly skin|advanced age|old age
+cold weather|winter|low humidity|dry air
+hot showers|hot baths|hot water
+frequent bathing|overbathing|frequent showering|long showers|long baths
+harsh soaps|soap|detergent soaps|deodorant soaps
+dehydration|inadequate fluid intake|not drinking enough water|fluid volume deficit
+hypothyroidism|underactive thyroid|myxedema|myxoedema
+diabetes|diabetes mellitus
+eczema|atopic dermatitis
+psoriasis
+contact dermatitis|irritant dermatitis|allergic contact dermatitis
+frequent hand washing|handwashing|frequent handwashing
+hand sanitizer|alcohol-based hand sanitizer|alcohol hand rub
+chronic kidney disease|kidney disease|renal failure|ckd|esrd|uremia|uraemia
+dialysis|hemodialysis|haemodialysis
+malnutrition|poor nutrition|nutritional deficiency
+vitamin a deficiency
+essential fatty acid deficiency|efad|omega-3 deficiency
+zinc deficiency
+niacin deficiency|pellagra
+iron deficiency|iron deficiency anemia|iron deficiency anaemia
+diuretics|water pills
+isotretinoin|accutane
+topical retinoids|tretinoin|retin-a|retinoids|retinol
+statins
+chemotherapy
+radiation therapy|radiation|radiotherapy|radiation dermatitis
+ichthyosis|ichthyosis vulgaris
+sun exposure|uv exposure|sunburn|sun damage
+wind|windburn
+air conditioning
+central heating|indoor heating|heaters|forced air heating
+swimming|chlorine|chlorinated pools|pool water
+smoking|tobacco use
+menopause|low estrogen|low oestrogen|estrogen deficiency
+genetics|family history|heredity
+hiv|hiv infection
+sjogren syndrome|sjogren's syndrome
+liver disease|cirrhosis
+anorexia nervosa|eating disorder
+hypoparathyroidism
+scleroderma|systemic sclerosis
+fragrances|perfumed products|scented lotions|fragranced products
+alcohol-containing products|alcohol toners|astringents
+over-exfoliation|exfoliation|scrubbing|harsh scrubs
+wool|rough fabrics
+laundry detergent|harsh detergents
+antihistamines
+anticholinergics|anticholinergic medications
+benzoyl peroxide
+salicylic acid
+egfr inhibitors|cetuximab|erlotinib|targeted cancer therapy
+aromatase inhibitors|tamoxifen|hormone therapy
+alcohol use|alcohol consumption
+anhidrosis|hypohidrosis|decreased sweating
+peripheral neuropathy|diabetic neuropathy|autonomic neuropathy
+peripheral arterial disease|peripheral vascular disease|arterial insufficiency
+asteatotic eczema|eczema craquele|winter itch
+keratosis pilaris
+down syndrome|trisomy 21
+hodgkin lymphoma|lymphoma
+tinea pedis|athlete's foot|fungal infection|tinea
+air travel|airplane cabins
+high altitude
+desert climate|arid climate|dry climate
+rubbing dry with towel|towel rubbing
+shaving
+not moisturizing|lack of moisturizer|not using lotion|not moisturising
+wet work|occupational wet work
+chemical exposure|solvents|cleaning products|industrial chemicals
+hard water
+bubble baths
+vitamin c deficiency|scurvy
+biotin deficiency
+post-term newborn|postmature infant|postmaturity|post-term infant
+xeroderma pigmentosum
+x-linked ichthyosis
+lamellar ichthyosis
+harlequin ichthyosis
+netherton syndrome
+hyperglycemia|high blood sugar|uncontrolled diabetes
+hiv antiretrovirals|protease inhibitors
+lithium
+cimetidine
+hydroxyurea
+clofazimine
+nicotinic acid
+sarcoidosis
+leprosy|hansen disease
+lupus|systemic lupus erythematosus
+`, "2026-12-01");
+
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */
 
 /* ---- deeper answer lists for the 2026-10-31 batch (added answers are the rarer ones) ---- */

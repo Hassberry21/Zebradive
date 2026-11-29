@@ -8086,3 +8086,200 @@ crowdAlias("Name a birth control method", "paragard", "copper coil|copper iud");
 crowdAlias("Name a birth control method", "plan b", "ec|emergency contraception");  // 2026-11-28 · 1 player(s) · same answer
 crowdAlias("Name a birth control method", "nuvaring", "estrogen ring|vaginal ring");  // 2026-11-28 · 1 player(s) · same answer
 crowdAlias("Name a birth control method", "patch", "transdermal patch");  // 2026-11-28 · 1 player(s) · same answer
+
+// ===== 2026-11-29 nightly review =====
+crowdAlias("Name a classification system or index used in dentistry", "fdi tooth numbering", "fdi|fdi notation");  // 2026-11-29 · 23 players · same as fdi tooth numbering
+crowdAlias("Name a cause of trismus", "tmj disorder", "tmj|tmd");  // 2026-11-29 · 15 players · same as tmj disorder
+crowdAlias("Name a landmark clinical trial or famous medical study", "tuskegee syphilis study", "tuskeegee|tuskagee|tuskegee|tuskegee syphillis|tuskegee study");  // 2026-11-29 · 13 players · same as tuskegee syphilis study
+crowdAlias("Name a cause of facial swelling", "oral cancer", "cancer|malignancy");  // 2026-11-29 · 11 players · same as oral cancer
+crowdAlias("Name a cause of trismus", "oral cancer", "cancer");  // 2026-11-29 · 9 players · same as oral cancer
+crowdAlias("Name a cause of trismus", "third molar extraction", "extraction|tooth extraction|dental extraction");  // 2026-11-29 · 9 players · same as third molar extraction
+crowdAlias("Name a cause of oral candidiasis", "inhaled corticosteroids", "inhaler|inhalers|steroid inhaler");  // 2026-11-29 · 9 players · same as inhaled corticosteroids
+crowdAlias("Name a cause of low calcium (hypocalcemia)", "inadequate dietary calcium", "diet");  // 2026-11-29 · 7 players · same as inadequate dietary calcium
+crowdAlias("Name a healthy habit", "eating vegetables", "vegetables");  // 2026-11-29 · 6 players · same as eating vegetables
+crowdAlias("Name a test or finding in CSF, pleural, ascitic or joint fluid analysis", "red blood cell count", "rbc|rbcs");  // 2026-11-29 · 6 players · same as red blood cell count
+crowdAlias("Name a healthy habit", "eating a balanced diet", "diet|healthy diet");  // 2026-11-29 · 6 players · same as eating a balanced diet
+crowdAlias("Name a cause of trismus", "bruxism", "grinding|teeth grinding");  // 2026-11-29 · 6 players · same as bruxism
+crowdAlias("Name a head and neck embryology term", "tooth bud", "bud|bud stage");  // 2026-11-29 · 5 players · same as tooth bud
+crowdAlias("Name a cause of trismus", "mandible fracture", "fracture|jaw fracture");  // 2026-11-29 · 5 players · same as mandible fracture
+crowdAlias("Name a test or finding in CSF, pleural, ascitic or joint fluid analysis", "cell count", "wbc|wbcs|white cell count");  // 2026-11-29 · 6 players · same as cell count
+crowdAlias("Name a cause of trismus", "inferior alveolar nerve block", "la|local anesthetic|local anaesthetic|local anesthetic injection");  // 2026-11-29 · 5 players · same as inferior alveolar nerve block
+crowdAlias("Name a head and neck embryology term", "pharyngeal arch", "arch|branchial arch");  // 2026-11-29 · 4 players · same as pharyngeal arch
+crowdAlias("Name a healthcare profession", "physiatrist", "pmr|pm&r|pm and r");  // 2026-11-29 · 8 players · same as physiatrist
+crowdAlias("Name a cause of facial swelling", "jaw tumor", "tumor");  // 2026-11-29 · 4 players · same as jaw tumor
+crowdAlias("Name a cause of trismus", "dental abscess", "abscess");  // 2026-11-29 · 4 players · same as dental abscess
+crowdAlias("Name an endocrine or reproductive physiology term", "ovum", "egg");  // 2026-11-29 · 4 players · same as ovum
+crowdAlias("Name an ENT or head and neck procedure", "ear wax removal", "ear cleaning");  // 2026-11-29 · 4 players · same as ear wax removal
+crowdAlias("Name a cause of hiccups", "gastric distension", "gas");  // 2026-11-29 · 4 players · same as gastric distension
+crowdAlias("Name a respiratory physiology term", "elastic recoil", "elasticity");  // 2026-11-29 · 4 players · same as elastic recoil
+crowdAlias("Name a cause of hiccups", "excitement", "scared|fright");  // 2026-11-29 · 4 players · same as excitement
+crowdAlias("Name a dental charting term or tooth surface", "caries icdas", "icdas");  // 2026-11-29 · 4 players · same as caries icdas
+crowdAlias("Name a healthy habit", "limiting alcohol", "no alcohol");  // 2026-11-29 · 4 players · same as limiting alcohol
+crowdAlias("Name a part of the head or face", "styloid process", "styloid");  // 2026-11-29 · 4 players · same as styloid process
+crowdAlias("Name a unit of measurement used in medicine", "millimeter", "mm");  // 2026-11-29 · 4 players · same as millimeter
+crowdAlias("Name a cause of trismus", "surgical trauma", "surgery|post surgical");  // 2026-11-29 · 4 players · same as surgical trauma
+crowdAlias("Name a dental emergency", "pulp exposure", "exposed pulp");  // 2026-11-29 · 4 players · same as pulp exposure
+crowdAlias("Name a cause of oral candidiasis", "high sugar diet", "sugar");  // 2026-11-29 · 4 players · same as high sugar diet
+crowdAlias("Name a reason to limit epinephrine in local anesthetic", "high blood pressure", "blood pressure");  // 2026-11-29 · 3 players · same as high blood pressure
+crowdAlias("Name something found in a hospital room", "blood pressure cuff", "bo cuff|bp cuff");  // 2026-11-29 · 3 players · same as blood pressure cuff
+crowdAlias("Name a paraneoplastic syndrome", "cushing", "acth|ectopic acth");  // 2026-11-29 · 3 players · same as cushing
+crowdAlias("Name a drug that causes dry mouth", "ssris", "zoloft");  // 2026-11-29 · 3 players · same as ssris
+crowdAlias("Name a preventive screening test", "colonoscopy", "colon cancer|colon cancer screen|colon cancer screening");  // 2026-11-29 · 6 players · same as colonoscopy
+crowdAlias("Name a cough or cold product", "codeine cough syrup", "codiene|codeine");  // 2026-11-29 · 3 players · same as codeine cough syrup
+crowdAlias("Name an embryologic structure", "blastocyst", "blastula");  // 2026-11-29 · 3 players · same as blastocyst
+crowdAlias("Name an autosomal dominant disease", "von hippel lindau", "vhl");  // 2026-11-29 · 3 players · same as von hippel lindau
+crowdAlias("Name a poisoning or toxic exposure", "superwarfarin rodenticide", "rat poison");  // 2026-11-29 · 3 players · same as superwarfarin rodenticide
+crowdAlias("Name a hip replacement precaution", "don't cross legs", "crossing legs|no crossing legs");  // 2026-11-29 · 3 players · same as don't cross legs
+crowdAlias("Name a symptom of a heart attack", "sense of impending doom", "doom|impending doom");  // 2026-11-29 · 3 players · same as sense of impending doom
+crowdAlias("Name a cause of acute pancreatitis", "medications", "drugs");  // 2026-11-29 · 3 players · same as medications
+crowdAlias("Name a sign of digoxin toxicity", "halos around lights", "halo vision");  // 2026-11-29 · 3 players · same as halos around lights
+crowdAlias("Name a common reason for a primary care visit", "annual physical", "yearly|yearly physical");  // 2026-11-29 · 3 players · same as annual physical
+crowdAlias("Name a nutrient deficiency disease", "vitamin b12 deficiency", "cobalamin|cobalamin deficiency");  // 2026-11-29 · 3 players · same as vitamin b12 deficiency
+crowdAlias("Name a cause of eosinophilia", "parasites", "worm|worms");  // 2026-11-29 · 3 players · same as parasites
+crowdAlias("Name a cause of nephrotic syndrome", "hepatitis b", "hbv");  // 2026-11-29 · 3 players · same as hepatitis b
+crowdAlias("Name an eye disease or condition", "pink eye", "pinkeye");  // 2026-11-29 · 3 players · same as pink eye
+crowdAlias("Name a virus that infects humans", "hepatitis a", "hep a");  // 2026-11-29 · 3 players · same as hepatitis a
+crowdAlias("Name a sign of meningitis", "confusion", "altered mental status|ams");  // 2026-11-29 · 3 players · same as confusion
+crowdAlias("Name a drug that causes SIADH", "escitalopram", "lexapro");  // 2026-11-29 · 3 players · same as escitalopram
+crowdAlias("Name a drug that causes SIADH", "nsaids", "ibuprofen");  // 2026-11-29 · 3 players · same as nsaids
+crowdAlias("Name a type of IV fluid", "d5w", "dw5");  // 2026-11-29 · 3 players · same as d5w
+crowdAlias("Name a cause of thrombocytopenia", "leukemia", "cll");  // 2026-11-29 · 3 players · same as leukemia
+crowdAlias("Name an oral histology term", "stratum basale", "basal cell|basal cell layer|basal layer|basal");  // 2026-11-29 · 3 players · same as stratum basale
+crowdAlias("Name a head and neck embryology term", "ectomesenchyme", "mesenchyme");  // 2026-11-29 · 2 players · same as ectomesenchyme
+crowdAlias("Name a cause of oral candidiasis", "old age", "age");  // 2026-11-29 · 2 players · same as old age
+crowdAlias("Name a part of a tooth", "dentinoenamel junction", "edj");  // 2026-11-29 · 1 player · same as dentinoenamel junction
+crowdAlias("Name a part of the heart", "cardiomyocytes", "myocardiocyte");  // 2026-11-29 · 1 player · same as cardiomyocytes
+crowdAlias("Name a preventive screening test", "diabetes screening", "rbs measurement|random blood sugar");  // 2026-11-29 · 1 player · same as diabetes screening
+crowdAlias("Name a pulpal or periapical diagnosis", "acute apical abscess", "acute abcess|acute abscess");  // 2026-11-29 · 1 player · same as acute apical abscess
+crowdAlias("Name a question on a dental health history form", "hormone therapy", "contraceptive pill|contraceptives");  // 2026-11-29 · 2 players · same as hormone therapy
+crowdAlias("Name a reason to limit epinephrine in local anesthetic", "arrhythmia", "atrial fibrillation|atrial fibrilliation|afib");  // 2026-11-29 · 1 player · same as arrhythmia
+crowdAlias("Name a sign of a dental infection", "periapical lesion on x ray", "radicular lesion");  // 2026-11-29 · 1 player · same as periapical lesion on x ray
+crowdAlias("Name a sign of a dental infection", "radiolucent lesion", "radiolucency");  // 2026-11-29 · 1 player · same as radiolucent lesion
+crowdAlias("Name a sign of digoxin toxicity", "loss of appetite", "appetite");  // 2026-11-29 · 1 player · same as loss of appetite
+crowdAlias("Name a systemic disease with oral signs", "crohns disease", "inflammatory bowel disease|ibd");  // 2026-11-29 · 1 player · same as crohns disease
+crowdAlias("Name a test or finding in CSF, pleural, ascitic or joint fluid analysis", "polarized light microscopy", "birefringence");  // 2026-11-29 · 1 player · same as polarized light microscopy
+crowdAlias("Name a test or finding in CSF, pleural, ascitic or joint fluid analysis", "synovial c reactive protein", "crp");  // 2026-11-29 · 1 player · same as synovial c reactive protein
+crowdAlias("Name a test or finding in CSF, pleural, ascitic or joint fluid analysis", "monosodium urate crystals", "negative birefringence");  // 2026-11-29 · 1 player · same as monosodium urate crystals
+crowdAlias("Name a test or finding in CSF, pleural, ascitic or joint fluid analysis", "total tau", "tau");  // 2026-11-29 · 1 player · same as total tau
+crowdAlias("Name a therapeutic or procedural maneuver (like the Epley or McRoberts maneuver)", "modified valsalva maneuver", "modified valsala|modified valsalva");  // 2026-11-29 · 1 player · same as modified valsalva maneuver
+crowdAlias("Name a type of exercise or therapeutic exercise", "swimming", "underwater aerobics|water aerobics|aqua aerobics");  // 2026-11-29 · 1 player · same as swimming
+crowdAlias("Name a unit of measurement used in medicine", "kilopascal", "pascal|pascals");  // 2026-11-29 · 2 players · same as kilopascal
+crowdAlias("Name an endodontic term", "perio endo lesion", "combined lesion");  // 2026-11-29 · 1 player · same as perio endo lesion
+crowdAlias("Name an endodontic term", "edta", "edta gel");  // 2026-11-29 · 1 player · same as edta
+crowdAlias("Name an endodontic term", "protaper", "protaper gold");  // 2026-11-29 · 1 player · same as protaper
+crowdAlias("Name an operative or restorative dentistry term", "galvanism", "galvanic shock");  // 2026-11-29 · 1 player · same as galvanism
+crowdAlias("Name an oral histology term", "hertwig epithelial root sheath", "epithelial sheath|hertzwig|hertwig");  // 2026-11-29 · 2 players · same as hertwig epithelial root sheath
+crowdAlias("Name an oral histology term", "keratinized epithelium", "keratinized squamous eptihelium|keratinized squamous epithelium");  // 2026-11-29 · 1 player · same as keratinized epithelium
+crowdAlias("Name an oral histology term", "dental lamina", "lamina dentalis");  // 2026-11-29 · 1 player · same as dental lamina
+crowdAlias("Name an orthodontic treatment or biomechanics term", "habit appliance", "hay rake");  // 2026-11-29 · 1 player · same as habit appliance
+crowdAlias("Name a body structure named after a person (anatomical eponym)", "artery of adamkiewicz", "adamkewiechz");  // 2026-11-29 · 1 player · same as artery of adamkiewicz
+crowdAlias("Name a body structure named after a person (anatomical eponym)", "drummond marginal artery", "artery of drummond");  // 2026-11-29 · 1 player · same as drummond marginal artery
+crowdAlias("Name a body structure named after a person (anatomical eponym)", "broca area", "broccas|brocas area");  // 2026-11-29 · 1 player · same as broca area
+crowdAlias("Name a bone or landmark of the skull", "cribriform plate", "cribiform");  // 2026-11-29 · 1 player · same as cribriform plate
+crowdAlias("Name a bone or landmark of the skull", "inferior nasal concha", "nasal concha");  // 2026-11-29 · 1 player · same as inferior nasal concha
+crowdAlias("Name a cause of ear pain", "foreign body in ear", "forign body|foreign body");  // 2026-11-29 · 1 player · same as foreign body in ear
+crowdAlias("Name a cause of ear pain", "ear trauma", "trauma");  // 2026-11-29 · 1 player · same as ear trauma
+crowdAlias("Name a cause of facial swelling", "pleomorphic adenoma", "adenoma");  // 2026-11-29 · 1 player · same as pleomorphic adenoma
+crowdAlias("Name a cause of facial swelling", "periapical abscess", "chronic apical abscess");  // 2026-11-29 · 1 player · same as periapical abscess
+crowdAlias("Name a cause of facial swelling", "swollen lymph nodes", "lymph node");  // 2026-11-29 · 1 player · same as swollen lymph nodes
+crowdAlias("Name a cause of hiccups", "eating too fast", "drink water too fast|drinking too fast");  // 2026-11-29 · 1 player · same as eating too fast
+crowdAlias("Name a cause of jaw or facial pain", "tmj ankylosis", "ankyloses|ankylosis");  // 2026-11-29 · 1 player · same as tmj ankylosis
+crowdAlias("Name a cause of jaw or facial pain", "giant cell arteritis", "arteritis");  // 2026-11-29 · 1 player · same as giant cell arteritis
+crowdAlias("Name a cause of jaw or facial pain", "tooth abscess", "dental sepsis");  // 2026-11-29 · 1 player · same as tooth abscess
+crowdAlias("Name a cause of jaw or facial pain", "myofascial pain", "myalgic|myalgia");  // 2026-11-29 · 1 player · same as myofascial pain
+crowdAlias("Name a cause of jaw or facial pain", "persistent idiopathic facial pain", "pifp");  // 2026-11-29 · 1 player · same as persistent idiopathic facial pain
+crowdAlias("Name a cause of jaw or facial pain", "tmj disorder", "temporalmandibular joint dysfunction|temporomandibular joint dysfunction");  // 2026-11-29 · 1 player · same as tmj disorder
+crowdAlias("Name a cause of jaw or facial pain", "cluster headache", "trigeminal autonomic cephalalgia|tac");  // 2026-11-29 · 1 player · same as cluster headache
+crowdAlias("Name a cause of oral candidiasis", "immunosuppression", "immunosupresent|immunosuppressed");  // 2026-11-29 · 1 player · same as immunosuppression
+crowdAlias("Name a cause of oral candidiasis", "malnutrition", "nutrient deficiency");  // 2026-11-29 · 1 player · same as malnutrition
+crowdAlias("Name a cause of ST elevation", "cardiac contusion", "contusion");  // 2026-11-29 · 1 player · same as cardiac contusion
+crowdAlias("Name a cause of tooth discoloration", "chlorhexidine", "mouth wash|mouthwash");  // 2026-11-29 · 1 player · same as chlorhexidine
+crowdAlias("Name a cause of trismus", "tmj arthritis", "arthritis");  // 2026-11-29 · 1 player · same as tmj arthritis
+crowdAlias("Name a cause of trismus", "hematoma", "masseteric space bleed|masseteric hematoma");  // 2026-11-29 · 1 player · same as hematoma
+crowdAlias("Name a classic triad, tetrad or pentad in medicine", "beck triad", "becks|beclks|beck's");  // 2026-11-29 · 2 players · same as beck triad
+crowdAlias("Name a classic triad, tetrad or pentad in medicine", "kartagener triad", "ciliary dyskinesia|primary ciliary dyskinesia");  // 2026-11-29 · 1 player · same as kartagener triad
+crowdAlias("Name a classic triad, tetrad or pentad in medicine", "female athlete triad", "female athelete|female athlete");  // 2026-11-29 · 1 player · same as female athlete triad
+crowdAlias("Name a classic triad, tetrad or pentad in medicine", "virchow triad", "virchpw");  // 2026-11-29 · 1 player · same as virchow triad
+crowdAlias("Name a classic triad, tetrad or pentad in medicine", "whipple triad", "whipple");  // 2026-11-29 · 1 player · same as whipple triad
+crowdAlias("Name a classification system or index used in dentistry", "gv black classification", "classec by black|black classification|blacks classification");  // 2026-11-29 · 1 player · same as gv black classification
+crowdAlias("Name a classification system or index used in dentistry", "mallampati classification", "malampati");  // 2026-11-29 · 1 player · same as mallampati classification
+crowdAlias("Name a classification system or index used in dentistry", "simplified oral hygiene index", "oral hygiene index|ohi|vermillion-greene|greene and vermillion|greene vermillion index");  // 2026-11-29 · 2 players · same as simplified oral hygiene index
+crowdAlias("Name a classification system or index used in dentistry", "ramfjord periodontal disease index", "periodontal disease index");  // 2026-11-29 · 1 player · same as ramfjord periodontal disease index
+crowdAlias("Name a classification system or index used in dentistry", "winter classification", "winters lines|war lines|winter lines");  // 2026-11-29 · 1 player · same as winter classification
+crowdAlias("Name a complication of a heart attack", "ventricular free wall rupture", "ventricular rupture");  // 2026-11-29 · 1 player · same as ventricular free wall rupture
+crowdAlias("Name a complication of an organ transplant", "graft versus host disease", "graft vs host disease|gvhd");  // 2026-11-29 · 1 player · same as graft versus host disease
+crowdAlias("Name a dental emergency", "syncope in chair", "vasovagal syncope");  // 2026-11-29 · 1 player · same as syncope in chair
+crowdAlias("Name a dental procedure", "incision and drainage", "abcess draining|abscess drainage");  // 2026-11-29 · 1 player · same as incision and drainage
+crowdAlias("Name a dental procedure", "sealants", "fissure sealant");  // 2026-11-29 · 1 player · same as sealants
+crowdAlias("Name a dental procedure", "gum graft", "recession surgery");  // 2026-11-29 · 1 player · same as gum graft
+crowdAlias("Name a disease of the small or large intestine", "ulcerative colitis", "colitis ulcerosa");  // 2026-11-29 · 1 player · same as ulcerative colitis
+crowdAlias("Name a disease of the small or large intestine", "intestinal lymphangiectasia", "lymphangiectasia");  // 2026-11-29 · 1 player · same as intestinal lymphangiectasia
+crowdAlias("Name a disease of the small or large intestine", "carcinoid tumor", "neuroendocrine tumor");  // 2026-11-29 · 1 player · same as carcinoid tumor
+crowdAlias("Name a disease of the small or large intestine", "duodenal ulcer", "peptic ulcer disease");  // 2026-11-29 · 1 player · same as duodenal ulcer
+crowdAlias("Name a diuretic", "metolazone", "metazolone");  // 2026-11-29 · 1 player · same as metolazone
+crowdAlias("Name a drug that commonly causes constipation", "calcium channel blockers", "ccbs");  // 2026-11-29 · 1 player · same as calcium channel blockers
+crowdAlias("Name a foramen, canal or opening in the body", "mental foramen", "foramina mental");  // 2026-11-29 · 1 player · same as mental foramen
+crowdAlias("Name a landmark clinical trial or famous medical study", "va laryngeal cancer study", "va laryngeal trial|va laryngeal cancer trial");  // 2026-11-29 · 1 player · same as va laryngeal cancer study
+crowdAlias("Name a muscle or musculoskeletal physiology term", "psoas", "iliopsoas");  // 2026-11-29 · 1 player · same as psoas
+crowdAlias("Name a neurosurgical or spine procedure", "craniosynostosis repair", "endoscopic strip craniectomy");  // 2026-11-29 · 1 player · same as craniosynostosis repair
+crowd("Name a classification system or index used in dentistry", 42, "basic periodontal examination|bpe|basic periodontal exam");  // 2026-11-29 · 21 players · UK periodontal screening index
+crowd("Name a classification system or index used in dentistry", 50, "basic erosive wear examination|bewe|basic erosive wear exam");  // 2026-11-29 · 15 players · erosive tooth wear index
+crowd("Name a cause of trismus", 49, "facial trauma|trauma|jaw trauma");  // 2026-11-29 · 11 players · blunt facial trauma limits mouth opening
+crowd("Name an oral histology term", 63, "stratified squamous epithelium|stratified squamous|stratified");  // 2026-11-29 · 7 players · oral mucosal epithelium
+crowd("Name an oral histology term", 66, "epithelial dysplasia|dysplasia");  // 2026-11-29 · 6 players · core oral histopathology term
+crowd("Name an oral histology term", 69, "hematoxylin and eosin|eosin|h&e|h&e stain|h and e");  // 2026-11-29 · 5 players · standard histology stain
+crowd("Name a piece of equipment in a dental office", 83, "gloves|exam gloves");  // 2026-11-29 · 4 players · PPE in dental office
+crowd("Name a syndrome with dental manifestations", 56, "crohn disease|crohns|crohn's disease|crohns disease");  // 2026-11-29 · 4 players · oral cobblestoning
+crowd("Name an autosomal dominant disease", 65, "liddle syndrome|liddle");  // 2026-11-29 · 4 players · AD ENaC disorder
+crowd("Name a pharmacokinetics or pharmacology term", 73, "minimum alveolar concentration|mac");  // 2026-11-29 · 3 players · pharmacology term
+crowd("Name a tract, nucleus or pathway in the nervous system", 75, "basal ganglia");  // 2026-11-29 · 3 players · group of nuclei
+crowd("Name a restraint or restraint alternative", 85, "midazolam|versed");  // 2026-11-29 · 3 players · chemical restraint drug, like lorazepam
+crowd("Name something found in a hospital room", 85, "tongue depressor");  // 2026-11-29 · 3 players · hospital room item
+crowd("Name a lung disease", 92, "trali|transfusion related acute lung injury");  // 2026-11-29 · 3 players · acute lung injury
+crowd("Name a tumor marker", 71, "gfap|glial fibrillary acidic protein");  // 2026-11-29 · 3 players · IHC glial marker
+crowd("Name a structure seen on a panoramic radiograph", 60, "teeth");  // 2026-11-29 · 3 players · seen on every panoramic
+crowd("Name a head and neck embryology term", 75, "bell stage|bell phase");  // 2026-11-29 · 3 players · tooth development stage
+crowd("Name a cause of facial swelling", 81, "radicular cyst|periapical cyst");  // 2026-11-29 · 2 players · most common odontogenic cyst
+crowd("Name a classic triad, tetrad or pentad in medicine", 87, "meltzer triad|meltzer's triad|cryoglobulinemia triad");  // 2026-11-29 · 2 players · purpura, arthralgia, weakness in cryoglobulinemia
+crowd("Name a skin tumor or growth (benign or malignant)", 86, "marjolin ulcer|marjolins ulcer|marjolin");  // 2026-11-29 · 2 players · SCC arising in chronic scar
+crowd("Name an orthodontic treatment or biomechanics term", 88, "bimaxillary protrusion|bimax");  // 2026-11-29 · 2 players · ortho term
+crowd("Name an orthodontic treatment or biomechanics term", 88, "malocclusion|malocclsuion");  // 2026-11-29 · 2 players · ortho term
+crowd("Name a classification system or index used in dentistry", 84, "challacombe scale|challacombe scale of clinical oral dryness|challacombe");  // 2026-11-29 · 2 players · clinical oral dryness scale
+crowd("Name a head and neck embryology term", 81, "amelogenesis|amelogensis");  // 2026-11-29 · 2 players · enamel formation
+crowd("Name a nursing organization or professional association", 91, "australian nursing and midwifery federation|anmf");  // 2026-11-29 · 1 player · nursing union/association
+crowd("Name a nursing organization or professional association", 91, "nanda international|nanda|nanda-i");  // 2026-11-29 · 1 player · nursing diagnosis association
+crowd("Name a nursing organization or professional association", 91, "nursing and midwifery board of ireland|nmbi|nursing board of ireland|nursing bord of ireland");  // 2026-11-29 · 1 player · Irish nursing regulator
+crowd("Name a nursing organization or professional association", 91, "registered nurses association of ontario|rnao");  // 2026-11-29 · 1 player · nursing association
+crowd("Name a nursing scale or assessment tool", 93, "vanderbilt adhd rating scale|vanderbilt");  // 2026-11-29 · 1 player · ADHD rating scale
+crowd("Name a part of a tooth", 94, "cementodentinal junction|cdj|dentinocemental junction");  // 2026-11-29 · 1 player · tooth junction
+crowd("Name a part of a tooth", 94, "odontoblastic process|tomes fiber|tomes fibre");  // 2026-11-29 · 1 player · odontoblast extension in tubule
+crowd("Name a part of the brain", 97, "pre-botzinger complex|pre-botzinger|pre botzinger complex|prebotzinger complex");  // 2026-11-29 · 1 player · medullary respiratory rhythm generator
+crowd("Name a part of the head or face", 89, "anterior nasal spine");  // 2026-11-29 · 1 player · facial landmark
+crowd("Name a part of the head or face", 89, "choanae|choana");  // 2026-11-29 · 1 player · posterior nasal apertures
+crowd("Name a part of the head or face", 89, "corrugator supercilii|corrugator supercillus|corrugator");  // 2026-11-29 · 1 player · facial muscle
+crowd("Name a part of the head or face", 89, "foramen rotundum");  // 2026-11-29 · 1 player · skull foramen
+crowd("Name a part of the head or face", 89, "lateral pterygoid");  // 2026-11-29 · 1 player · mastication muscle
+crowd("Name a part of the head or face", 89, "medial pterygoid");  // 2026-11-29 · 1 player · mastication muscle
+crowd("Name a part of the head or face", 89, "oral vestibule|orl vestibule");  // 2026-11-29 · 1 player · oral cavity region
+crowd("Name a part of the head or face", 89, "risorius");  // 2026-11-29 · 1 player · facial muscle
+crowd("Name a part of the head or face", 89, "stensen duct|stensens duct|stentons duct|parotid duct");  // 2026-11-29 · 1 player · parotid duct
+crowd("Name a part of the head or face", 89, "wharton duct|whartons duct|submandibular duct");  // 2026-11-29 · 1 player · submandibular duct
+crowd("Name a part of the heart", 97, "coumadin ridge|ridge of coumadin|warfarin ridge|left lateral ridge");  // 2026-11-29 · 1 player · LA ridge between LAA and LSPV
+crowd("Name a periodontal term or condition", 94, "combination defect|combined osseous defect");  // 2026-11-29 · 1 player · periodontal bony defect
+crowd("Name a pharmaceutical company", 83, "aurinia pharmaceuticals|aurinia");  // 2026-11-29 · 1 player · pharma company
+crowd("Name a pharmaceutical company", 83, "egis pharmaceuticals|egis");  // 2026-11-29 · 1 player · pharma company
+crowd("Name a pharmaceutical company", 83, "innoviva|inoviva");  // 2026-11-29 · 1 player · pharma company
+crowd("Name a pharmaceutical company", 83, "marksans pharma|marksans");  // 2026-11-29 · 1 player · pharma company
+crowd("Name a phrase or idiom involving teeth or the mouth", 90, "blabbermouth|blabber mouth");  // 2026-11-29 · 1 player · idiom
+crowd("Name a phrase or idiom involving teeth or the mouth", 90, "potty mouth");  // 2026-11-29 · 1 player · idiom
+crowd("Name a physical exam sign named after a person", 97, "abadie sign|abadie");  // 2026-11-29 · 1 player · tabes dorsalis sign
+crowd("Name a physical exam sign named after a person", 97, "carey coombs murmur|carey coomb murmur|carey coombs");  // 2026-11-29 · 1 player · rheumatic fever murmur
+crowd("Name a physical exam sign named after a person", 97, "faget sign|faget");  // 2026-11-29 · 1 player · pulse-temperature dissociation
+crowd("Name a physical exam sign named after a person", 97, "russell sign|russel's sign|russells sign");  // 2026-11-29 · 1 player · bulimia knuckle calluses
+crowd("Name a physical exam sign named after a person", 97, "throckmorton sign");  // 2026-11-29 · 1 player · reflex sign
+crowd("Name a piece of equipment in a dental office", 94, "ball burnisher");  // 2026-11-29 · 1 player · dental instrument
+crowd("Name a piece of equipment in a dental office", 94, "cotton rolls|cotton roll");  // 2026-11-29 · 1 player · dental supply
+crowd("Name a piece of equipment in a dental office", 94, "cotton tip applicator|cotton tip");  // 2026-11-29 · 1 player · dental supply
+crowd("Name a piece of equipment in a dental office", 94, "crown crimping pliers|crown crimpers");  // 2026-11-29 · 1 player · dental instrument
+crowd("Name a piece of equipment in a dental office", 94, "dental dam");  // 2026-11-29 · 1 player · isolation
+crowdAlias("Name an oral histology term", "stratified squamous epithelium", "squamous|squamous epithelium");  // 2026-11-29 · 1 player · same answer

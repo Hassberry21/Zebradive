@@ -94437,6 +94437,258 @@ sulfasalazine|azulfidine
 gold|auranofin|ridaura
 `, "2026-12-01");
 
+/* ---- NEW STANDARD DAILY PROMPTS: PHARMACY (batch 2026-11-29 part 2, board-first) ---- */
+P("Name a drug whose generic name ends in -ide","pharm","",`
+furosemide|lasix
+glipizide|glucotrol
+glyburide|diabeta|glynase|micronase|glibenclamide
+budesonide|pulmicort|rhinocort|entocort|uceris|symbicort|tarpeyo
+glimepiride|amaryl
+metoclopramide|reglan|gimoti
+loperamide|imodium
+bumetanide|bumex
+torsemide|demadex|soaanz
+acetazolamide|diamox
+liraglutide|victoza|saxenda
+semaglutide|ozempic|wegovy|rybelsus
+tirzepatide|mounjaro|zepbound
+dulaglutide|trulicity
+exenatide|byetta|bydureon
+lenalidomide|revlimid
+thalidomide|thalomid
+cyclophosphamide|cytoxan
+indapamide|lozol
+leuprolide|lupron|eligard|fensolvi|camcevi|leuprorelin
+octreotide|sandostatin|mycapssa
+teriparatide|forteo|bonsity
+potassium chloride|klor-con|k-dur|micro-k|kcl
+sodium chloride|normal saline|saline
+lacosamide|vimpat|motpoly
+zonisamide|zonegran|zonisade
+benzoyl peroxide|clearasil|panoxyl|proactiv
+hydrogen peroxide
+zinc oxide|desitin
+calcium chloride
+magnesium hydroxide|milk of magnesia|phillips
+aluminum hydroxide|amphojel|maalox
+nitrous oxide|laughing gas
+ifosfamide|ifex
+temozolomide|temodar
+dorzolamide|trusopt|cosopt
+brinzolamide|azopt|simbrinza
+bicalutamide|casodex
+enzalutamide|xtandi
+apalutamide|erleada
+darolutamide|nubeqa
+flutamide|eulexin
+nilutamide|nilandron
+pomalidomide|pomalyst
+leflunomide|arava
+teriflunomide|aubagio
+pyrazinamide
+ethosuximide|zarontin
+procainamide|pronestyl
+disopyramide|norpace
+dofetilide|tikosyn
+ibutilide|corvert
+amiloride|midamor
+repaglinide|prandin
+nateglinide|starlix
+chlorpropamide|diabinese
+tolbutamide|orinase
+tolazamide|tolinase
+gliclazide|diamicron
+acetohexamide|dymelor
+methazolamide|neptazane
+dichlorphenamide|keveyis|ormalvi
+lixisenatide|adlyxin|soliqua
+albiglutide|tanzeum
+pramlintide|symlin
+lanreotide|somatuline depot
+pasireotide|signifor
+abaloparatide|tymlos
+eptifibatide|integrilin
+nesiritide|natrecor
+enfuvirtide|fuzeon
+ziconotide|prialt
+linaclotide|linzess|constella
+plecanatide|trulance
+teduglutide|gattex|revestive
+setmelanotide|imcivree
+bremelanotide|vyleesi
+afamelanotide|scenesse
+vosoritide|voxzogo
+etelcalcetide|parsabiv
+ecallantide|kalbitor
+trofinetide|daybue
+motixafortide|aphexda
+elamipretide|forzinity
+palopegteriparatide|yorvipath
+fluocinonide|lidex|vanos
+desonide|desowen|verdeso|tridesilon
+halcinonide|halog
+amcinonide|cyclocort
+flunisolide|aerobid|nasarel|nasalide
+ciclesonide|alvesco|omnaris|zetonna
+flurandrenolide|cordran
+triamcinolone acetonide|kenalog-40
+trimethobenzamide|tigan
+cisapride|propulsid
+prucalopride|motegrity|resotran
+itopride
+mosapride
+ethionamide|trecator
+prothionamide
+rufinamide|banzel|inovelon
+methsuximide|celontin
+phensuximide
+tocainide|tonocard
+sulfacetamide|bleph-10|klaron|ovace
+sulfanilamide|avc cream
+mafenide|sulfamylon
+nitazoxanide|alinia
+niclosamide|niclocide
+nicotinamide|niacinamide
+potassium iodide|sski|thyrosafe|iosat
+sodium fluoride|fluoride|prevident|luride
+stannous fluoride
+selenium sulfide|selsun|selsun blue
+carbamide peroxide|debrox|murine ear drops|gly-oxide
+titanium dioxide
+magnesium oxide|mag-ox|uro-mag
+magnesium chloride|slow-mag
+ammonium chloride
+nitric oxide|inomax|inhaled nitric oxide
+ethyl chloride|gebauer's ethyl chloride
+arsenic trioxide|trisenox
+nitroprusside|sodium nitroprusside|nipride|nitropress
+dimethyl sulfoxide|dmso|rimso-50
+aminoglutethimide|cytadren
+glutethimide|doriden
+paraldehyde|paral
+xipamide
+clopamide
+mefruside
+piretanide
+azosemide
+ethoxzolamide
+mitiglinide
+iberdomide
+trofosfamide
+ipratropium bromide|atrovent
+tiotropium bromide|spiriva
+umeclidinium bromide|incruse
+aclidinium bromide|tudorza
+glycopyrronium bromide
+pyridostigmine bromide|mestinon
+rocuronium bromide|zemuron
+vecuronium bromide|norcuron
+pancuronium bromide|pavulon
+methscopolamine bromide|pamine
+propantheline bromide|pro-banthine
+trospium chloride|sanctura
+potassium bromide|k-bromide
+edrophonium chloride|enlon|tensilon
+succinylcholine chloride|anectine|quelicin
+bethanechol chloride|urecholine
+oxybutynin chloride|ditropan
+`, "2026-12-01");
+
+P("Name a drug that has a specific antidote or reversal agent","pharm","",`
+warfarin|coumadin|jantoven
+heparin|unfractionated heparin
+acetaminophen|tylenol|paracetamol
+opioids|opioid|narcotics
+morphine|ms contin
+benzodiazepines|benzodiazepine|benzos
+fentanyl|sublimaze|duragesic
+heroin|diacetylmorphine
+digoxin|lanoxin|digitalis
+dabigatran|pradaxa
+enoxaparin|lovenox
+oxycodone|oxycontin|percocet
+insulin
+apixaban|eliquis
+rivaroxaban|xarelto
+methotrexate|trexall|otrexup
+lorazepam|ativan
+diazepam|valium
+alprazolam|xanax
+midazolam|versed
+hydromorphone|dilaudid
+iron|ferrous sulfate
+beta blockers|beta blocker|propranolol|metoprolol
+calcium channel blockers|verapamil|diltiazem|amlodipine
+sulfonylureas|glipizide|glyburide|glimepiride
+tricyclic antidepressants|tcas|amitriptyline|nortriptyline|imipramine
+isoniazid|inh
+rocuronium|zemuron
+vecuronium|norcuron
+neuromuscular blockers|nondepolarizing neuromuscular blockers
+anticholinergics|anticholinergic drugs|atropine|scopolamine|diphenhydramine|benadryl
+local anesthetics|bupivacaine|marcaine|lidocaine
+dalteparin|fragmin
+tinzaparin|innohep
+alteplase|tpa|activase|thrombolytics
+tenecteplase|tnkase
+reteplase|retavase
+streptokinase|streptase
+codeine
+methadone|dolophine
+buprenorphine|suboxone|subutex
+tramadol|ultram
+meperidine|demerol
+hydrocodone|norco|vicodin
+oxymorphone|opana
+tapentadol|nucynta
+carfentanil
+clonazepam|klonopin
+chlordiazepoxide|librium
+temazepam|restoril
+triazolam|halcion
+zolpidem|ambien
+gold|gold salts|auranofin
+cholinesterase inhibitors|neostigmine|pyridostigmine|physostigmine|donepezil
+nitrites|nitrates|dapsone|benzocaine|methemoglobinemia-inducing drugs
+ifosfamide|ifex
+cyclophosphamide|cytoxan
+doxorubicin|adriamycin|anthracyclines|daunorubicin|epirubicin
+fluorouracil|5-fu|adrucil
+capecitabine|xeloda
+pemetrexed|alimta
+cisplatin|platinol
+vincristine|oncovin|vinca alkaloids
+mechlorethamine|nitrogen mustard
+dopamine extravasation|dopamine
+norepinephrine|levophed|vasopressor extravasation
+epinephrine extravasation|epinephrine
+phenylephrine
+sodium nitroprusside|nitroprusside|nipride
+haloperidol|haldol|antipsychotics
+metoclopramide|reglan
+prochlorperazine|compazine
+ssris|serotonergic drugs|sertraline|fluoxetine
+magnesium sulfate|magnesium
+valproic acid|valproate|depakote
+botulinum toxin|botulism|botox
+digitoxin|cardiac glycosides
+succinylcholine|anectine|malignant hyperthermia triggers|volatile anesthetics|sevoflurane|desflurane|isoflurane
+radioactive iodine|iodine-131
+methotrexate intrathecal overdose|intrathecal methotrexate
+loperamide|imodium
+diphenoxylate|lomotil
+pentazocine|talwin
+butorphanol|stadol
+nalbuphine|nubain
+remifentanil|ultiva
+sufentanil|sufenta|dsuvia
+remimazolam|byfavo
+eszopiclone|lunesta
+zaleplon|sonata
+clobazam|onfi
+xylazine|rompun|tranq
+`, "2026-12-01");
+
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */
 
 /* ---- deeper answer lists for the 2026-10-31 batch (added answers are the rarer ones) ---- */

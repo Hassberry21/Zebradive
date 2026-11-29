@@ -923,6 +923,8 @@
   "Name a drug whose generic name ends in -one": "2026-11-29",
   "Name a drug for a bleeding disorder, sickle cell disease or a platelet disorder": "2026-11-29",
   "Name a drug that is a P-glycoprotein (P-gp) substrate, inhibitor or inducer": "2026-11-29",
-  "Name a drug that requires routine lab monitoring": "2026-11-29"
+  "Name a drug that requires routine lab monitoring": "2026-11-29",
+  "Name a drug whose generic name ends in -ide": "2026-11-29",
+  "Name a drug that has a specific antidote or reversal agent": "2026-11-29"
  }
 }

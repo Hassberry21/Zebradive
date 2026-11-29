@@ -905,6 +905,13 @@
   "Name a soft tissue tumor or sarcoma": "2026-11-29",
   "Name a skin sign of an internal (systemic) disease": "2026-11-29",
   "Name a pathogen that causes endocarditis or myocarditis": "2026-11-29",
-  "Name an immunohistochemistry (IHC) marker used in pathology": "2026-11-29"
+  "Name an immunohistochemistry (IHC) marker used in pathology": "2026-11-29",
+  "Name a bony process, tubercle or other bone marking": "2026-11-29",
+  "Name a microscopic (histologic) structure of an organ or tissue": "2026-11-29",
+  "Name a heart, lung or abdominal exam finding (like egophony or shifting dullness)": "2026-11-29",
+  "Name a surgical incision or operative approach": "2026-11-29",
+  "Name a disorder of puberty or sexual development": "2026-11-29",
+  "Name a transplant medicine or transplant immunology term": "2026-11-29",
+  "Name an EEG, EMG, nerve conduction or sleep study term or finding": "2026-11-29"
  }
 }

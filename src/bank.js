@@ -91463,6 +91463,38 @@ follicular dendritic cell sarcoma
 myelodysplastic/myeloproliferative neoplasm|mds/mpn
 mds with ring sideroblasts|refractory anemia with ring sideroblasts
 5q minus syndrome|del 5q mds
+primary cutaneous anaplastic large cell lymphoma
+primary cutaneous follicle center lymphoma
+primary cutaneous marginal zone lymphoma
+primary cutaneous diffuse large b-cell lymphoma leg type|dlbcl leg type
+duodenal-type follicular lymphoma
+pediatric-type follicular lymphoma
+t-cell/histiocyte-rich large b-cell lymphoma|thrlbcl
+ebv-positive diffuse large b-cell lymphoma
+alk-positive large b-cell lymphoma
+follicular t-cell lymphoma
+monomorphic epitheliotropic intestinal t-cell lymphoma|meitl
+primary cutaneous gamma delta t-cell lymphoma
+systemic ebv-positive t-cell lymphoma of childhood
+aml with npm1 mutation|npm1-mutated aml
+aml with flt3 mutation|flt3-mutated aml
+core binding factor aml|aml with inv(16)|aml with t(8;21)
+philadelphia chromosome-positive all|ph-positive all|ph+ all
+ph-like all|philadelphia-like all
+etv6-runx1 all|tel-aml1 all
+kmt2a-rearranged leukemia|mll-rearranged leukemia|infant leukemia
+early t-cell precursor all|etp-all
+mds with excess blasts|refractory anemia with excess blasts|raeb
+hypoplastic mds
+atypical cml|atypical chronic myeloid leukemia
+post-polycythemia vera myelofibrosis|post-pv myelofibrosis
+post-essential thrombocythemia myelofibrosis|post-et myelofibrosis
+myeloid neoplasm with pdgfra rearrangement
+solitary plasmacytoma of bone
+extramedullary plasmacytoma
+light chain myeloma|bence jones myeloma
+nonsecretory myeloma
+igd myeloma
 `, "2026-12-01");
 P("Name a brain or spinal cord tumor","clinical","",`
 glioblastoma|glioblastoma multiforme|gbm|grade 4 astrocytoma
@@ -91540,6 +91572,38 @@ chordoid glioma
 desmoplastic infantile ganglioglioma
 neurocutaneous melanosis|primary cns melanoma
 meningeal melanocytoma
+high-grade glioma|high grade glioma
+tectal glioma
+cerebellar astrocytoma
+trigeminal schwannoma
+facial nerve schwannoma
+jugular foramen schwannoma
+glioneuronal tumor
+medulloepithelioma
+pineal parenchymal tumor of intermediate differentiation
+papillary tumor of the pineal region
+atypical meningioma|grade 2 meningioma
+anaplastic meningioma|malignant meningioma|grade 3 meningioma
+clear cell meningioma
+chordoid meningioma
+primitive neuroectodermal tumor|pnet|cns pnet
+ependymoblastoma
+drop metastases|csf drop metastases
+intradural extramedullary tumor
+intramedullary spinal cord tumor|intramedullary tumor
+oligoastrocytoma|mixed glioma
+giant cell glioblastoma
+epithelioid glioblastoma
+intraventricular meningioma
+olfactory groove meningioma
+sphenoid wing meningioma
+parasagittal meningioma|falcine meningioma
+convexity meningioma
+tuberculum sellae meningioma
+petroclival meningioma
+optic nerve sheath meningioma
+intracranial lipoma
+spinal cord hemangioblastoma
 `, "2026-12-01");
 P("Name a soft tissue tumor or sarcoma","clinical","",`
 lipoma
@@ -92025,6 +92089,1024 @@ cd71
 glycophorin a|cd235a
 p57
 c4d
+`, "2026-12-01");
+
+/* ---- NEW STANDARD DAILY PROMPTS: MEDICINE (batch 2026-11-29 part 2, board-first) ---- */
+P("Name a bony process, tubercle or other bone marking","body","",`
+greater trochanter
+lesser trochanter
+olecranon|olecranon process
+coracoid process|coracoid
+acromion|acromion process
+medial epicondyle|medial epicondyle of the humerus
+lateral epicondyle|lateral epicondyle of the humerus
+anterior superior iliac spine|asis
+posterior superior iliac spine|psis
+anterior inferior iliac spine|aiis
+posterior inferior iliac spine|piis
+iliac crest
+ischial tuberosity|sit bone|sitting bone
+ischial spine
+pubic tubercle
+mastoid process|mastoid
+styloid process|styloid process of the temporal bone
+radial styloid|radial styloid process
+ulnar styloid|ulnar styloid process
+medial malleolus
+lateral malleolus
+tibial tuberosity|tibial tubercle
+gerdy tubercle|gerdys tubercle
+greater tubercle|greater tuberosity of the humerus
+lesser tubercle|lesser tuberosity of the humerus
+intertubercular groove|bicipital groove|intertubercular sulcus
+deltoid tuberosity
+radial tuberosity|bicipital tuberosity
+spinous process
+transverse process
+articular process|superior articular process|inferior articular process
+lamina|vertebral lamina
+pedicle|vertebral pedicle
+odontoid process|dens
+xiphoid process|xiphoid
+manubrium
+sternal angle|angle of louis
+jugular notch|suprasternal notch
+glenoid fossa|glenoid cavity
+acetabulum
+obturator foramen
+greater sciatic notch
+lesser sciatic notch
+linea aspera
+gluteal tuberosity
+adductor tubercle
+medial femoral condyle
+lateral femoral condyle
+medial tibial condyle|medial tibial plateau
+lateral tibial condyle|lateral tibial plateau
+intercondylar eminence|tibial spines
+intercondylar fossa|intercondylar notch
+femoral head
+femoral neck
+humeral head
+anatomical neck of the humerus
+surgical neck of the humerus
+capitulum
+trochlea|trochlea of the humerus
+olecranon fossa
+coronoid process|coronoid process of the ulna
+coronoid process of the mandible
+condylar process|mandibular condyle
+coronoid fossa
+radial head
+radial notch
+trochlear notch|semilunar notch
+spine of the scapula|scapular spine
+supraspinous fossa
+infraspinous fossa
+subscapular fossa
+suprascapular notch
+inferior angle of the scapula
+superior angle of the scapula
+supraglenoid tubercle
+infraglenoid tubercle
+hook of hamate|hamulus
+tubercle of scaphoid|scaphoid tubercle
+tubercle of trapezium
+lister tubercle|listers tubercle|dorsal tubercle of radius
+tuberosity of the fifth metatarsal|base of fifth metatarsal|styloid process of fifth metatarsal
+navicular tuberosity
+sustentaculum tali
+calcaneal tuberosity|tuber calcanei
+peroneal tubercle|fibular trochlea
+head of the fibula|fibular head
+neck of the fibula|fibular neck
+soleal line
+interosseous border
+nutrient foramen
+sella turcica
+dorsum sellae
+clinoid process|anterior clinoid process|posterior clinoid process
+crista galli
+cribriform plate
+foramen magnum
+occipital condyle|occipital condyles
+external occipital protuberance|inion
+superior nuchal line
+pterygoid process|pterygoid plates|lateral pterygoid plate|medial pterygoid plate
+zygomatic arch|zygomatic process
+mandibular notch|sigmoid notch
+mental protuberance
+mental foramen
+genial tubercles|mental spines
+mylohyoid line
+alveolar process
+palatine process|palatine process of the maxilla
+nasal spine|anterior nasal spine
+supraorbital notch|supraorbital foramen
+infraorbital foramen
+glabella
+frontal eminence|frontal tuber
+parietal eminence
+temporal line
+petrous ridge|petrous part of the temporal bone
+internal acoustic meatus
+external acoustic meatus
+mandibular fossa
+articular eminence
+hyoid greater horn|greater horn of hyoid|greater cornu
+lesser horn of hyoid|lesser cornu
+promontory of the sacrum|sacral promontory
+sacral hiatus
+sacral cornua
+ala of the sacrum|sacral ala
+auricular surface
+iliac fossa
+arcuate line
+pectineal line|pecten pubis
+iliopectineal eminence
+pubic crest
+ischiopubic ramus|inferior pubic ramus|superior pubic ramus
+tubercle of the rib|rib tubercle
+head of the rib
+neck of the rib
+costal groove
+angle of the rib
+scalene tubercle
+carotid tubercle|chassaignac tubercle
+vertebral body
+uncinate process
+facet|facet joint surface
+foramen transversarium|transverse foramen
+mammillary process
+accessory process
+anterior tubercle of atlas
+posterior tubercle of atlas
+trochanteric fossa
+quadrate tubercle
+intertrochanteric crest
+intertrochanteric line
+spiral line
+fovea capitis
+patellar surface
+epicondyle
+condyle
+tuberosity
+trochanter
+tubercle
+crest
+spine
+fossa
+foramen
+notch
+sulcus|groove
+meatus
+ramus
+`, "2026-12-01");
+P("Name a microscopic (histologic) structure of an organ or tissue","body","",`
+alveolus|alveoli
+glomerulus|glomeruli
+nephron
+villi|intestinal villi|villus
+microvilli|brush border
+crypts of lieberkuhn|intestinal crypts|crypts
+hepatic lobule|liver lobule|classic lobule
+portal triad|portal tract
+hepatic sinusoids|sinusoids
+space of disse|perisinusoidal space
+central vein|terminal hepatic venule
+bile canaliculi|bile canaliculus
+canals of hering
+islets of langerhans|pancreatic islets|islet cells
+pancreatic acinus|acini|acinar units
+bowman capsule|bowmans capsule|glomerular capsule
+bowman space|urinary space
+proximal convoluted tubule|pct|proximal tubule
+loop of henle
+distal convoluted tubule|dct|distal tubule
+collecting duct
+macula densa
+juxtaglomerular apparatus|jga|juxtaglomerular cells
+mesangium|mesangial cells
+podocyte foot processes|foot processes|slit diaphragm
+glomerular basement membrane|gbm
+osteon|haversian system
+haversian canal|central canal of osteon
+volkmann canals|perforating canals
+lacunae|lacuna
+canaliculi
+lamellae|concentric lamellae
+howship lacunae|resorption pits
+growth plate|epiphyseal plate|physis
+zone of proliferation|proliferative zone
+zone of hypertrophy|hypertrophic zone
+sarcomere
+z line|z disc|z band
+a band
+i band
+h zone|h band
+m line
+t tubules|transverse tubules
+sarcoplasmic reticulum
+intercalated discs|intercalated disks
+triad|muscle triad
+neuromuscular junction|motor end plate
+node of ranvier|nodes of ranvier
+myelin sheath
+nissl bodies|nissl substance
+axon hillock
+schmidt-lanterman incisures
+seminiferous tubules
+rete testis
+efferent ductules
+blood-testis barrier
+graafian follicle|tertiary follicle|antral follicle
+primordial follicle
+primary follicle
+corpus luteum
+corpus albicans
+zona pellucida
+corona radiata
+cumulus oophorus
+theca interna
+theca externa
+granulosa cell layer|membrana granulosa
+endometrial glands
+spiral arteries
+chorionic villi
+syncytiotrophoblast
+cytotrophoblast
+hassall corpuscles|thymic corpuscles|hassalls corpuscles
+thymic cortex
+thymic medulla
+germinal center
+lymphoid follicle|lymph node follicle
+mantle zone
+marginal zone
+paracortex
+medullary cords
+medullary sinuses
+subcapsular sinus
+high endothelial venules|hev
+white pulp
+red pulp
+periarteriolar lymphoid sheath|pals
+splenic cords|cords of billroth
+splenic sinusoids
+peyer patches|peyers patches
+lymphoid aggregates|malt
+brunner glands|duodenal glands
+paneth cells
+goblet cells
+gastric pits|foveolae
+gastric glands|oxyntic glands|fundic glands
+parietal cells
+chief cells
+lamina propria
+muscularis mucosae
+submucosa
+muscularis propria|muscularis externa
+serosa
+adventitia
+meissner plexus|submucosal plexus
+auerbach plexus|myenteric plexus
+lacteal|lacteals
+plicae circulares|valves of kerckring
+taeniae coli
+haustra
+anal columns|columns of morgagni
+pectinate line|dentate line
+stratum basale|stratum germinativum|basal layer
+stratum spinosum|prickle cell layer
+stratum granulosum|granular layer of the epidermis
+stratum lucidum
+stratum corneum|keratin layer
+dermal papillae
+rete ridges|rete pegs
+hair follicle
+sebaceous gland
+eccrine gland|eccrine sweat gland
+apocrine gland
+arrector pili muscle
+meissner corpuscles|meissners corpuscles
+pacinian corpuscles|lamellated corpuscles
+merkel discs|merkel cells
+ruffini endings|ruffini corpuscles
+dermal-epidermal junction|basement membrane zone
+hemidesmosomes
+desmosomes|macula adherens
+tight junctions|zonula occludens
+adherens junctions|zonula adherens
+gap junctions
+basement membrane|basal lamina
+thyroid follicles|thyroid follicle
+colloid
+parafollicular cells|c cells
+zona glomerulosa
+zona fasciculata
+zona reticularis
+adrenal medulla|chromaffin cells
+pars distalis|anterior pituitary
+pars nervosa|posterior pituitary|neurohypophysis
+herring bodies
+pars intermedia
+pineal gland calcification|corpora arenacea|brain sand
+choroid plexus
+ependymal lining|ependyma
+blood-brain barrier
+purkinje cell layer
+granular layer of the cerebellum
+molecular layer
+cortical layers|six-layered neocortex
+betz cells
+dorsal root ganglion
+organ of corti
+stria vascularis
+tectorial membrane
+basilar membrane
+cristae ampullaris|crista ampullaris
+macula of utricle|otolithic membrane|otoliths
+retinal layers|rod and cone layer|outer nuclear layer|ganglion cell layer
+fovea centralis|fovea
+optic disc
+bruch membrane|bruchs membrane
+corneal endothelium
+descemet membrane|descemets membrane
+bowman layer|bowman membrane
+trabecular meshwork
+canal of schlemm|schlemm canal
+taste buds
+filiform papillae
+fungiform papillae
+circumvallate papillae
+foliate papillae
+olfactory epithelium
+respiratory epithelium|pseudostratified ciliated columnar epithelium
+cilia
+clara cells|club cells
+type i pneumocytes
+type ii pneumocytes
+alveolar macrophages|dust cells
+pores of kohn
+bronchioles|terminal bronchioles|respiratory bronchioles
+alveolar ducts
+alveolar sacs
+blood-air barrier|alveolar-capillary membrane
+tracheal cartilage rings|hyaline cartilage rings
+seromucous glands|submucosal glands
+transitional epithelium|urothelium|umbrella cells
+detrusor muscle
+prostatic glands|prostate acini
+corpora amylacea
+corpus cavernosum
+corpus spongiosum
+tunica albuginea
+tunica intima
+tunica media
+tunica adventitia|tunica externa
+internal elastic lamina
+external elastic lamina
+vasa vasorum
+endothelium
+pericytes
+fenestrated capillaries
+sinusoidal capillaries|discontinuous capillaries
+continuous capillaries
+purkinje fibers
+sinoatrial node|sa node
+atrioventricular node|av node
+bundle of his
+chordae tendineae
+endocardium
+myocardium
+epicardium
+perichondrium
+periosteum
+endosteum
+sharpey fibers
+chondrocytes in lacunae|isogenous groups
+elastic cartilage
+fibrocartilage
+hyaline cartilage
+odontoblast layer
+dentinal tubules
+enamel rods|enamel prisms
+cementum
+periodontal ligament
+`, "2026-12-01");
+P("Name a heart, lung or abdominal exam finding (like egophony or shifting dullness)","tests","",`
+crackles|rales|crepitations|inspiratory crackles
+wheezing|wheezes|wheeze
+rhonchi
+stridor
+pleural friction rub|pleural rub
+egophony|e to a changes
+whispered pectoriloquy
+bronchophony
+increased tactile fremitus|tactile fremitus
+decreased tactile fremitus
+dullness to percussion|dull percussion note
+hyperresonance|hyperresonant percussion
+decreased breath sounds|diminished breath sounds|absent breath sounds
+bronchial breath sounds|tubular breath sounds
+tracheal deviation
+accessory muscle use|use of accessory muscles
+intercostal retractions|retractions
+nasal flaring
+pursed-lip breathing|pursed lip breathing
+barrel chest|increased ap diameter
+tripod position|tripoding
+paradoxical breathing|abdominal paradox
+flail chest|paradoxical chest wall movement
+prolonged expiratory phase
+hamman sign|mediastinal crunch
+subcutaneous emphysema|crepitus
+kussmaul breathing|kussmaul respirations
+cheyne-stokes respiration|cheyne stokes breathing
+biot breathing|ataxic breathing
+s3|third heart sound|ventricular gallop
+s4|fourth heart sound|atrial gallop
+murmur|heart murmur
+systolic murmur
+diastolic murmur
+holosystolic murmur|pansystolic murmur
+crescendo-decrescendo murmur|ejection murmur
+opening snap
+ejection click
+midsystolic click|mid systolic click
+fixed split s2|fixed splitting of s2
+paradoxical splitting of s2|reversed splitting
+wide splitting of s2
+loud p2
+loud s1
+pericardial friction rub|pericardial rub
+pericardial knock
+tumor plop
+displaced pmi|laterally displaced apex beat|displaced point of maximal impulse
+parasternal heave|right ventricular heave|parasternal lift
+thrill|palpable thrill
+jugular venous distension|jvd|elevated jvp|raised jvp
+hepatojugular reflux|abdominojugular reflux|abdominojugular test
+kussmaul sign
+cannon a waves
+giant v waves|large v waves
+prominent a waves
+pulsus paradoxus
+pulsus alternans
+pulsus parvus et tardus
+pulsus bisferiens|bifid pulse
+water hammer pulse|corrigan pulse|collapsing pulse
+de musset sign
+quincke pulse|quincke sign
+traube sign|pistol shot femorals
+duroziez sign
+muller sign
+hill sign
+widened pulse pressure|wide pulse pressure
+narrow pulse pressure
+radio-femoral delay|radiofemoral delay
+weak femoral pulses|diminished femoral pulses
+blood pressure differential between arms
+carvallo sign
+austin flint murmur
+graham steell murmur
+gallavardin phenomenon
+still murmur|innocent murmur|flow murmur
+venous hum
+mammary souffle
+machinery murmur|continuous murmur
+peripheral edema|pitting edema
+cyanosis|central cyanosis
+clubbing|digital clubbing
+capillary refill delay|delayed capillary refill
+bruit|abdominal bruit|renal bruit|carotid bruit
+pulsatile abdominal mass|pulsatile mass
+shifting dullness
+fluid wave|fluid thrill
+bulging flanks|flank dullness
+puddle sign
+hepatomegaly|enlarged liver
+splenomegaly|enlarged spleen
+traube space dullness|traube semilunar space dullness
+castell sign|castell point
+murphy sign|murphys sign
+mcburney point tenderness|mcburney sign
+rovsing sign|rovsings sign
+psoas sign|iliopsoas sign
+obturator sign
+dunphy sign
+markle sign|heel jar test|jar tenderness
+rebound tenderness|blumberg sign
+guarding|voluntary guarding
+involuntary guarding|rigidity|board-like rigidity
+percussion tenderness
+cough tenderness
+carnett sign
+cullen sign
+grey turner sign
+fox sign
+kehr sign
+ballance sign
+courvoisier sign|courvoisier law|palpable nontender gallbladder
+sister mary joseph nodule
+virchow node|troisier sign
+blumer shelf
+caput medusae
+spider angiomas|spider nevi
+palmar erythema
+asterixis|liver flap
+fetor hepaticus
+gynecomastia
+testicular atrophy
+cruveilhier-baumgarten murmur
+hepatic friction rub
+hepatic bruit
+borborygmi|hyperactive bowel sounds
+hypoactive bowel sounds
+absent bowel sounds
+high-pitched tinkling bowel sounds|tinkling bowel sounds
+succussion splash
+tympany|tympanic abdomen
+abdominal distension|distended abdomen
+visible peristalsis
+olive-shaped mass|palpable pyloric olive
+sausage-shaped mass|dance sign
+costovertebral angle tenderness|cva tenderness|murphy punch sign|lloyd sign
+suprapubic tenderness
+palpable bladder|bladder distension
+umbilical hernia
+ventral hernia|incisional hernia
+diastasis recti
+striae|abdominal striae
+abdominal mass
+`, "2026-12-01");
+P("Name a surgical incision or operative approach","tests","",`
+midline laparotomy|midline incision|vertical midline incision|exploratory laparotomy incision
+pfannenstiel incision|bikini incision|pfannenstiel
+mcburney incision|gridiron incision|mcburney point incision
+median sternotomy|sternotomy
+thoracotomy|posterolateral thoracotomy
+anterolateral thoracotomy|emergency department thoracotomy|resuscitative thoracotomy
+clamshell thoracotomy|clamshell incision|bilateral anterior thoracotomy
+kocher incision|right subcostal incision|subcostal incision
+chevron incision|rooftop incision|bilateral subcostal incision
+mercedes benz incision
+paramedian incision
+transverse incision|transverse abdominal incision
+lanz incision|rocky-davis incision|rockey-davis incision
+maylard incision
+cherney incision
+joel-cohen incision
+low transverse uterine incision|low transverse cesarean incision|kerr incision
+classical cesarean incision|classical uterine incision|vertical uterine incision
+low vertical uterine incision
+inguinal incision|groin incision
+flank incision|lumbotomy
+gibson incision|hockey stick incision
+thoracoabdominal incision
+infraumbilical incision|umbilical incision|periumbilical incision
+supraumbilical incision
+laparoscopy|laparoscopic approach|keyhole surgery|minimally invasive surgery
+robotic approach|robotic-assisted surgery
+single-incision laparoscopy|sils|single port surgery
+hand-assisted laparoscopy
+vats|video-assisted thoracoscopic surgery|thoracoscopy
+natural orifice surgery|notes
+transanal approach|tamis|transanal minimally invasive surgery
+transvaginal approach|vaginal hysterectomy approach
+transurethral approach|transurethral resection
+transsphenoidal approach|endoscopic endonasal approach|transsphenoidal surgery
+pterional craniotomy|frontotemporal craniotomy|pterional approach
+bifrontal craniotomy|bicoronal incision|bicoronal flap
+retrosigmoid approach|suboccipital craniotomy|retrosigmoid craniotomy
+translabyrinthine approach
+middle fossa approach
+far lateral approach
+suboccipital approach
+burr hole
+decompressive craniectomy|hemicraniectomy
+anterior cervical approach|anterior cervical discectomy approach|smith-robinson approach
+posterior midline approach|posterior spinal approach
+retroperitoneal approach|anterior retroperitoneal approach
+transperitoneal approach
+lateral transpsoas approach|xlif approach
+posterior approach to the hip|southern approach|moore approach|kocher-langenbeck approach
+anterior approach to the hip|direct anterior approach|smith-petersen approach
+anterolateral approach to the hip|watson-jones approach
+lateral approach to the hip|hardinge approach|direct lateral approach
+medial parapatellar approach|medial parapatellar arthrotomy
+lateral parapatellar approach
+deltopectoral approach|deltopectoral incision
+deltoid-splitting approach|deltoid split
+henry approach|volar henry approach|anterior approach to the forearm
+thompson approach|dorsal approach to the forearm
+kocher approach to the elbow|kocher interval
+volar approach to the wrist|carpal tunnel incision
+dorsal approach to the wrist
+fasciotomy incision|two-incision fasciotomy|dual incision fasciotomy
+escharotomy
+anterolateral approach to the ankle
+posteromedial approach
+extensile lateral approach to the calcaneus|extensile lateral calcaneal approach
+sinus tarsi approach
+collar incision|kocher collar incision|transverse cervical incision|thyroidectomy incision
+sternocleidomastoid incision|anterior sternocleidomastoid incision|carotid endarterectomy incision
+supraclavicular incision
+infraclavicular incision
+periareolar incision
+inframammary incision|inframammary fold incision
+axillary incision|transaxillary approach
+circumareolar incision
+radial incision
+wise pattern incision|inverted t incision
+blepharoplasty incision|eyelid crease incision
+coronal incision
+preauricular incision|facelift incision|rhytidectomy incision
+retroauricular incision|postauricular incision
+gingivobuccal incision|sublabial incision|caldwell-luc approach
+lynch incision|external ethmoidectomy incision
+weber-ferguson incision
+lip-split incision|mandibulotomy approach
+submandibular incision|risdon incision
+modified blair incision|parotidectomy incision
+transoral approach|transoral robotic surgery|tors
+endoscopic sinus surgery approach|fess
+endovascular approach|percutaneous approach
+cutdown|venous cutdown|arterial cutdown
+groin cutdown|femoral cutdown
+transfemoral approach|femoral access
+transradial approach|radial access
+transapical approach
+transseptal approach
+subxiphoid incision|subxiphoid approach
+mini-thoracotomy|minithoracotomy
+partial sternotomy|hemisternotomy|ministernotomy
+trapdoor incision
+perineal incision|perineal approach
+episiotomy|median episiotomy|mediolateral episiotomy
+lithotomy approach
+sagittal split osteotomy approach
+abdominoperineal approach
+transabdominal approach
+transcervical approach
+transthoracic approach
+transhiatal approach
+ivor lewis approach|ivor lewis esophagectomy
+mckeown approach|three-field esophagectomy
+transanal endoscopic microsurgery|tem
+endoscopic approach
+open approach|open surgery
+`, "2026-12-01");
+P("Name a disorder of puberty or sexual development","clinical","",`
+precocious puberty|early puberty
+delayed puberty|late puberty
+constitutional delay of growth and puberty|constitutional delay|late bloomer
+turner syndrome|45,x|45 x|monosomy x
+klinefelter syndrome|47,xxy|47 xxy|xxy
+congenital adrenal hyperplasia|cah|21-hydroxylase deficiency
+androgen insensitivity syndrome|ais|testicular feminization|complete androgen insensitivity
+partial androgen insensitivity syndrome|pais|reifenstein syndrome
+5-alpha-reductase deficiency|5 alpha reductase deficiency|5ard
+kallmann syndrome|hypogonadotropic hypogonadism with anosmia
+hypogonadotropic hypogonadism|secondary hypogonadism|central hypogonadism
+hypergonadotropic hypogonadism|primary hypogonadism|gonadal failure
+central precocious puberty|gonadotropin-dependent precocious puberty|true precocious puberty
+peripheral precocious puberty|gonadotropin-independent precocious puberty|precocious pseudopuberty
+mccune-albright syndrome|mccune albright
+familial male-limited precocious puberty|testotoxicosis
+premature thelarche|isolated premature thelarche
+premature adrenarche
+premature pubarche
+premature menarche
+swyer syndrome|46,xy gonadal dysgenesis|pure gonadal dysgenesis
+mixed gonadal dysgenesis|45,x/46,xy|45 x 46 xy mosaicism
+ovotesticular disorder of sex development|true hermaphroditism|ovotesticular dsd
+46,xx testicular dsd|de la chapelle syndrome|xx male syndrome
+disorder of sex development|dsd|intersex|differences of sex development
+ambiguous genitalia
+mullerian agenesis|mrkh syndrome|mayer-rokitansky-kuster-hauser syndrome|vaginal agenesis
+persistent mullerian duct syndrome
+17-alpha-hydroxylase deficiency|17 alpha hydroxylase deficiency
+11-beta-hydroxylase deficiency|11 beta hydroxylase deficiency
+3-beta-hydroxysteroid dehydrogenase deficiency|3 beta hsd deficiency
+lipoid congenital adrenal hyperplasia|star deficiency
+17-beta-hydroxysteroid dehydrogenase deficiency|17 beta hsd3 deficiency
+aromatase deficiency
+aromatase excess syndrome
+leydig cell hypoplasia|lh receptor mutation
+fsh receptor mutation|resistant ovary syndrome
+primary ovarian insufficiency|premature ovarian failure|poi|premature ovarian insufficiency
+anorchia|vanishing testes syndrome
+cryptorchidism|undescended testis|undescended testicle
+hypospadias
+micropenis
+pubertal gynecomastia
+imperforate hymen
+transverse vaginal septum
+cloacal anomaly|persistent cloaca
+prader-willi syndrome
+laurence-moon syndrome|bardet-biedl syndrome
+noonan syndrome
+48,xxyy|xxyy syndrome
+de morsier syndrome|septo-optic dysplasia
+hypopituitarism|panhypopituitarism
+van wyk-grumbach syndrome
+labioscrotal fusion
+gonadal dysgenesis
+denys-drash syndrome
+frasier syndrome
+wagr syndrome
+smith-lemli-opitz syndrome
+camptomelic dysplasia|sox9 mutation
+46,xy disorder of sex development|46 xy dsd|male pseudohermaphroditism|undervirilized male
+46,xx disorder of sex development|46 xx dsd|female pseudohermaphroditism|virilized female
+sex chromosome disorder of sex development|sex chromosome dsd
+normosmic idiopathic hypogonadotropic hypogonadism|idiopathic hypogonadotropic hypogonadism|ihh|isolated gnrh deficiency
+functional hypogonadotropic hypogonadism
+fertile eunuch syndrome|isolated lh deficiency
+charge syndrome
+adrenal hypoplasia congenita|dax1 deficiency
+sf-1 deficiency|nr5a1 mutation|steroidogenic factor 1 deficiency
+p450 oxidoreductase deficiency|por deficiency|antley-bixler syndrome
+uterus didelphys|didelphic uterus
+bicornuate uterus
+septate uterus|uterine septum
+unicornuate uterus
+cervical agenesis
+vaginal atresia
+epispadias
+penoscrotal transposition
+aphallia|penile agenesis
+48,xxxy|xxxy syndrome
+mosaic turner syndrome|45,x/46,xx|turner mosaicism
+mkrn3 mutation|mkrn3 precocious puberty
+kisspeptin deficiency|kiss1r mutation
+leptin deficiency|leptin receptor deficiency
+delayed menarche
+pubertal arrest|arrested puberty
+male hypogonadism|hypogonadism
+androgen biosynthesis defect|testosterone biosynthesis defect
+isolated fsh deficiency
+`, "2026-12-01");
+P("Name a transplant medicine or transplant immunology term","care","",`
+rejection|organ rejection|graft rejection
+hyperacute rejection
+acute rejection|acute cellular rejection|t cell mediated rejection
+chronic rejection|chronic allograft dysfunction
+antibody-mediated rejection|humoral rejection|amr
+graft-versus-host disease|gvhd|graft versus host disease
+acute gvhd
+chronic gvhd
+graft-versus-leukemia effect|graft versus tumor effect|gvl
+hla matching|hla typing|tissue typing
+human leukocyte antigen|hla|mhc|major histocompatibility complex
+crossmatch|cross match|lymphocyte crossmatch
+flow cytometry crossmatch
+virtual crossmatch
+panel reactive antibody|pra|cpra|calculated panel reactive antibody
+donor-specific antibodies|dsa|donor specific antibody
+abo compatibility|abo matching|blood type matching
+abo-incompatible transplant
+desensitization|plasmapheresis desensitization
+sensitization|sensitized patient
+immunosuppression|immunosuppressive therapy|antirejection medication
+induction therapy|induction immunosuppression
+maintenance immunosuppression
+calcineurin inhibitor|cni|tacrolimus|cyclosporine
+mtor inhibitor|sirolimus|everolimus
+mycophenolate|mycophenolate mofetil|cellcept|mmf
+azathioprine
+belatacept
+basiliximab|il-2 receptor antagonist
+antithymocyte globulin|atg|thymoglobulin
+alemtuzumab|campath
+steroid pulse|methylprednisolone pulse
+rituximab
+ivig|intravenous immunoglobulin
+eculizumab
+tacrolimus trough level|drug levels|therapeutic drug monitoring
+calcineurin inhibitor nephrotoxicity|cni toxicity
+post-transplant lymphoproliferative disorder|ptld
+cmv infection|cmv disease|cytomegalovirus
+cmv prophylaxis|valganciclovir prophylaxis
+bk virus nephropathy|bk virus|polyomavirus nephropathy
+ebv viremia
+pneumocystis prophylaxis|pjp prophylaxis|tmp-smx prophylaxis
+post-transplant diabetes|new-onset diabetes after transplant|nodat|ptdm
+delayed graft function|dgf
+primary graft dysfunction|pgd
+primary nonfunction
+cold ischemia time|cold ischemic time
+warm ischemia time|warm ischemic time
+organ procurement|organ recovery|organ harvest
+organ procurement organization|opo
+unos|united network for organ sharing
+optn|organ procurement and transplantation network
+waitlist|transplant waiting list|transplant list
+meld score|model for end-stage liver disease
+peld score
+kdpi|kidney donor profile index
+epts score|estimated post-transplant survival
+lung allocation score|las
+deceased donor|cadaveric donor|cadaveric transplant
+living donor|living related donor|living unrelated donor
+paired kidney exchange|kidney paired donation|kidney swap
+donation after brain death|dbd|brain dead donor|heart-beating donor
+donation after circulatory death|dcd|non-heart-beating donor|donation after cardiac death
+brain death|death by neurologic criteria|apnea test
+extended criteria donor|ecd|marginal donor
+standard criteria donor|scd
+expanded criteria donor kidney
+public health service increased risk donor|phs increased risk donor
+organ preservation solution|university of wisconsin solution|uw solution|custodiol|htk solution
+machine perfusion|normothermic machine perfusion|ex vivo perfusion
+static cold storage
+allograft|allogeneic graft
+autograft|autologous graft
+isograft|syngeneic graft
+xenograft|xenotransplantation
+orthotopic transplant
+heterotopic transplant
+split liver transplant
+living donor liver transplant|ldlt
+domino transplant
+en bloc kidney transplant
+simultaneous pancreas-kidney transplant|spk
+pancreas after kidney transplant|pak
+islet cell transplant|islet transplantation
+heart-lung transplant
+multivisceral transplant|intestinal transplant
+vascularized composite allotransplantation|vca|hand transplant|face transplant
+corneal transplant|keratoplasty
+bone marrow transplant|bmt|hematopoietic stem cell transplant|hsct|stem cell transplant
+autologous stem cell transplant
+allogeneic stem cell transplant
+haploidentical transplant|haplo transplant
+cord blood transplant|umbilical cord blood transplant
+matched unrelated donor|mud
+matched sibling donor|msd
+conditioning regimen|myeloablative conditioning
+reduced-intensity conditioning|ric|nonmyeloablative conditioning
+engraftment|neutrophil engraftment
+engraftment syndrome
+graft failure
+mixed chimerism|chimerism
+donor lymphocyte infusion|dli
+sinusoidal obstruction syndrome|veno-occlusive disease|vod
+transplant-associated thrombotic microangiopathy|ta-tma
+bronchiolitis obliterans syndrome|bos|chronic lung allograft dysfunction|clad
+cardiac allograft vasculopathy|transplant coronary artery disease|cav
+endomyocardial biopsy
+transplant kidney biopsy|allograft biopsy
+banff classification|banff criteria
+c4d staining|c4d
+tubulitis
+peritubular capillaritis
+interstitial fibrosis and tubular atrophy|ifta
+transplant renal artery stenosis
+lymphocele
+ureteral leak|urine leak
+hepatic artery thrombosis
+biliary stricture after liver transplant
+recurrent disease in the allograft|disease recurrence
+tolerance|immune tolerance|operational tolerance
+direct allorecognition
+indirect allorecognition
+minor histocompatibility antigens
+hla class i|hla-a|hla-b|hla-c
+hla class ii|hla-dr|hla-dq|hla-dp
+hla mismatch
+zero mismatch|six antigen match
+complement-dependent cytotoxicity|cdc crossmatch
+transplant coordinator
+organ donor registry|donor card|registered organ donor
+first-person authorization|donor designation
+required request|routine referral
+uniform anatomical gift act
+national organ transplant act|nota
+transplant tourism
+skin cancer after transplant|post-transplant skin cancer
+`, "2026-12-01");
+P("Name an EEG, EMG, nerve conduction or sleep study term or finding","tests","",`
+3 hz spike and wave|3 per second spike and wave|generalized 3 hz spike-wave
+hypsarrhythmia
+epileptiform discharges|interictal epileptiform discharges|spikes|sharp waves
+spike and wave|spike-wave complexes
+polyspike and wave|polyspikes
+burst suppression
+triphasic waves
+periodic lateralized epileptiform discharges|pleds|lateralized periodic discharges|lpds
+generalized periodic discharges|gpds
+periodic sharp wave complexes|periodic sharp waves
+alpha rhythm|alpha waves|posterior dominant rhythm
+beta waves|beta activity
+theta waves|theta activity
+delta waves|delta activity
+gamma waves
+mu rhythm
+sleep spindles
+k complexes
+vertex waves
+sawtooth waves
+posts|positive occipital sharp transients of sleep
+lambda waves
+centrotemporal spikes|rolandic spikes
+temporal intermittent rhythmic delta activity|tirda
+frontal intermittent rhythmic delta activity|firda
+focal slowing
+generalized slowing|diffuse slowing
+electrocerebral silence|isoelectric eeg|flat eeg
+alpha coma
+spindle coma
+status epilepticus on eeg|electrographic status epilepticus
+nonconvulsive status epilepticus|ncse
+electrographic seizure
+photoparoxysmal response|photic stimulation
+photic driving
+hyperventilation activation
+sleep deprivation eeg
+video eeg monitoring|veeg|long-term eeg
+ambulatory eeg
+continuous eeg|ceeg
+intracranial eeg|electrocorticography|ecog|stereo-eeg|seeg
+10-20 system|international 10-20 system
+montage|bipolar montage|referential montage
+artifact|eye blink artifact|muscle artifact
+evoked potentials
+visual evoked potentials|vep
+brainstem auditory evoked potentials|baep|baer|auditory brainstem response|abr
+somatosensory evoked potentials|ssep
+motor evoked potentials|mep
+p100 latency
+fibrillation potentials|fibs
+positive sharp waves
+fasciculation potentials|fasciculations
+myotonic discharges|dive bomber sound|myotonia on emg
+complex repetitive discharges|crds
+myokymic discharges|myokymia
+neuromyotonic discharges
+cramp discharges
+end plate noise
+insertional activity|increased insertional activity
+motor unit action potential|muap|motor unit potential
+large amplitude long duration muaps|giant motor units|neurogenic motor units
+small short polyphasic muaps|myopathic motor units
+polyphasic potentials
+early recruitment|rapid recruitment
+reduced recruitment|decreased recruitment
+interference pattern
+compound muscle action potential|cmap
+sensory nerve action potential|snap
+distal motor latency|distal latency
+nerve conduction velocity|conduction velocity|ncv
+conduction block
+temporal dispersion
+f wave|f-wave latency|f waves
+h reflex|h-reflex
+blink reflex
+repetitive nerve stimulation|rns
+decremental response|decrement
+incremental response|increment|post-exercise facilitation
+post-exercise exhaustion
+single fiber emg|sfemg
+jitter|increased jitter
+blocking
+axonal neuropathy|axonal loss
+demyelinating neuropathy|demyelination
+mononeuropathy
+polyneuropathy
+mononeuritis multiplex
+radiculopathy
+plexopathy
+myopathy
+neuromuscular junction disorder
+needle emg|needle electromyography
+surface emg
+nerve conduction study|ncs
+electrodiagnostic study|electrodiagnostic testing|emg/ncs
+carpal tunnel on ncs|prolonged median distal latency
+ulnar neuropathy at the elbow|slowing across the elbow
+amplitude
+latency
+duration
+paraspinal fibrillations
+paraspinal mapping
+anomalous innervation|martin-gruber anastomosis
+accessory peroneal nerve
+polysomnography|psg|sleep study
+apnea-hypopnea index|ahi
+respiratory disturbance index|rdi
+oxygen desaturation index|odi
+rem sleep|rapid eye movement sleep
+nrem sleep|non-rem sleep
+n1 sleep|stage 1 sleep
+n2 sleep|stage 2 sleep
+n3 sleep|slow wave sleep|deep sleep|stage 3 sleep
+rem sleep without atonia
+multiple sleep latency test|mslt
+sleep-onset rem periods|soremps
+sleep latency
+maintenance of wakefulness test|mwt
+periodic limb movements|plms|periodic limb movement index
 `, "2026-12-01");
 
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */

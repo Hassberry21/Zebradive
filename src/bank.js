@@ -90329,6 +90329,469 @@ congenital toxoplasmosis|toxoplasmosis|toxo|toxoplasma infection
 hiv infection|hiv|perinatal hiv|newborn hiv exposure
 `, "2026-12-01");
 
+/* ---- NEW STANDARD DAILY PROMPTS: DENTAL (batch 2026-11-29 part 1) ---- */
+P("Name a cause of numbness of the lip, chin, tongue or face","dental","",`
+local anesthesia|local anesthetic|anesthetic|dental anesthetic|numbing shot|novocaine|lidocaine|dental injection
+inferior alveolar nerve injury|ian injury|inferior alveolar nerve damage|ian damage|ian paresthesia
+lingual nerve injury|lingual nerve damage
+wisdom tooth extraction|third molar extraction|wisdom teeth removal|third molar surgery
+tooth extraction|extraction
+mental nerve injury|mental nerve damage
+dental implant placement|implant surgery|implant in the mandibular canal|implant impinging on the nerve
+needle injury to the nerve|injection injury|nerve damage from an injection|direct needle trauma
+articaine paresthesia|articaine
+prilocaine paresthesia|prilocaine
+root canal overfill|endodontic overfill|sealer extrusion|overextended root canal filling|paraformaldehyde paste|sargenti paste
+mandibular fracture|jaw fracture|broken jaw|fractured mandible
+zygomaticomaxillary complex fracture|zmc fracture|tripod fracture|zygoma fracture|cheekbone fracture
+orbital floor fracture|blowout fracture|orbital blowout fracture
+le fort fracture|maxillary fracture|midface fracture
+facial trauma|blow to the face|facial injury
+orthognathic surgery|jaw surgery|bilateral sagittal split osteotomy|bsso|sagittal split osteotomy
+genioplasty|chin surgery
+trigeminal nerve injury|trigeminal nerve damage|nerve injury|nerve damage
+osteomyelitis of the jaw|osteomyelitis|vincent sign|vincent symptom
+numb chin syndrome|mental neuropathy
+metastatic cancer|tumor|metastasis to the jaw|metastatic tumor to the mandible|metastasis
+breast cancer metastasis|breast cancer
+prostate cancer metastasis|prostate cancer
+lung cancer metastasis|lung cancer
+lymphoma|non hodgkin lymphoma|burkitt lymphoma
+leukemia
+multiple myeloma|myeloma|plasmacytoma
+oral squamous cell carcinoma|oral cancer|cancer|mouth cancer|squamous cell carcinoma|scc
+perineural invasion|perineural spread
+adenoid cystic carcinoma
+nasopharyngeal carcinoma|nasopharyngeal cancer
+maxillary sinus carcinoma|sinus cancer|antral carcinoma
+osteosarcoma|jaw sarcoma|ewing sarcoma|chondrosarcoma
+ameloblastoma|odontogenic tumor
+large jaw cyst|odontogenic cyst|odontogenic keratocyst|dentigerous cyst
+dental abscess|odontogenic infection|tooth infection|periapical abscess
+apical periodontitis|periapical lesion|periapical infection
+pericoronitis
+medication related osteonecrosis of the jaw|mronj|bronj|bisphosphonate osteonecrosis|osteonecrosis of the jaw
+osteoradionecrosis|orn
+radiation therapy|head and neck radiation
+hematoma|postoperative hematoma
+postoperative swelling|edema compressing the nerve|surgical swelling
+ill fitting denture pressing on the mental foramen|denture pressure on the mental nerve|denture compression|ill fitting denture
+severe mandibular ridge resorption|atrophic mandible|resorbed ridge|superficial mental foramen
+sinus lift|sinus augmentation|bone grafting
+caldwell luc procedure|caldwell luc
+apicoectomy|periradicular surgery|endodontic surgery
+herpes zoster|shingles|trigeminal zoster|herpes zoster ophthalmicus
+herpes labialis prodrome|cold sore prodrome|cold sore|herpes simplex
+trigeminal sensory neuropathy|trigeminal neuropathy|idiopathic trigeminal neuropathy
+multiple sclerosis|ms
+stroke|cva|cerebrovascular accident
+transient ischemic attack|tia|mini stroke
+lateral medullary syndrome|wallenberg syndrome
+brainstem lesion|pontine lesion
+acoustic neuroma|vestibular schwannoma
+trigeminal schwannoma|schwannoma
+neurofibroma|neurofibromatosis|nf1
+meningioma
+cerebellopontine angle tumor|cpa tumor
+brain tumor
+cavernous sinus thrombosis
+syringobulbia|syringomyelia
+trigeminal nerve surgery|rhizotomy|glycerol rhizotomy|microvascular decompression|gamma knife radiosurgery|anesthesia dolorosa
+migraine aura|migraine
+hyperventilation|panic attack|anxiety
+hypocalcemia|low calcium
+hypoparathyroidism
+after thyroid surgery|post thyroidectomy|thyroidectomy
+diabetes|diabetic neuropathy|diabetes mellitus
+vitamin b12 deficiency|b12|b12 deficiency|pernicious anemia|cobalamin deficiency
+sarcoidosis
+sjogren syndrome|sjogren's syndrome|sjogren
+systemic lupus erythematosus|lupus|sle
+scleroderma|systemic sclerosis
+mixed connective tissue disease|mctd
+guillain barre syndrome|gbs|miller fisher syndrome
+lyme disease
+leprosy|hansen disease
+syphilis|neurosyphilis
+hiv|aids
+amyloidosis
+sickle cell disease|sickle cell crisis|sickle cell anemia
+oral allergy syndrome|pollen food allergy syndrome
+allergic reaction|anaphylaxis|angioedema
+ciguatera poisoning|ciguatera
+paralytic shellfish poisoning|shellfish poisoning|saxitoxin
+pufferfish poisoning|tetrodotoxin|fugu
+chemotherapy|vincristine|chemotherapy induced neuropathy
+thalidomide
+trichloroethylene|tce exposure
+topical anesthetic|benzocaine|orajel|anbesol
+cocaine
+clove oil|eugenol
+frostbite|cold exposure
+`, "2026-12-01");
+
+P("Name a dental word containing odont, dent, gingiv, gloss, stomat, cheil, sial or gnath","dental","",`
+dentist|dentistry|dental
+orthodontics|orthodontist|orthodontia|orthodontic
+periodontitis
+gingivitis
+dentures|denture|denturist
+dentin|dentine
+periodontics|periodontist|periodontology|periodontologist
+endodontics|endodontist|endodontic
+gingiva|gums|gingivae
+gingival|gingival sulcus|gingival crevice|gingival margin
+dentition|primary dentition|permanent dentition|mixed dentition
+prosthodontics|prosthodontist
+periodontal|periodontal ligament|pdl
+periodontium
+xerostomia
+stomatitis
+glossitis
+cheilitis
+pedodontics|pedodontist|paedodontics|paedodontist
+edentulous|edentulism|edentulousness
+odontoblast|odontoblasts
+dentifrice
+odontoma|compound odontoma|complex odontoma|odontome
+odontogenic|odontogenic cyst|odontogenic tumor|odontogenic infection
+angular cheilitis|angular cheilosis|perleche|angular stomatitis
+aphthous stomatitis|recurrent aphthous stomatitis|ras
+denture stomatitis
+gingivectomy
+gingivoplasty
+gingival recession
+gingival hyperplasia|gingival enlargement|gingival overgrowth
+gingival graft|free gingival graft|fgg
+herpetic gingivostomatitis|primary herpetic gingivostomatitis|gingivostomatitis
+necrotizing ulcerative gingivitis|nug|anug|necrotizing gingivitis
+desquamative gingivitis
+mucogingival junction|mucogingival|mucogingival surgery
+hypoglossal nerve|hypoglossal|cn xii
+glossopharyngeal nerve|glossopharyngeal|cn ix
+genioglossus
+hyoglossus
+styloglossus
+palatoglossus|palatoglossal arch
+ankyloglossia|tongue tie
+macroglossia
+microglossia
+aglossia
+glossodynia|glossalgia
+glossopyrosis
+glossectomy
+glossoptosis
+thyroglossal duct|thyroglossal duct cyst
+median rhomboid glossitis
+benign migratory glossitis
+atrophic glossitis|hunter glossitis|moeller glossitis
+nicotine stomatitis|stomatitis nicotina|nicotinic stomatitis
+contact stomatitis|allergic stomatitis|stomatitis venenata
+uremic stomatitis
+radiation stomatitis
+gangrenous stomatitis
+stomatology|stomatologist
+stomatodynia
+stomatognathic system|stomatognathic
+stomodeum|stomodaeum
+actinic cheilitis|actinic cheilosis
+cheilitis glandularis
+cheilitis granulomatosa|granulomatous cheilitis|miescher cheilitis
+exfoliative cheilitis
+contact cheilitis
+cheilosis
+cheiloplasty
+cheilorrhaphy
+cheiloschisis
+cheilophagia
+sialolith|sialolithiasis
+sialadenitis|sialoadenitis
+sialorrhea
+sialography|sialogram
+sialagogue|sialogogue
+sialometry
+sialendoscopy
+sialadenosis|sialosis
+sialadenectomy|sialoadenectomy
+sialolithotomy
+sialodochoplasty
+sialodochitis
+necrotizing sialometaplasia|sialometaplasia
+sialocele
+sialoblastoma
+prognathism|prognathic|mandibular prognathism
+retrognathia|retrognathic|retrognathism
+micrognathia
+macrognathia
+agnathia
+orthognathic surgery|orthognathic
+gnathology|gnathologic
+gnathion
+gnathodynamometer
+odontoclast|odontoclasts
+odontogenesis
+odontalgia|atypical odontalgia|dentalgia
+forensic odontology|odontology|odontologist
+odontoplasty
+odontectomy
+exodontia|exodontics|exodontist
+hypodontia
+oligodontia
+anodontia
+hyperdontia|polyodontia
+macrodontia
+microdontia
+taurodontism|taurodont
+cynodont
+schizodontia|schizodontism
+synodontia
+regional odontodysplasia|odontodysplasia
+ameloblastic fibro odontoma|ameloblastic fibroodontoma
+odontogenic keratocyst|okc
+odontoameloblastoma
+odontophobia|dentophobia
+dentinogenesis imperfecta|dentinogenesis
+dentin dysplasia
+dentinal tubules|dentinal tubule
+dentinoenamel junction|dej
+dentinocemental junction
+dentin hypersensitivity|dentinal hypersensitivity
+reparative dentin|tertiary dentin|reactionary dentin
+secondary dentin
+sclerotic dentin
+predentin
+mantle dentin
+dentigerous cyst
+dentoalveolar|dentoalveolar abscess|dentoalveolar surgery
+dentogingival junction
+dentofacial|dentofacial orthopedics|dentofacial deformity
+interdental|interdental papilla|interdental brush
+denticle|denticles
+dens in dente
+dens invaginatus
+dens evaginatus
+mesiodens
+dentate|dentulous
+typodont
+dentoform
+gerodontics|gerodontology
+teledentistry
+endodontium
+`, "2026-12-01");
+
+P("Name a term used to describe how an oral lesion looks or feels","dental","",`
+ulcer|ulceration|ulcerated
+white|white patch|whitish
+red|erythematous|erythema|reddish
+swelling|swollen
+vesicle|vesicular|small blister
+bulla|bullae|bullous|blister
+papule|papular
+nodule|nodular|bumpy|lumpy
+macule|macular
+plaque
+patch
+pustule|pustular
+erosion|erosive|eroded
+fissure|fissured|fissuring
+crust|crusted|crusting
+mass|tumor|growth
+pedunculated|on a stalk|stalked
+sessile|broad based
+raised|elevated
+flat
+exophytic
+endophytic
+smooth
+rough
+papillary|finger like projections
+verrucous|warty|wart like
+cauliflower like|cauliflower
+granular
+pebbly
+cobblestone|cobblestoned
+corrugated|wrinkled
+lobulated|lobular
+keratotic|hyperkeratotic|keratinized
+leathery
+shiny|glistening
+reticular|lacy|net like|lace like
+striated|striae|wickham striae
+atrophic
+depapillated|bald
+velvety
+friable|bleeds easily
+necrotic
+pseudomembranous|pseudomembrane
+fibrin covered|fibrinous|yellow fibrin
+hemorrhagic|bloody
+cratered|crater like|punched out
+umbilicated|central depression
+fungating
+dome shaped
+polypoid
+well defined|well demarcated|circumscribed
+ill defined|poorly defined|poorly demarcated
+diffuse
+rolled border|rolled edges|rolled margins
+raised border|everted edges|everted margins
+irregular border|irregular margins
+erythematous halo|red halo|red border
+round
+oval
+irregular
+linear
+annular|ring shaped
+target|targetoid|bullseye
+serpiginous
+stellate
+soft
+firm
+hard|bony hard|rock hard
+rubbery
+fluctuant
+indurated|induration
+compressible
+spongy
+fixed|fixed to underlying tissue
+mobile|movable|freely movable
+tender
+nontender
+pulsatile
+blanches|blanching|blanches on pressure
+nonblanching
+painful
+painless|asymptomatic
+burning
+wipes off|scrapes off|rubs off
+cannot be wiped off|does not wipe off|nonscrapable
+fluid filled
+translucent
+opalescent|milky
+pink
+blue|bluish
+purple|violaceous|purplish
+brown
+black
+gray|grey
+yellow|yellowish
+pigmented|hyperpigmented
+speckled|mixed red and white|erythroleukoplakic
+mucosa colored|normal colored|same color as mucosa
+petechiae|petechial
+purpura|purpuric
+ecchymosis|bruise
+telangiectasia|telangiectatic
+solitary|single
+multiple
+clustered|grouped
+coalescing|confluent
+localized|focal
+generalized|widespread
+unilateral
+bilateral
+symmetric|symmetrical
+migratory|changing location
+dermatomal|zosteriform
+recurrent
+chronic|long standing
+acute
+nonhealing|non healing
+`, "2026-12-01");
+
+P("Name something examined during a dental head and neck exam","dental","",`
+lymph nodes|lymph node palpation|nodes
+tongue
+lips|lip
+gums|gingiva
+teeth
+tmj|temporomandibular joint|jaw joint
+jaws|jaw|mandible|maxilla|jaw bones
+floor of mouth
+hard palate|palate|roof of mouth
+soft palate
+buccal mucosa|cheeks|inner cheeks
+thyroid gland|thyroid
+tonsils
+oropharynx|throat|back of the throat
+uvula
+submandibular lymph nodes|submandibular nodes
+submental lymph nodes|submental nodes
+cervical lymph nodes|cervical nodes|anterior cervical nodes|posterior cervical nodes
+preauricular lymph nodes|preauricular nodes
+postauricular lymph nodes|postauricular nodes|posterior auricular nodes
+occipital lymph nodes|occipital nodes
+supraclavicular lymph nodes|supraclavicular nodes
+parotid gland|parotid
+submandibular gland
+sublingual gland
+salivary glands
+saliva|salivary flow|saliva quality
+labial mucosa|inner lip
+vermilion border
+vestibule|mucobuccal fold
+lateral borders of the tongue|lateral tongue
+ventral tongue|underside of the tongue
+dorsum of the tongue|top of the tongue|dorsal tongue
+tongue papillae
+tongue movement|tongue mobility
+labial frenum|frenum|frena|frenulum
+lingual frenum|lingual frenulum
+alveolar ridge|ridges
+retromolar pad|retromolar area|retromolar trigone
+maxillary tuberosity
+tonsillar pillars|fauces|anterior tonsillar pillar|palatoglossal arch
+posterior pharyngeal wall
+stensen duct|parotid duct|parotid papilla
+wharton duct|submandibular duct|sublingual caruncle
+tori|torus palatinus|mandibular tori|torus mandibularis|exostoses
+facial symmetry|face|asymmetry
+facial skin|skin|skin lesions
+moles|nevi
+eyes|sclera
+nose
+ears
+scalp
+neck|neck masses
+swelling|facial swelling
+muscles of mastication|masseter|temporalis|pterygoid muscles
+sternocleidomastoid
+trachea|tracheal position
+larynx
+jaw opening|maximum opening|range of motion|mouth opening
+jaw deviation|deflection
+tmj clicking|clicking|popping|crepitus|joint sounds
+cranial nerves|cranial nerve function
+facial nerve function|facial movement|facial expression
+facial sensation|sensation|paresthesia
+sinuses|sinus tenderness
+airway|mallampati
+occlusion|bite
+oral hygiene|plaque
+calculus|tartar
+caries|cavities|decay
+restorations|fillings|existing dental work
+tooth mobility|mobility|loose teeth
+gingival recession|recession
+periodontal pockets|pocket depths|probing depths
+bleeding on probing|bleeding gums
+furcations|furcation involvement
+tooth wear|attrition|wear facets
+dentures|prostheses|appliances
+attached gingiva|mucogingival junction
+interdental papillae|papilla
+linea alba
+fordyce granules
+breath|halitosis
+gag reflex
+swallowing
+white patches|leukoplakia
+red patches|erythroplakia
+ulcers|sores
+lumps|masses|growths
+pigmented lesions|discoloration
+`, "2026-12-01");
+
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */
 
 /* ---- deeper answer lists for the 2026-10-31 batch (added answers are the rarer ones) ---- */

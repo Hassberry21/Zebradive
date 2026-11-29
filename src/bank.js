@@ -93324,6 +93324,1119 @@ radiation-induced thyroid cancer
 thyroid hemiagenesis
 `, "2026-12-01");
 
+/* ---- NEW STANDARD DAILY PROMPTS: PHARMACY (batch 2026-11-29, board-first) ---- */
+P("Name a drug that causes bradycardia","pharm","",`
+metoprolol|lopressor|toprol xl|toprol|metoprolol succinate|metoprolol tartrate
+beta blockers|beta blocker|beta-blockers
+atenolol|tenormin
+propranolol|inderal|inderal la|innopran
+digoxin|lanoxin|digitalis
+diltiazem|cardizem|cartia|tiazac|dilt-xr
+verapamil|calan|isoptin|verelan
+carvedilol|coreg
+amiodarone|cordarone|pacerone|nexterone
+esmolol|brevibloc
+calcium channel blockers|non-dihydropyridine calcium channel blockers|nondihydropyridine ccbs
+labetalol|trandate|normodyne
+bisoprolol|zebeta
+clonidine|catapres|kapvay|duraclon
+dexmedetomidine|precedex|igalmi
+nadolol|corgard
+nebivolol|bystolic
+sotalol|betapace|sotylize|sorine
+ivabradine|corlanor
+adenosine|adenocard|adenoscan
+donepezil|aricept|adlarity
+fentanyl|sublimaze|duragesic
+propofol|diprivan
+timolol|timoptic|istalol|betimol
+neostigmine|bloxiverz
+dronedarone|multaq
+guanfacine|tenex|intuniv
+morphine|ms contin|duramorph|infumorph
+opioids|opioid
+rivastigmine|exelon
+galantamine|razadyne|reminyl
+pyridostigmine|mestinon|regonol
+physostigmine|antilirium
+cholinesterase inhibitors|acetylcholinesterase inhibitors
+fingolimod|gilenya|tascenso
+succinylcholine|anectine|quelicin|suxamethonium
+remifentanil|ultiva
+sufentanil|sufenta|dsuvia
+methyldopa|aldomet
+reserpine|serpasil
+lithium|lithobid|eskalith
+flecainide|tambocor
+propafenone|rythmol
+magnesium sulfate|magnesium
+ondansetron|zofran
+lacosamide|vimpat
+phenytoin|dilantin
+fosphenytoin|cerebyx
+siponimod|mayzent
+ozanimod|zeposia
+ponesimod|ponvory
+s1p receptor modulators|sphingosine 1-phosphate receptor modulators
+betaxolol|betoptic|kerlone
+levobunolol|betagan
+carteolol|ocupress
+acebutolol|sectral
+pindolol|visken
+penbutolol|levatol
+landiolol|rapiblyk
+oxprenolol|trasicor
+celiprolol
+crizotinib|xalkori
+ceritinib|zykadia
+alectinib|alecensa
+brigatinib|alunbrig
+lorlatinib|lorbrena
+paclitaxel|taxol|abraxane
+thalidomide|thalomid
+octreotide|sandostatin|mycapssa
+lanreotide|somatuline depot
+pasireotide|signifor
+tizanidine|zanaflex
+edrophonium|enlon|tensilon
+bupivacaine|marcaine|sensorcaine|exparel
+lidocaine|xylocaine
+mefloquine|lariam
+hydroxychloroquine|plaquenil
+chloroquine|aralen
+carbachol|miostat
+pilocarpine|isopto carpine|salagen
+bethanechol|urecholine
+methacholine|provocholine
+regadenoson|lexiscan
+cimetidine|tagamet
+alpha-2 agonists|alpha 2 agonists|central alpha agonists
+baclofen|lioresal|ozobax|fleqsuvy|lyvispah|gablofen
+gamma-hydroxybutyrate|ghb|sodium oxybate|xyrem
+`, "2026-12-01");
+
+P("Name a drug that causes respiratory depression","pharm","",`
+morphine|ms contin|duramorph|infumorph|kadian|roxanol
+fentanyl|sublimaze|duragesic|actiq|fentora|abstral|subsys
+opioids|opioid|narcotics
+oxycodone|oxycontin|roxicodone|percocet|endocet|roxybond|xtampza
+hydromorphone|dilaudid|exalgo
+benzodiazepines|benzodiazepine|benzos
+heroin|diacetylmorphine|diamorphine
+lorazepam|ativan
+midazolam|versed|nayzilam|seizalam
+hydrocodone|norco|vicodin|lortab|hysingla|zohydro
+methadone|dolophine|methadose
+diazepam|valium|diastat|valtoco|libervant
+propofol|diprivan
+alprazolam|xanax
+codeine|tylenol with codeine|tylenol 3
+barbiturates|barbiturate
+phenobarbital|luminal|sezaby
+alcohol|ethanol|ethyl alcohol
+tramadol|ultram|conzip
+meperidine|demerol|pethidine
+clonazepam|klonopin|rivotril
+buprenorphine|suboxone|subutex|zubsolv|sublocade|brixadi|butrans|belbuca|buprenex
+oxymorphone|opana
+tapentadol|nucynta
+remifentanil|ultiva
+sufentanil|sufenta|dsuvia
+alfentanil|alfenta
+carfentanil
+gabapentin|neurontin|gralise|horizant|gabapentin enacarbil
+pregabalin|lyrica
+zolpidem|ambien|edluar|intermezzo
+chlordiazepoxide|librium
+temazepam|restoril
+triazolam|halcion
+pentobarbital|nembutal
+butalbital|fioricet|fiorinal
+secobarbital|seconal
+methohexital|brevital
+thiopental|pentothal|sodium thiopental
+ketamine|ketalar
+sodium oxybate|xyrem|xywav|lumryz|ghb|gamma-hydroxybutyrate|oxybate
+carisoprodol|soma
+baclofen|lioresal|gablofen|ozobax|fleqsuvy|lyvispah|intrathecal baclofen
+promethazine|phenergan
+dexmedetomidine|precedex
+eszopiclone|lunesta
+zaleplon|sonata
+zopiclone|imovane
+magnesium sulfate|magnesium toxicity
+succinylcholine|anectine|quelicin|suxamethonium
+rocuronium|zemuron
+vecuronium|norcuron
+cisatracurium|nimbex
+atracurium|tracrium
+pancuronium|pavulon
+neuromuscular blockers|neuromuscular blocking agents|paralytics
+clobazam|onfi|sympazan
+remimazolam|byfavo
+butorphanol|stadol
+nalbuphine|nubain
+pentazocine|talwin
+levorphanol
+dihydrocodeine
+oliceridine|olinvyk
+loperamide overdose|loperamide|imodium
+diphenoxylate|lomotil|diphenoxylate and atropine
+flurazepam|dalmane
+estazolam|prosom
+quazepam|doral
+oxazepam|serax
+clorazepate|tranxene
+xylazine|tranq
+nitazenes|isotonitazene|metonitazene|protonitazene
+kratom|mitragynine
+tianeptine|gas station heroin
+chloral hydrate
+meprobamate|miltown
+methaqualone|quaalude|quaaludes
+primidone|mysoline
+sevoflurane|ultane
+isoflurane|forane
+desflurane|suprane
+inhaled anesthetics|volatile anesthetics
+nitrous oxide|laughing gas
+etomidate|amidate
+clonidine|catapres
+gentamicin|garamycin
+aminoglycosides|aminoglycoside
+tobramycin
+amikacin
+neomycin
+polymyxin b
+colistin|colistimethate|polymyxin e|coly-mycin m
+botulinum toxin|botox|onabotulinumtoxina|dysport|xeomin|myobloc
+olanzapine im|olanzapine|zyprexa relprevv|zyprexa
+lidocaine toxicity|local anesthetic systemic toxicity|bupivacaine|marcaine
+dextromethorphan overdose|dextromethorphan
+`, "2026-12-01");
+
+P("Name a drug considered compatible with breastfeeding","pharm","",`
+acetaminophen|tylenol|paracetamol
+ibuprofen|advil|motrin|nurofen
+insulin|insulin glargine|lantus|humalog|novolog|regular insulin
+levothyroxine|synthroid|levoxyl|unithroid|euthyrox
+sertraline|zoloft
+amoxicillin|amoxil
+heparin
+labetalol|trandate
+nifedipine|procardia|adalat
+cephalexin|keflex
+prenatal vitamins|prenatal vitamin
+enoxaparin|lovenox
+docusate|colace
+paroxetine|paxil
+warfarin|coumadin|jantoven
+metformin|glucophage
+azithromycin|zithromax|z-pak
+prednisone|deltasone
+famotidine|pepcid
+omeprazole|prilosec
+loratadine|claritin
+albuterol|ventolin|proair|salbutamol
+enalapril|vasotec
+nitrofurantoin|macrobid|macrodantin
+escitalopram|lexapro
+cetirizine|zyrtec
+ondansetron|zofran
+fluticasone|flonase|flovent
+methimazole|tapazole
+hydralazine|apresoline
+naproxen|aleve|naprosyn
+metoclopramide|reglan
+domperidone|motilium
+ketorolac|toradol
+penicillin|penicillin vk|penicillin v potassium
+dicloxacillin
+amoxicillin-clavulanate|augmentin|co-amoxiclav
+cefazolin|ancef
+ceftriaxone|rocephin
+cefdinir|omnicef
+cefuroxime|ceftin
+clindamycin|cleocin
+erythromycin|ery-tab|erythrocin
+vancomycin|vancocin
+gentamicin
+fluconazole|diflucan
+nystatin|mycostatin
+miconazole|monistat
+clotrimazole|lotrimin|mycelex
+acyclovir|zovirax
+valacyclovir|valtrex
+oseltamivir|tamiflu
+metronidazole|flagyl
+trimethoprim-sulfamethoxazole|bactrim|septra|tmp-smx|co-trimoxazole
+senna|senokot|sennosides
+polyethylene glycol|miralax|peg 3350
+bisacodyl|dulcolax
+loperamide|imodium
+simethicone|gas-x|mylicon
+pantoprazole|protonix
+lansoprazole|prevacid
+esomeprazole|nexium
+captopril|capoten
+metoprolol|lopressor|toprol xl
+propranolol|inderal
+amlodipine|norvasc
+methyldopa|aldomet
+hydrochlorothiazide|hctz
+furosemide|lasix
+glyburide|diabeta|glynase|micronase
+glipizide|glucotrol
+citalopram|celexa
+fluvoxamine|luvox
+nortriptyline|pamelor
+amitriptyline|elavil
+imipramine|tofranil
+mirtazapine|remeron
+quetiapine|seroquel
+olanzapine|zyprexa
+risperidone|risperdal
+haloperidol|haldol
+lamotrigine|lamictal
+levetiracetam|keppra
+carbamazepine|tegretol
+valproic acid|valproate|depakote|divalproex
+phenytoin|dilantin
+gabapentin|neurontin
+lorazepam|ativan
+midazolam|versed
+fexofenadine|allegra
+budesonide|pulmicort|rhinocort|entocort
+beclomethasone|qvar|beconase
+ipratropium|atrovent
+montelukast|singulair
+cromolyn|nasalcrom
+prednisolone|orapred|millipred
+methylprednisolone|medrol|solu-medrol
+hydrocortisone|cortef|solu-cortef
+sumatriptan|imitrex
+caffeine
+lidocaine|xylocaine
+bupivacaine|marcaine
+propofol|diprivan
+fentanyl|sublimaze
+morphine|ms contin
+oxytocin|pitocin
+magnesium sulfate
+methylergonovine|methergine
+norethindrone|progestin-only pill|mini pill|camila|errin|micronor
+levonorgestrel iud|mirena|kyleena|liletta|skyla
+etonogestrel implant|nexplanon
+medroxyprogesterone|depo-provera|depo-subq provera
+propylthiouracil|ptu
+ferrous sulfate|iron|ferrous gluconate|feosol
+vitamin d|cholecalciferol|ergocalciferol
+folic acid|folate
+calcium carbonate|tums|calcium
+hydroxychloroquine|plaquenil
+sulfasalazine|azulfidine
+mesalamine|lialda|asacol|pentasa
+azathioprine|imuran
+tacrolimus|prograf
+infliximab|remicade
+adalimumab|humira
+certolizumab|cimzia
+etanercept|enbrel
+dalteparin|fragmin
+digoxin|lanoxin
+verapamil|calan
+diltiazem|cardizem
+low-dose aspirin|baby aspirin|aspirin 81 mg
+naloxone|narcan
+buprenorphine|subutex|suboxone
+methadone|dolophine
+nicotine replacement therapy|nicotine patch|nicotine gum|nicoderm
+influenza vaccine|flu shot|flu vaccine
+tdap vaccine|tdap
+covid-19 vaccine|covid vaccine
+mmr vaccine
+hepatitis b vaccine
+rho(d) immune globulin|rhogam|anti-d immune globulin
+varicella vaccine|varivax
+rsv vaccine|abrysvo
+pneumococcal vaccine
+hpv vaccine|gardasil
+dextromethorphan|delsym|robitussin dm
+guaifenesin|mucinex
+diphenhydramine|benadryl
+hydroxyzine|atarax|vistaril
+mupirocin|bactroban
+permethrin|elimite|nix
+terbinafine cream|lamisil cream
+benzoyl peroxide
+tretinoin cream|retin-a
+azelaic acid|azelex|finacea
+celecoxib|celebrex
+diclofenac|voltaren
+ivermectin topical|sklice|soolantra
+lactulose|enulose
+psyllium|metamucil
+sodium chloride nasal spray|saline nasal spray
+oxymetazoline|afrin
+phenylephrine nasal spray|neo-synephrine
+inhaled corticosteroids|inhaled steroids
+`, "2026-12-01");
+
+P("Name a radiopharmaceutical or imaging contrast agent","pharm","",`
+gadolinium|gadolinium contrast|gadolinium-based contrast agent|gbca
+iodinated contrast|iodine contrast|ct contrast|iv contrast
+barium sulfate|barium|barium swallow|readi-cat|e-z-paque
+technetium-99m|technetium|tc-99m|tc99m|99mtc
+fluorodeoxyglucose|fdg|f-18 fdg|18f-fdg|fludeoxyglucose
+iohexol|omnipaque
+iodixanol|visipaque
+iopamidol|isovue
+gadobutrol|gadavist|gadovist
+gadoterate|gadoterate meglumine|dotarem|clariscan
+iodine-131|i-131|radioactive iodine|sodium iodide i-131|hicon
+technetium sestamibi|sestamibi|cardiolite|miraluma
+thallium-201|thallium|tl-201
+rubidium-82|rb-82|cardiogen-82|ruby-fill
+gastrografin|diatrizoate|diatrizoate meglumine|hypaque|cystografin
+iodine-123|i-123|sodium iodide i-123
+technetium pertechnetate|pertechnetate|sodium pertechnetate
+technetium medronate|tc-99m mdp|mdp|methylene diphosphonate|medronate
+technetium tetrofosmin|tetrofosmin|myoview
+technetium macroaggregated albumin|tc-99m maa|maa|macroaggregated albumin
+technetium sulfur colloid|sulfur colloid
+technetium mebrofenin|mebrofenin|choletec|hida scan agent
+technetium disofenin|disofenin|hepatolite
+technetium mertiatide|mag3|tc-99m mag3|technescan mag3
+technetium pentetate|tc-99m dtpa|dtpa
+technetium succimer|dmsa|tc-99m dmsa
+technetium exametazime|exametazime|hmpao|ceretec
+technetium bicisate|bicisate|ecd|neurolite
+technetium pyrophosphate|pyp|tc-99m pyp
+technetium tilmanocept|tilmanocept|lymphoseek
+technetium oxidronate|hdp|oxidronate
+technetium-labeled red blood cells|tagged red blood cell scan|ultratag rbc
+gallium-68 psma-11|ga-68 psma|psma pet|gozetotide|illuccix|locametz|gozellix
+piflufolastat f-18|pylarify|dcfpyl
+flotufolastat f-18|posluma
+gallium-68 dotatate|netspot|ga-68 dotatate
+copper-64 dotatate|detectnet
+gallium-68 dotatoc
+fluciclovine f-18|axumin
+fluoroestradiol f-18|cerianna|fes
+sodium fluoride f-18|naf pet|sodium fluoride pet
+florbetapir|amyvid
+florbetaben|neuraceq
+flutemetamol|vizamyl
+flortaucipir|tauvid
+ioflupane i-123|datscan|ioflupane
+iobenguane|mibg|i-123 mibg|adreview|azedra|i-131 mibg
+flurpiridaz f-18|flyrcado
+nitrogen-13 ammonia|n-13 ammonia|ammonia n-13
+gallium-67 citrate|gallium-67|ga-67
+indium-111 pentetreotide|octreoscan|in-111 pentetreotide
+indium-111 oxyquinoline|indium oxine|indium-111 wbc scan|indium-111
+indium-111 dtpa|in-111 dtpa
+xenon-133|xe-133
+krypton-81m
+lutetium-177 dotatate|lutathera|lu-177 dotatate
+lutetium-177 psma-617|pluvicto|lu-177 psma|vipivotide tetraxetan
+radium-223|xofigo|radium-223 dichloride
+yttrium-90|y-90|theraspheres|sir-spheres|y-90 microspheres
+ibritumomab tiuxetan|zevalin
+samarium-153 lexidronam|quadramet|samarium-153
+strontium-89|metastron|strontium-89 chloride
+fluorine-18|f-18
+gallium-68|ga-68
+copper-64|cu-64
+zirconium-89|zr-89
+carbon-11 choline|c-11 choline|choline c-11
+fluorodopa f-18|fluorodopa|f-dopa
+chromium-51|cr-51
+phosphorus-32|p-32|sodium phosphate p-32
+iodine-125|i-125|iothalamate i-125|glofil
+iothalamate|conray|cysto-conray
+ioversol|optiray
+iopromide|ultravist
+iomeprol|iomeron|iomervu
+ioxaglate|hexabrix
+ioxilan|oxilan
+iopentol
+iodipamide|cholografin
+ethiodized oil|lipiodol|ethiodol
+gadoteridol|prohance
+gadobenate|gadobenate dimeglumine|multihance
+gadoxetate|gadoxetate disodium|eovist|primovist
+gadopiclenol|elucirem|vueway
+gadodiamide|omniscan
+gadopentetate|gadopentetate dimeglumine|magnevist
+gadoversetamide|optimark
+gadofosveset|ablavar|vasovist
+gadoquatrane
+ferumoxytol|feraheme
+ferumoxides|feridex
+mangafodipir|teslascan
+manganese chloride
+perflutren lipid microspheres|definity|perflutren
+perflutren protein type a|optison
+sulfur hexafluoride microspheres|lumason|sonovue
+ultrasound contrast|microbubbles|microbubble contrast
+fluorescein|ak-fluor|fluorescite
+indocyanine green|icg|spy agent green
+methylene blue|provayblue
+isosulfan blue|lymphazurin
+aminolevulinic acid|gleolan|5-ala
+hexaminolevulinate|cysview|hexvix
+pafolacianine|cytalux
+pegulicianine|lumisight
+oral contrast|water-soluble contrast
+negative oral contrast|volumen|breeza
+mannitol oral contrast
+carbon dioxide contrast|co2 angiography
+technetium-99m generator|moly generator|molybdenum-99|mo-99|ultratechnekow
+`, "2026-12-01");
+
+P("Name a drug for a neurologic disorder other than epilepsy, Parkinson, Alzheimer, migraine or MS","pharm","",`
+gabapentin|neurontin|gralise
+pregabalin|lyrica
+baclofen|lioresal|ozobax|fleqsuvy|lyvispah|gablofen|intrathecal baclofen
+riluzole|rilutek|tiglutik|exservan
+pyridostigmine|mestinon|regonol
+tizanidine|zanaflex
+botulinum toxin|botox|onabotulinumtoxina
+duloxetine|cymbalta
+amitriptyline|elavil
+modafinil|provigil
+tetrabenazine|xenazine
+carbamazepine|tegretol
+ropinirole|requip
+pramipexole|mirapex
+alteplase|tpa|activase
+dantrolene|dantrium|ryanodex|revonto
+edaravone|radicava|radicava ors
+valbenazine|ingrezza
+deutetrabenazine|austedo
+armodafinil|nuvigil
+sodium oxybate|xyrem|lumryz|sodium oxybate extended-release
+mixed-salt oxybates|xywav|calcium magnesium potassium and sodium oxybates
+nimodipine|nimotop|nymalize
+tenecteplase|tnkase
+meclizine|antivert|bonine
+propranolol|inderal
+primidone|mysoline
+nortriptyline|pamelor
+lidocaine patch|lidoderm|ztlido
+capsaicin patch|qutenza|capsaicin
+neostigmine|bloxiverz
+intravenous immunoglobulin|ivig|gamunex|privigen|gammagard|octagam
+nusinersen|spinraza
+risdiplam|evrysdi
+onasemnogene abeparvovec|zolgensma
+eculizumab|soliris
+ravulizumab|ultomiris
+efgartigimod|vyvgart|vyvgart hytrulo
+rozanolixizumab|rystiggo
+zilucoplan|zilbrysq
+nipocalimab|imaavy
+amifampridine|firdapse|ruzurgi
+pitolisant|wakix
+solriamfetol|sunosi
+methylphenidate|ritalin
+amphetamine|adderall
+dextromethorphan and quinidine|nuedexta
+rotigotine|neupro
+gabapentin enacarbil|horizant
+oxcarbazepine|trileptal
+venlafaxine|effexor
+tapentadol er|nucynta er|tapentadol
+diazepam|valium
+trihexyphenidyl|artane
+benztropine|cogentin
+haloperidol|haldol
+pimozide|orap
+aripiprazole|abilify
+guanfacine|tenex|intuniv
+clonidine|catapres
+topiramate|topamax
+acetazolamide|diamox
+mannitol|osmitrol
+hypertonic saline|3% saline|23.4% saline
+dexamethasone|decadron
+thiamine|vitamin b1
+deflazacort|emflaza
+vamorolone|agamree
+givinostat|duvyzat
+eteplirsen|exondys 51
+golodirsen|vyondys 53
+viltolarsen|viltepso
+casimersen|amondys 45
+delandistrogene moxeparvovec|elevidys
+ataluren|translarna
+omaveloxolone|skyclarys
+tofersen|qalsody
+sodium phenylbutyrate and taurursodiol|relyvrio|albrioza
+patisiran|onpattro
+vutrisiran|amvuttra
+inotersen|tegsedi
+eplontersen|wainua
+tafamidis|vyndaqel|vyndamax
+inebilizumab|uplizna
+satralizumab|enspryng
+trofinetide|daybue
+droxidopa|northera
+midodrine|proamatine|orvaten
+fludrocortisone|florinef
+penicillamine|cuprimine|depen
+trientine|syprine|cuvrior
+zinc acetate|galzin
+mexiletine|namuscla
+dichlorphenamide|keveyis|ormalvi
+abobotulinumtoxina|dysport
+incobotulinumtoxina|xeomin
+rimabotulinumtoxinb|myobloc
+daxibotulinumtoxina|daxxify
+phenol nerve block|phenol injection
+betahistine|serc
+dimenhydrinate|dramamine
+scopolamine|transderm scop
+verapamil|calan
+lithium|lithobid
+galcanezumab|emgality
+sumatriptan injection|sumatriptan|imitrex
+oxygen|high-flow oxygen
+prednisone|deltasone
+methylprednisolone|solu-medrol
+iron|ferrous sulfate|ferric carboxymaltose|injectafer
+clonazepam|klonopin
+cerliponase alfa|brineura
+miglustat|zavesca|opfolda
+arimoclomol|miplyffa
+levacetylleucine|aqneursa
+atidarsagene autotemcel|lenmeldy
+elivaldogene autotemcel|skysona
+glycopyrrolate|cuvposa|robinul
+cyanocobalamin|vitamin b12
+idebenone|raxone
+`, "2026-12-01");
+
+P("Name a drug whose generic name ends in -one","pharm","",`
+prednisone|deltasone|rayos
+hydrocortisone|cortef|solu-cortef|anusol-hc|cortaid
+dexamethasone|decadron|hemady|dexamethasone intensol
+methylprednisolone|medrol|solu-medrol|depo-medrol
+naloxone|narcan|kloxxado|zimhi|rextovy
+oxycodone|oxycontin|roxicodone|percocet|xtampza
+hydrocodone|norco|vicodin|hysingla|zohydro|lortab
+spironolactone|aldactone|carospir
+trazodone|desyrel|oleptro
+prednisolone|orapred|millipred|pred forte|omnipred
+fluticasone|flonase|flovent|arnuity|veramyst|cutivate
+naltrexone|vivitrol|revia
+methadone|dolophine|methadose
+testosterone|androgel|depo-testosterone|xyosted|aveed|jatenzo|testim|tlando|kyzatrex|axiron
+progesterone|prometrium|crinone|endometrin|first-progesterone
+hydromorphone|dilaudid|exalgo
+risperidone|risperdal|risperdal consta|perseris|uzedy|rykindo
+amiodarone|cordarone|pacerone|nexterone
+buspirone|buspar
+triamcinolone|kenalog|nasacort|zilretta|triesence|aristocort
+mometasone|nasonex|asmanex|elocon|sinuva
+pioglitazone|actos
+medroxyprogesterone|depo-provera|provera|depo-subq provera 104
+chlorthalidone|thalitone|hygroton
+betamethasone|celestone|diprolene|luxiq|sernivo
+ziprasidone|geodon|zeldox
+lurasidone|latuda
+oxymorphone|opana
+metolazone|zaroxolyn
+paliperidone|invega|invega sustenna|invega trinza|invega hafyera|erzofri
+eplerenone|inspra
+beclomethasone|qvar|beconase|qnasl
+norethindrone|norethisterone|aygestin|camila|errin|micronor|nor-qd
+ceftriaxone|rocephin
+fludrocortisone|florinef
+dapsone|aczone
+atovaquone|mepron|malarone
+cortisone|cortone
+rosiglitazone|avandia
+propafenone|rythmol
+dronedarone|multaq
+nabumetone|relafen
+finerenone|kerendia
+drospirenone|yasmin|yaz|slynd|beyaz|nextstellis
+mifepristone|mifeprex|korlym
+abiraterone|zytiga|yonsa|abirtega
+mitoxantrone|novantrone
+primidone|mysoline
+nefazodone|serzone
+vilazodone|viibryd
+iloperidone|fanapt
+lumateperone|caplyta
+molindone|moban
+zopiclone|imovane|zimovane
+eszopiclone|lunesta
+zuranolone|zurzuvae
+brexanolone|zulresso
+ganaxolone|ztalmy
+milrinone|primacor
+inamrinone|amrinone|inocor
+domperidone|motilium
+phytonadione|vitamin k1|mephyton|aquamephyton|phylloquinone
+menadione|vitamin k3
+methylnaltrexone|relistor
+benzhydrocodone|apadaz
+chlorzoxazone|parafon forte|lorzone
+metaxalone|skelaxin
+edaravone|radicava
+pirfenidone|esbriet
+tolcapone|tasmar
+entacapone|comtan|stalevo
+opicapone|ongentys
+dinoprostone|cervidil|prepidil|prostin e2
+estrone|kestrone
+nandrolone|deca-durabolin
+oxandrolone|oxandrin|anavar
+methyltestosterone|android|testred|methitest
+oxymetholone|anadrol|anadrol-50
+fluoxymesterone|halotestin|androxy
+prasterone|intrarosa|dhea|dehydroepiandrosterone
+hydroxyprogesterone caproate|makena|hydroxyprogesterone|17-ohp caproate
+dydrogesterone|duphaston
+cyproterone|androcur|diane-35
+tibolone|livial
+chlormadinone
+canrenone|potassium canrenoate|soldactone
+desoximetasone|topicort
+fluocinolone|synalar|retisert|iluvien|yutiq|capex|derma-smoothe
+fluorometholone|fml|flarex
+rimexolone|vexol
+medrysone|hms
+alclometasone|aclovate
+diflorasone|psorcon|apexicon
+fluocortolone
+diflucortolone|nerisone
+paramethasone
+vamorolone|agamree
+hydroquinone|tri-luma|eldoquin|melanex
+avobenzone|parsol 1789
+oxybenzone|benzophenone-3
+dioxybenzone|benzophenone-8
+sulisobenzone|benzophenone-4
+dexrazoxane|zinecard|totect
+ixabepilone|ixempra
+pixantrone|pixuvri
+phenylbutazone|bute
+oxyphenbutazone
+sulfinpyrazone|anturane
+idebenone|raxone
+ubidecarenone|coenzyme q10|coq10|ubiquinone
+menaquinone|vitamin k2|menatetrenone
+cefoperazone|cefobid
+furazolidone|furoxone
+nitrofurazone|furacin
+thioacetazone
+buparvaquone|butalex
+trimethadione|tridione
+phenindione|dindevan
+anisindione|miradon
+metyrapone|metopirone
+testolactone|teslac
+trilostane|vetoryl
+troglitazone|rezulin
+tolperisone|mydocalm
+perospirone|lullan
+tandospirone|sediel
+gepirone|exxua
+boldenone|equipoise
+trenbolone|finaplix
+mesterolone|proviron
+drostanolone|masteron
+methandrostenolone|metandienone|dianabol
+alfaxalone|alfaxan
+`, "2026-12-01");
+
+P("Name a drug for a bleeding disorder, sickle cell disease or a platelet disorder","pharm","",`
+hydroxyurea|droxia|siklos|hydrea
+factor viii|factor 8|antihemophilic factor|recombinant factor viii|octocog alfa|advate|kogenate|kovaltry|recombinate|helixate|rurioctocog alfa pegol|adynovate|efmoroctocog alfa|eloctate|efanesoctocog alfa|altuviiio|turoctocog alfa|novoeight|esperoct|turoctocog alfa pegol|simoctocog alfa|nuwiq|lonoctocog alfa|afstyla|damoctocog alfa pegol|jivi|moroctocog alfa|xyntha|refacto|koate|hemofil m|monoclate-p
+desmopressin|ddavp|stimate
+tranexamic acid|txa|cyklokapron|lysteda
+factor ix|factor 9|recombinant factor ix|coagulation factor ix|nonacog alfa|benefix|eftrenonacog alfa|alprolix|albutrepenonacog alfa|idelvion|nonacog beta pegol|rebinyn|refixia|rixubis|nonacog gamma|ixinity|trenonacog alfa|alphanine|mononine|profilnine
+emicizumab|hemlibra
+aminocaproic acid|amicar
+intravenous immunoglobulin|ivig|gammagard|privigen|octagam|gamunex|panzyga
+prednisone|deltasone
+folic acid|folate
+romiplostim|nplate
+eltrombopag|promacta|alvaiz|revolade
+platelet transfusion|platelets
+dexamethasone|decadron
+crizanlizumab|adakveo
+l-glutamine|endari|glutamine
+voxelotor|oxbryta
+rituximab|rituxan|truxima|ruxience|riabni
+penicillin prophylaxis|penicillin vk|penicillin v potassium|penicillin
+recombinant factor viia|novoseven|novoseven rt|eptacog alfa|sevenfact|eptacog beta
+anti-inhibitor coagulant complex|feiba|activated prothrombin complex concentrate|apcc
+von willebrand factor|vonvendi|vonicog alfa|recombinant von willebrand factor|humate-p|antihemophilic factor/von willebrand factor complex|wilate|alphanate
+avatrombopag|doptelet
+fostamatinib|tavalisse
+caplacizumab|cablivi
+anagrelide|agrylin
+argatroban
+bivalirudin|angiomax
+fondaparinux|arixtra
+exagamglogene autotemcel|casgevy|exa-cel
+lovotibeglogene autotemcel|lyfgenia|lovo-cel
+valoctocogene roxaparvovec|roctavian
+etranacogene dezaparvovec|hemgenix
+fidanacogene elaparvovec|beqvez
+concizumab|alhemo
+marstacimab|hympavzi
+fitusiran|qfitlia
+anti-d immune globulin|winrho|rhophylac|rho(d) immune globulin
+deferasirox|exjade|jadenu
+deferoxamine|desferal
+deferiprone|ferriprox
+morphine|ms contin
+hydromorphone|dilaudid
+ketorolac|toradol
+cryoprecipitate|cryo
+fresh frozen plasma|ffp|plasma
+fibrinogen concentrate|riastap|fibryga
+factor xiii concentrate|corifact|tretten|catridecacog
+factor x concentrate|coagadex
+prothrombin complex concentrate|kcentra|balfaxar|4-factor pcc
+pneumococcal vaccine|prevnar|pneumovax|pcv20|ppsv23
+eculizumab|soliris
+ravulizumab|ultomiris
+recombinant adamts13|adzynma|adamts13
+ropeginterferon alfa-2b|besremi
+interferon alfa|peginterferon alfa
+aspirin
+lusutrombopag|mulpleta
+oprelvekin|neumega
+rilzabrutinib|wayrilz
+danaparoid|orgaran
+antihemophilic factor porcine|obizur|susoctocog alfa
+cyclosporine|neoral|sandimmune
+mycophenolate|cellcept
+danazol|danocrine
+azathioprine|imuran
+vincristine|oncovin
+estrogen|conjugated estrogens|premarin
+vitamin k|phytonadione
+topical thrombin|thrombin|recothrom|thrombin-jmi
+fibrin sealant|tisseel|evicel
+oral contraceptives|birth control pills
+levonorgestrel iud|mirena
+methylprednisolone|solu-medrol|medrol
+thrombopoietin receptor agonists|tpo receptor agonists|tpo-ras
+red blood cell transfusion|blood transfusion|packed red blood cells|prbc
+ibuprofen|advil|motrin
+acetaminophen|tylenol|paracetamol
+oxycodone|oxycontin|roxicodone
+iv fluids|intravenous fluids|normal saline
+ketamine|ketalar
+meningococcal vaccine|menactra|menveo|bexsero|penbraya
+dapsone
+rivaroxaban|xarelto
+apixaban|eliquis
+busulfan|myleran
+`, "2026-12-01");
+
+P("Name a drug that is a P-glycoprotein (P-gp) substrate, inhibitor or inducer","pharm","",`
+digoxin|lanoxin
+dabigatran|pradaxa
+amiodarone|cordarone|pacerone
+verapamil|calan|isoptin|verelan
+rifampin|rifampicin|rifadin
+clarithromycin|biaxin
+cyclosporine|neoral|sandimmune|gengraf
+ketoconazole|nizoral
+itraconazole|sporanox|tolsura
+st johns wort|st. john's wort|hypericum
+apixaban|eliquis
+rivaroxaban|xarelto
+edoxaban|savaysa
+ritonavir|norvir
+dronedarone|multaq
+quinidine
+fexofenadine|allegra
+colchicine|colcrys|mitigare|gloperba
+loperamide|imodium
+tacrolimus|prograf|envarsus|astagraf
+carbamazepine|tegretol|equetro
+erythromycin|ery-tab|erythrocin
+diltiazem|cardizem
+ticagrelor|brilinta
+carvedilol|coreg
+phenytoin|dilantin
+ranolazine|ranexa
+posaconazole|noxafil
+cobicistat|tybost
+sirolimus|rapamune
+everolimus|afinitor|zortress
+azithromycin|zithromax
+propafenone|rythmol
+lopinavir|kaletra
+saquinavir|invirase
+tipranavir|aptivus
+glecaprevir and pibrentasvir|mavyret|glecaprevir|pibrentasvir
+ledipasvir|harvoni
+velpatasvir|epclusa|vosevi
+sofosbuvir|sovaldi
+mifepristone|korlym|mifeprex
+lapatinib|tykerb
+conivaptan|vaprisol
+captopril|capoten
+ivacaftor|kalydeco
+vemurafenib|zelboraf
+tepotinib|tepmetko
+tucatinib|tukysa
+neratinib|nerlynx
+vandetanib|caprelsa
+fostamatinib|tavalisse
+voclosporin|lupkynis
+eliglustat|cerdelga
+felodipine|plendil
+flibanserin|addyi
+quercetin
+apalutamide|erleada
+lorlatinib|lorbrena
+rifapentine|priftin
+rifabutin|mycobutin
+paclitaxel|taxol|abraxane
+docetaxel|taxotere
+vincristine|oncovin
+vinblastine|velban
+doxorubicin|adriamycin|doxil
+daunorubicin|cerubidine
+etoposide|vepesid|toposar
+imatinib|gleevec
+nilotinib|tasigna
+topotecan|hycamtin
+afatinib|gilotrif
+ivermectin|stromectol|heartgard
+aliskiren|tekturna
+ambrisentan|letairis
+maraviroc|selzentry
+saxagliptin|onglyza
+sitagliptin|januvia
+linagliptin|tradjenta
+talinolol
+tolvaptan|samsca|jynarque
+morphine|ms contin
+methadone|dolophine
+ondansetron|zofran
+domperidone|motilium
+cimetidine|tagamet
+indinavir|crixivan
+nelfinavir|viracept
+atazanavir|reyataz
+darunavir|prezista
+tenofovir alafenamide|vemlidy|taf
+tenofovir disoproxil fumarate|viread|tdf
+dolutegravir|tivicay
+loratadine|claritin
+digitoxin
+atorvastatin|lipitor
+dexamethasone|decadron
+mitoxantrone|novantrone
+cabazitaxel|jevtana
+dasatinib|sprycel
+gefitinib|iressa
+osimertinib|tagrisso
+sotorasib|lumakras
+encorafenib|braftovi
+abemaciclib|verzenio
+trametinib|mekinist
+ponatinib|iclusig
+venetoclax|venclexta
+idelalisib|zydelig
+nadolol|corgard
+celiprolol
+riociguat|adempas
+phenobarbital|luminal
+risperidone|risperdal
+olanzapine|zyprexa
+grapefruit juice|grapefruit
+elacridar
+tariquidar
+zosuquidar
+valspodar
+reserpine
+`, "2026-12-01");
+
+P("Name a drug that requires routine lab monitoring","pharm","",`
+warfarin|coumadin|jantoven
+lithium|lithobid|eskalith
+digoxin|lanoxin
+vancomycin|vancocin
+heparin|unfractionated heparin
+phenytoin|dilantin
+methotrexate|trexall|otrexup|rasuvo|xatmep
+clozapine|clozaril|versacloz|fazaclo
+gentamicin|garamycin
+carbamazepine|tegretol|equetro
+valproic acid|valproate|depakote|divalproex|depakene
+levothyroxine|synthroid|levoxyl|unithroid|euthyrox
+amiodarone|cordarone|pacerone
+tacrolimus|prograf|envarsus|astagraf
+cyclosporine|neoral|sandimmune|gengraf
+metformin|glucophage
+spironolactone|aldactone
+insulin
+theophylline|theo-24|elixophyllin|uniphyl
+isotretinoin|accutane|absorica|claravis|amnesteem
+statins|atorvastatin|lipitor
+lisinopril|zestril|prinivil
+ace inhibitors|ace inhibitor
+tobramycin|tobi|nebcin
+amikacin|arikayce
+aminoglycosides|aminoglycoside
+enoxaparin|lovenox
+phenobarbital|luminal
+azathioprine|imuran
+mercaptopurine|purinethol|purixan|6-mp
+allopurinol|zyloprim
+furosemide|lasix
+potassium chloride|klor-con|k-dur|potassium
+amphotericin b|ambisome|abelcet|fungizone
+linezolid|zyvox
+daptomycin|cubicin
+isoniazid|inh
+rifampin|rifadin
+pyrazinamide
+ethambutol|myambutol
+propylthiouracil|ptu
+methimazole|tapazole
+leflunomide|arava
+hydroxychloroquine|plaquenil
+mycophenolate|cellcept|myfortic
+sirolimus|rapamune
+everolimus|zortress|afinitor
+voriconazole|vfend
+flucytosine|ancobon
+ketoconazole|nizoral
+terbinafine|lamisil
+ganciclovir|cytovene
+valganciclovir|valcyte
+foscarnet|foscavir
+cidofovir|vistide
+zidovudine|azt|retrovir
+tenofovir|viread|tdf
+abacavir|ziagen
+nevirapine|viramune
+interferon|peginterferon|pegasys
+ribavirin|copegus|rebetol
+epoetin alfa|epogen|procrit|retacrit
+darbepoetin|aranesp
+iron sucrose|venofer
+ferric carboxymaltose|injectafer
+filgrastim|neupogen|zarxio|nivestym
+deferasirox|exjade|jadenu
+deferiprone|ferriprox
+testosterone|androgel|depo-testosterone
+tocilizumab|actemra
+tofacitinib|xeljanz
+baricitinib|olumiant
+upadacitinib|rinvoq
+adalimumab|humira
+infliximab|remicade
+etanercept|enbrel
+tnf inhibitors|tnf blockers|anti-tnf
+natalizumab|tysabri
+fingolimod|gilenya
+teriflunomide|aubagio
+dimethyl fumarate|tecfidera
+alemtuzumab|lemtrada|campath
+ocrelizumab|ocrevus
+rituximab|rituxan
+dofetilide|tikosyn
+sotalol|betapace
+procainamide
+dronedarone|multaq
+argatroban
+bivalirudin|angiomax
+sacubitril and valsartan|entresto
+eplerenone|inspra
+finerenone|kerendia
+losartan|cozaar
+trimethoprim-sulfamethoxazole|bactrim|septra|tmp-smx
+empagliflozin|jardiance
+dapagliflozin|farxiga
+canagliflozin|invokana
+pioglitazone|actos
+niacin|niaspan|nicotinic acid
+fenofibrate|tricor
+bosentan|tracleer
+ambrisentan|letairis
+macitentan|opsumit
+riociguat|adempas
+thalidomide|thalomid
+lenalidomide|revlimid
+pomalidomide|pomalyst
+cisplatin|platinol
+carboplatin|paraplatin
+cyclophosphamide|cytoxan
+ifosfamide|ifex
+fluorouracil|5-fu|adrucil
+capecitabine|xeloda
+irinotecan|camptosar
+imatinib|gleevec
+olaparib|lynparza
+trastuzumab|herceptin
+febuxostat|uloric
+pegloticase|krystexxa
+rasburicase|elitek
+dapsone|aczone
+primaquine
+tafenoquine|krintafel|arakoda
+desmopressin|ddavp
+tolvaptan|samsca|jynarque
+hypertonic saline|3% saline
+sevelamer|renvela|renagel
+calcium acetate|phoslo
+cinacalcet|sensipar
+calcitriol|rocaltrol
+paricalcitol|zemplar
+teriparatide|forteo
+denosumab|prolia|xgeva
+zoledronic acid|reclast|zometa
+patiromer|veltassa
+sodium zirconium cyclosilicate|lokelma
+magnesium sulfate
+propofol|diprivan
+total parenteral nutrition|tpn|parenteral nutrition
+vitamin d|ergocalciferol|cholecalciferol
+felbamate|felbatol
+oxcarbazepine|trileptal
+lamotrigine|lamictal
+topiramate|topamax
+ethosuximide|zarontin
+primidone|mysoline
+quinidine
+chloramphenicol
+colistin|colistimethate
+polymyxin b
+acetazolamide|diamox
+lamivudine|epivir
+emtricitabine|emtriva
+sofosbuvir|sovaldi
+entecavir|baraclude
+mitotane|lysodren
+mifepristone|korlym
+osilodrostat|isturisa
+levoketoconazole|recorlev
+pasireotide|signifor
+octreotide|sandostatin
+somatropin|growth hormone|genotropin|norditropin
+liothyronine|cytomel|t3
+penicillamine|cuprimine
+trientine|syprine
+sulfasalazine|azulfidine
+gold|auranofin|ridaura
+`, "2026-12-01");
+
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */
 
 /* ---- deeper answer lists for the 2026-10-31 batch (added answers are the rarer ones) ---- */

@@ -93109,6 +93109,221 @@ maintenance of wakefulness test|mwt
 periodic limb movements|plms|periodic limb movement index
 `, "2026-12-01");
 
+/* ---- NEW STANDARD DAILY PROMPTS: MEDICINE (batch 2026-11-29 part 3, board-first) ---- */
+P("Name a pituitary or adrenal gland disorder","clinical","",`
+cushing syndrome|hypercortisolism|cushings syndrome
+cushing disease|pituitary cushing|acth-secreting pituitary adenoma
+addison disease|primary adrenal insufficiency|addisons disease|autoimmune adrenalitis
+adrenal crisis|addisonian crisis|acute adrenal insufficiency
+pheochromocytoma|pheo
+primary hyperaldosteronism|conn syndrome|primary aldosteronism|hyperaldosteronism
+aldosterone-producing adenoma|aldosteronoma|conn adenoma
+bilateral adrenal hyperplasia|idiopathic hyperaldosteronism
+prolactinoma|lactotroph adenoma
+acromegaly
+gigantism|pituitary gigantism
+pituitary adenoma|pituitary tumor
+nonfunctioning pituitary adenoma|gonadotroph adenoma|null cell adenoma
+thyrotropinoma|tsh-secreting adenoma|tsh secreting pituitary adenoma
+hypopituitarism|panhypopituitarism
+sheehan syndrome|postpartum pituitary necrosis
+pituitary apoplexy
+empty sella syndrome|empty sella
+lymphocytic hypophysitis|autoimmune hypophysitis|hypophysitis
+checkpoint inhibitor hypophysitis|immunotherapy-induced hypophysitis
+igg4-related hypophysitis
+central diabetes insipidus|neurogenic diabetes insipidus|arginine vasopressin deficiency|cranial diabetes insipidus
+siadh|syndrome of inappropriate antidiuretic hormone|syndrome of inappropriate adh
+growth hormone deficiency|ghd
+isolated acth deficiency
+secondary adrenal insufficiency|central adrenal insufficiency
+tertiary adrenal insufficiency|glucocorticoid-induced adrenal insufficiency|steroid-induced adrenal suppression
+craniopharyngioma
+rathke cleft cyst
+pituitary carcinoma
+pituitary metastasis
+pituitary hyperplasia|lactotroph hyperplasia
+stalk effect|stalk compression hyperprolactinemia
+hyperprolactinemia
+pituitary stalk interruption syndrome
+septo-optic dysplasia|de morsier syndrome
+prop1 deficiency|combined pituitary hormone deficiency
+pit-1 deficiency|pou1f1 deficiency
+kallmann syndrome
+langerhans cell histiocytosis of the pituitary|pituitary stalk lch
+neurosarcoidosis of the pituitary|pituitary sarcoidosis
+germinoma of the pituitary stalk|suprasellar germinoma
+nelson syndrome
+adrenal adenoma|adrenocortical adenoma
+cortisol-secreting adrenal adenoma
+adrenal incidentaloma|adrenal mass
+adrenocortical carcinoma|adrenal carcinoma|acc
+adrenal metastasis|adrenal metastases
+paraganglioma|extra-adrenal pheochromocytoma
+neuroblastoma
+ganglioneuroma
+ganglioneuroblastoma
+adrenal myelolipoma|myelolipoma
+adrenal cyst|adrenal pseudocyst
+adrenal hemorrhage
+waterhouse-friderichsen syndrome|waterhouse friderichsen
+congenital adrenal hyperplasia|cah|21-hydroxylase deficiency
+non-classic congenital adrenal hyperplasia|late-onset cah|nonclassic cah
+11-beta-hydroxylase deficiency|11 beta hydroxylase deficiency
+17-alpha-hydroxylase deficiency|17 alpha hydroxylase deficiency
+3-beta-hydroxysteroid dehydrogenase deficiency|3 beta hsd deficiency
+lipoid congenital adrenal hyperplasia|star deficiency
+aldosterone synthase deficiency|cyp11b2 deficiency
+glucocorticoid-remediable aldosteronism|familial hyperaldosteronism type 1|gra
+familial hyperaldosteronism type 2
+familial hyperaldosteronism type 3
+x-linked adrenoleukodystrophy|adrenoleukodystrophy|ald|adrenomyeloneuropathy
+adrenal hypoplasia congenita|dax1 deficiency
+familial glucocorticoid deficiency|acth resistance|mc2r mutation
+triple a syndrome|allgrove syndrome
+autoimmune polyendocrine syndrome type 1|aps-1|apeced
+autoimmune polyendocrine syndrome type 2|aps-2|schmidt syndrome
+tuberculous adrenalitis|adrenal tuberculosis
+histoplasmosis of the adrenal gland|adrenal histoplasmosis
+cmv adrenalitis
+ectopic acth syndrome|ectopic acth secretion
+ectopic crh syndrome
+primary pigmented nodular adrenocortical disease|ppnad
+carney complex
+bilateral macronodular adrenal hyperplasia|aimah|pbmah|macronodular adrenal hyperplasia
+mccune-albright syndrome
+men1|multiple endocrine neoplasia type 1|wermer syndrome
+men2a|multiple endocrine neoplasia type 2a|sipple syndrome
+men2b|multiple endocrine neoplasia type 2b
+von hippel-lindau disease|vhl
+nf1-associated pheochromocytoma
+hereditary paraganglioma-pheochromocytoma syndrome|sdh mutation|sdhb mutation
+hyporeninemic hypoaldosteronism|type 4 renal tubular acidosis
+isolated hypoaldosteronism|selective hypoaldosteronism
+subclinical cushing syndrome|mild autonomous cortisol secretion
+pseudo-cushing syndrome|pseudo cushing
+glucocorticoid resistance|chrousos syndrome
+androgen-secreting adrenal tumor|virilizing adrenal tumor
+estrogen-secreting adrenal tumor|feminizing adrenal tumor
+adrenal rest tumors|testicular adrenal rest tumors
+adrenal insufficiency from ketoconazole or etomidate|drug-induced adrenal insufficiency
+critical illness-related corticosteroid insufficiency|circi|relative adrenal insufficiency
+anticoagulant-related adrenal hemorrhage|bilateral adrenal hemorrhage
+heparin-induced thrombocytopenia adrenal infarction|adrenal infarction
+pituitary gigantism with x-linked acrogigantism|x-linked acrogigantism|x-lag
+aip mutation pituitary adenoma|familial isolated pituitary adenoma|fipa
+pituicytoma
+granular cell tumor of the neurohypophysis
+hypothalamic dysfunction|hypothalamic hypopituitarism
+traumatic brain injury hypopituitarism|post-traumatic hypopituitarism
+radiation-induced hypopituitarism
+`, "2026-12-01");
+P("Name a thyroid or parathyroid disorder","clinical","",`
+hypothyroidism|underactive thyroid|low thyroid
+hyperthyroidism|overactive thyroid|thyrotoxicosis
+graves disease|graves|basedow disease|diffuse toxic goiter
+hashimoto thyroiditis|hashimotos|chronic lymphocytic thyroiditis|autoimmune thyroiditis
+goiter|goitre|thyroid enlargement
+thyroid nodule|thyroid nodules
+thyroid cancer|thyroid carcinoma
+papillary thyroid carcinoma|papillary thyroid cancer|ptc
+follicular thyroid carcinoma|follicular thyroid cancer
+medullary thyroid carcinoma|medullary thyroid cancer|mtc
+anaplastic thyroid carcinoma|anaplastic thyroid cancer|undifferentiated thyroid cancer
+hurthle cell carcinoma|oncocytic carcinoma of the thyroid
+thyroid lymphoma|primary thyroid lymphoma
+follicular adenoma|thyroid adenoma
+toxic adenoma|toxic nodule|hot nodule|toxic thyroid adenoma
+toxic multinodular goiter|toxic mng|plummer disease
+multinodular goiter|nontoxic multinodular goiter|mng
+thyroid storm|thyrotoxic crisis
+myxedema coma|myxedema crisis
+subacute thyroiditis|de quervain thyroiditis|granulomatous thyroiditis|subacute granulomatous thyroiditis
+painless thyroiditis|silent thyroiditis|subacute lymphocytic thyroiditis
+postpartum thyroiditis
+riedel thyroiditis|riedel struma|invasive fibrous thyroiditis
+acute suppurative thyroiditis|infectious thyroiditis|thyroid abscess
+radiation thyroiditis
+palpation thyroiditis
+drug-induced thyroiditis|checkpoint inhibitor thyroiditis
+amiodarone-induced thyrotoxicosis|ait
+amiodarone-induced hypothyroidism
+lithium-induced hypothyroidism|lithium-induced goiter
+jod-basedow phenomenon|iodine-induced hyperthyroidism
+wolff-chaikoff effect|iodine-induced hypothyroidism
+iodine deficiency|endemic goiter
+congenital hypothyroidism|cretinism
+thyroid agenesis|athyreosis
+thyroid dysgenesis
+thyroid dyshormonogenesis
+pendred syndrome
+ectopic thyroid|lingual thyroid
+thyroglossal duct cyst
+central hypothyroidism|secondary hypothyroidism
+subclinical hypothyroidism
+subclinical hyperthyroidism
+euthyroid sick syndrome|sick euthyroid syndrome|nonthyroidal illness syndrome|low t3 syndrome
+thyroid hormone resistance|resistance to thyroid hormone|refetoff syndrome
+tsh-secreting pituitary adenoma|thyrotropinoma
+factitious thyrotoxicosis|exogenous thyrotoxicosis|thyrotoxicosis factitia
+hamburger thyrotoxicosis
+struma ovarii
+gestational transient thyrotoxicosis|gestational thyrotoxicosis
+hcg-mediated hyperthyroidism|molar pregnancy hyperthyroidism|choriocarcinoma hyperthyroidism
+hyperemesis gravidarum thyrotoxicosis
+neonatal graves disease|neonatal thyrotoxicosis
+hashitoxicosis
+graves ophthalmopathy|thyroid eye disease|graves orbitopathy|thyroid-associated orbitopathy
+pretibial myxedema|thyroid dermopathy
+thyroid acropachy
+thyrotoxic periodic paralysis
+apathetic hyperthyroidism
+tbg excess|thyroxine-binding globulin excess
+tbg deficiency|thyroxine-binding globulin deficiency
+familial dysalbuminemic hyperthyroxinemia
+euthyroid hyperthyroxinemia
+thyroid cyst|colloid cyst of the thyroid|colloid nodule
+retrosternal goiter|substernal goiter
+poorly differentiated thyroid carcinoma|insular carcinoma
+follicular variant of papillary carcinoma|niftp
+papillary thyroid microcarcinoma
+metastasis to the thyroid
+primary hyperparathyroidism|hyperparathyroidism
+parathyroid adenoma
+parathyroid hyperplasia|four-gland hyperplasia
+parathyroid carcinoma
+secondary hyperparathyroidism|renal hyperparathyroidism
+tertiary hyperparathyroidism
+normocalcemic hyperparathyroidism
+parathyroid crisis|hypercalcemic crisis
+hypoparathyroidism
+postsurgical hypoparathyroidism|post-thyroidectomy hypoparathyroidism
+autoimmune hypoparathyroidism
+digeorge syndrome|22q11.2 deletion syndrome|velocardiofacial syndrome
+pseudohypoparathyroidism|albright hereditary osteodystrophy
+pseudopseudohypoparathyroidism
+familial hypocalciuric hypercalcemia|fhh|benign familial hypercalcemia
+neonatal severe hyperparathyroidism
+autosomal dominant hypocalcemia|casr activating mutation
+hyperparathyroidism-jaw tumor syndrome|hpt-jt
+men1|multiple endocrine neoplasia type 1|wermer syndrome
+men2a|multiple endocrine neoplasia type 2a|sipple syndrome
+men2b|multiple endocrine neoplasia type 2b
+familial medullary thyroid carcinoma
+hungry bone syndrome
+parathyroid cyst
+osteitis fibrosa cystica|brown tumors|von recklinghausen disease of bone
+parathyromatosis
+magnesium-related hypoparathyroidism|functional hypoparathyroidism from hypomagnesemia
+hdr syndrome|barakat syndrome
+autoimmune polyendocrine syndrome type 1|aps-1|apeced
+autoimmune polyendocrine syndrome type 2|aps-2|schmidt syndrome
+cowden syndrome thyroid cancer|pten hamartoma tumor syndrome
+familial adenomatous polyposis thyroid cancer|cribriform-morular thyroid carcinoma
+radiation-induced thyroid cancer
+thyroid hemiagenesis
+`, "2026-12-01");
+
 /* ==== NEW DAILY PROMPT BATCHES GO DIRECTLY ABOVE THIS LINE (see src/NEW_PROMPTS.md) ==== */
 
 /* ---- deeper answer lists for the 2026-10-31 batch (added answers are the rarer ones) ---- */

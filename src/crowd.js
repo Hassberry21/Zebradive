@@ -8283,3 +8283,62 @@ crowd("Name a piece of equipment in a dental office", 94, "cotton tip applicator
 crowd("Name a piece of equipment in a dental office", 94, "crown crimping pliers|crown crimpers");  // 2026-11-29 · 1 player · dental instrument
 crowd("Name a piece of equipment in a dental office", 94, "dental dam");  // 2026-11-29 · 1 player · isolation
 crowdAlias("Name an oral histology term", "stratified squamous epithelium", "squamous|squamous epithelium");  // 2026-11-29 · 1 player · same answer
+crowd("Name a healthy habit", 5, "personal hygiene|hygiene|hygeine|showering|shower|bathing|cutting nails|nail care");  // 2026-11-30 · 52 players · basic healthy habit
+crowdAlias("Name a healthy habit", "eating a balanced diet", "eating healthy|healthy eating|healthy food|balanced diet");  // 2026-11-30 · 28 players · same as balanced diet
+crowdAlias("Name a healthy habit", "strength training", "weight lifting|weightlifting|lifting weights|weights");  // 2026-11-30 · 23 players · same as strength training
+crowdAlias("Name a healthy habit", "exercise", "gym|working out|workout|going to the gym");  // 2026-11-30 · 22 players · same as exercise
+crowdAlias("Name a healthy habit", "drinking water", "water");  // 2026-11-30 · 18 players · same as drinking water
+crowdAlias("Name a healthy habit", "eating fruit", "fruit|fruits");  // 2026-11-30 · 17 players · same as eating fruit
+crowd("Name a condition of the newborn (neonatal condition)", 57, "tetralogy of fallot|tetrology of fallot|tof");  // 2026-11-30 · 13 players · cyanotic CHD presenting in newborns
+crowdAlias("Name a cause of foot pain", "diabetic neuropathy", "diabetes");  // 2026-11-30 · 13 players · via diabetic neuropathy
+crowdAlias("Name a suture material or suturing technique", "horizontal mattress suture", "mattress|mattress suture");  // 2026-11-30 · 11 players · mattress suture technique
+crowdAlias("Name a healthy habit", "eating more protein", "protein|eating protein");  // 2026-11-30 · 10 players · same as eating more protein
+crowd("Name a classic sign or physical finding of an infection", 40, "fever|pyrexia");  // 2026-11-30 · 10 players · cardinal sign of infection
+crowdAlias("Name a hereditary cancer or tumor predisposition syndrome", "hereditary retinoblastoma", "retinoblastoma|rb");  // 2026-11-30 · 10 players · same syndrome (RB1)
+crowdAlias("Name a healthy habit", "eating fiber", "fiber");  // 2026-11-30 · 7 players · same as eating fiber
+crowdAlias("Name a healthy habit", "running", "run");  // 2026-11-30 · 7 players · same as running
+crowdAlias("Name a healthy habit", "socializing", "friends|seeing friends");  // 2026-11-30 · 7 players · same as socializing
+crowdAlias("Name an eye drop medication", "artificial tears", "saline|saline drops");  // 2026-11-30 · 7 players · lubricating saline drops
+crowdAlias("Name an oral side effect of a medication", "mouth ulcers", "ulcer|ulceration|ulcers");  // 2026-11-30 · 7 players · same answer
+crowdAlias("Name a healthy habit", "sports", "basketball");  // 2026-11-30 · 6 players · a sport
+crowdAlias("Name a hereditary cancer or tumor predisposition syndrome", "familial wilms tumor", "wilms|wilms tumor");  // 2026-11-30 · 6 players · same syndrome
+crowdAlias("Name a bone graft or regenerative material used in dentistry", "porcine bone", "pig|pig bone");  // 2026-11-30 · 6 players · plain English for porcine xenograft
+crowd("Name a named effect, phenomenon or reaction in medicine (like the Bohr effect)", 69, "red man syndrome|red man|vancomycin flushing syndrome|vancomycin infusion reaction|red neck syndrome");  // 2026-11-30 · 6 players · named vancomycin infusion reaction
+crowdAlias("Name a condition of the newborn (neonatal condition)", "congenital rubella syndrome", "rubella");  // 2026-11-30 · 6 players · same condition
+crowdAlias("Name a cause of neck pain", "cervical spondylosis", "arthritis|neck arthritis|cervical arthritis");  // 2026-11-30 · 6 players · neck OA = cervical spondylosis
+crowdAlias("Name an oral side effect of a medication", "lichenoid drug reaction", "lichen planus");  // 2026-11-30 · 6 players · drug-induced lichenoid/lichen planus
+crowdAlias("Name a reason a filling or crown fails", "occlusal overload", "pressure|biting pressure");  // 2026-11-30 · 3 players · same answer
+crowd("Name a healthy habit", 59, "climbing|rock climbing|bouldering");  // 2026-11-30 · 5 players · physical activity
+crowdAlias("Name a healthy habit", "spending time with family", "family");  // 2026-11-30 · 5 players · same answer
+crowdAlias("Name a cause of tooth discoloration", "internal resorption", "internal root resorption");  // 2026-11-30 · 5 players · same answer
+crowdAlias("Name a disease of the pancreas, gallbladder or bile ducts", "acute pancreatitis", "pancreatitis");  // 2026-11-30 · 5 players · same answer
+crowd("Name a piece of equipment in a dental office", 81, "endodontic file|file|endo file|k file|h file");  // 2026-11-30 · 5 players · endodontic instrument
+crowdAlias("Name a healthy habit", "eating vegetables", "veggies");  // 2026-11-30 · 4 players · same answer
+crowdAlias("Name a healthy habit", "meditation", "meditate");  // 2026-11-30 · 4 players · same answer
+crowdAlias("Name a healthy habit", "quitting smoking", "smoking cessation");  // 2026-11-30 · 4 players · same answer
+crowdAlias("Name a healthy habit", "cardio", "aerobic|aerobic exercise");  // 2026-11-30 · 4 players · same as cardio
+crowdAlias("Name a bone graft or regenerative material used in dentistry", "xenograft", "cow|bovine");  // 2026-11-30 · 4 players · bovine xenograft
+crowd("Name a condition of the newborn (neonatal condition)", 78, "ventricular septal defect|vsd");  // 2026-11-30 · 4 players · most common CHD, found in newborns
+crowd("Name a public health program, agency or intervention", 88, "nice|national institute for health and care excellence");  // 2026-11-30 · 4 players · UK public health guidance agency
+crowd("Name an endodontic term", 84, "apex|apices|root apex");  // 2026-11-30 · 4 players · core endodontic term
+crowd("Name an item in a dental emergency kit", 42, "gauze|gauze pads");  // 2026-11-30 · 4 players · hemostasis in kits
+crowd("Name a sign of thyroid storm or hyperthyroidism", 68, "seizure|seizures");  // 2026-11-30 · 4 players · CNS sign in Burch-Wartofsky
+crowdAlias("Name a sign of thyroid storm or hyperthyroidism", "vomiting", "nausea|abdominal pain");  // 2026-11-30 · 4 players · same GI criterion
+crowdAlias("Name a periodontal term or condition", "periodontitis", "periodontal disease|peridontal disease");  // 2026-11-30 · 4 players · same answer
+crowdAlias("Name a cause of non-anion gap metabolic acidosis", "early kidney disease", "kidney disease|ckd|chronic kidney disease");  // 2026-11-30 · 3 players · early CKD causes NAGMA
+crowdAlias("Name a common medication side effect", "stevens johnson syndrome", "sjs");  // 2026-11-30 · 3 players · abbreviation
+crowdAlias("Name a nursing scale or assessment tool", "rule of nines", "rule of 9s|rule of 9");  // 2026-11-30 · 3 players · same answer
+crowdAlias("Name a genetic disorder", "down syndrome", "down syndrom");  // 2026-11-30 · 3 players · spelling
+crowdAlias("Name a leading cause of death", "heart failure", "hf");  // 2026-11-30 · 3 players · abbreviation
+crowdAlias("Name a leading cause of death", "stroke", "brain bleed|hemorrhagic stroke");  // 2026-11-30 · 3 players · hemorrhagic stroke
+crowdAlias("Name an item on a preoperative checklist", "skin prep", "chg|chlorhexidine|chg bath|chlorhexidine wipes");  // 2026-11-30 · 3 players · CHG skin prep
+crowdAlias("Name an endocrine test", "plasma metanephrines", "metanephrines");  // 2026-11-30 · 3 players · same test
+crowdAlias("Name a cause of hypoglycemia", "exercise", "running");  // 2026-11-30 · 3 players · exercise-induced
+crowdAlias("Name a cause of hypercalcemia", "hyperparathyroidism", "pth|high pth");  // 2026-11-30 · 3 players · PTH excess
+crowdAlias("Name a dermatologic procedure or skin test", "cryotherapy", "freezing|cryo");  // 2026-11-30 · 3 players · same procedure
+crowdAlias("Name something that raises your cancer risk", "chewing tobacco", "dip|dipping");  // 2026-11-30 · 3 players · same answer
+crowdAlias("Name a cause of tinnitus", "noise exposure", "explosion|blast|blast injury");  // 2026-11-30 · 3 players · acoustic trauma
+crowdAlias("Name a postoperative complication", "delirium", "confusion|postoperative confusion");  // 2026-11-30 · 3 players · same answer
+crowdAlias("Name a symptom", "bruising", "bruise|bruises");  // 2026-11-30 · 3 players · same answer
+crowdAlias("Name an infection", "covid", "corona|coronavirus");  // 2026-11-30 · 3 players · same answer
+crowdAlias("Name an infection", "pneumonia", "pna");  // 2026-11-30 · 3 players · abbreviation

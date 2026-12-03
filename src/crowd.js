@@ -8466,3 +8466,63 @@ crowdAlias("Name a classic sign or physical finding of an infection", "swelling"
 crowd("Name a dental brand or company", 90, "jordan");  // 2026-12-02 · 3 players · oral-care brand (toothbrushes)
 crowdAlias("Name a dental emergency", "pulp exposure", "nerve exposure|exposed nerve");  // 2026-12-02 · 3 players · same
 crowdAlias("Name a dental impression material", "polyvinyl siloxane", "vps|pvs");  // 2026-12-02 · 3 players · abbreviation
+crowd("Name an EEG, EMG, nerve conduction or sleep study term or finding", 41, "obstructive sleep apnea|sleep apnea|osa|sleep apena");  // 2026-12-03 · 21 players · core polysomnography diagnosis
+crowd("Name an EEG, EMG, nerve conduction or sleep study term or finding", 71, "narcolepsy");  // 2026-12-03 · 5 players · diagnosed by PSG/MSLT
+crowd("Name an EEG, EMG, nerve conduction or sleep study term or finding", 84, "cheyne-stokes respiration|cheyne stokes|cheyne stokes breathing");  // 2026-12-03 · 2 players · central apnea pattern scored on PSG
+crowd("Name a disorder of puberty or sexual development", 68, "polycystic ovary syndrome|pcos");  // 2026-12-03 · 7 players · adolescent hyperandrogenism/menstrual disorder
+crowd("Name a disorder of puberty or sexual development", 86, "primary amenorrhea|primary amenorrhoea");  // 2026-12-03 · 2 players · classic disorder of pubertal development
+crowd("Name a body part that comes in pairs", 71, "lunate|lunates|lunate bone");  // 2026-12-03 · 3 players · paired carpal bone
+crowd("Name a piece of equipment in a dental office", 88, "mandrel|mandrels");  // 2026-12-03 · 3 players · dental handpiece accessory
+crowd("Name a piece of equipment in a dental office", 85, "wedge|wedges|interproximal wedge|fender wedge");  // 2026-12-03 · 4 players · restorative matrix accessory
+crowd("Name a gastrointestinal test or procedure", 92, "modified barium swallow|vfss|videofluoroscopic swallow study");  // 2026-12-03 · 3 players · swallowing fluoroscopy study
+crowd("Name a condition of the newborn (neonatal condition)", 82, "gray baby syndrome|grey baby syndrome");  // 2026-12-03 · 3 players · neonatal chloramphenicol toxicity
+crowd("Name a medical term with a color in it", 75, "acrocyanosis");  // 2026-12-03 · 3 players · cyan- (blue) term; common newborn finding
+crowdAlias("Name a disorder of puberty or sexual development", "pubertal gynecomastia", "gynecomastia|gyno|gyenacomastia");  // 2026-12-03 · 16 players · pubertal gynecomastia
+crowdAlias("Name an EEG, EMG, nerve conduction or sleep study term or finding", "rem sleep", "rem");  // 2026-12-03 · 11 players · abbreviation
+crowdAlias("Name a skin sign of an internal (systemic) disease", "ecchymoses", "bruising|brusisng");  // 2026-12-03 · 8 players · same
+crowdAlias("Name a pituitary or adrenal gland disorder", "pituitary adenoma", "adenoma");  // 2026-12-03 · 7 players · pituitary adenoma
+crowdAlias("Name a pituitary or adrenal gland disorder", "pituitary apoplexy", "apoplexy");  // 2026-12-03 · 6 players · same
+crowdAlias("Name a risk factor for sepsis", "older age", "age|old");  // 2026-12-03 · 7 players · same
+crowdAlias("Name a complication of tube feeding or TPN", "tube occlusion", "blockage|bloclage|occlusion");  // 2026-12-03 · 7 players · same
+crowdAlias("Name a disorder of puberty or sexual development", "klinefelter syndrome", "kleinfelter|kleinfelters|klienfelter|klinefleter");  // 2026-12-03 · 8 players · misspelling
+crowdAlias("Name a preventive screening test", "hepatitis b screening", "hep b");  // 2026-12-03 · 5 players · abbreviation
+crowdAlias("Name a complication of immobility", "social isolation", "isolation");  // 2026-12-03 · 4 players · same
+crowdAlias("Name a sign of a dental infection", "warm skin", "calor");  // 2026-12-03 · 4 players · Latin cardinal sign for heat
+crowdAlias("Name a dental charting term or tooth surface", "bop", "bleeding on probing");  // 2026-12-03 · 4 players · spelled out
+crowdAlias("Name a dental material", "dental cement", "cement");  // 2026-12-03 · 4 players · same
+crowdAlias("Name something to teach a patient taking a blood thinner", "consistent vitamin k intake", "diet");  // 2026-12-03 · 4 players · vitamin K diet teaching
+crowdAlias("Name something to teach a patient taking a blood thinner", "apply pressure to cuts", "cuts");  // 2026-12-03 · 4 players · bleeding precautions
+crowdAlias("Name something to teach a patient receiving chemotherapy", "report nausea not controlled", "nausea");  // 2026-12-03 · 4 players · nausea teaching
+crowdAlias("Name a skin sign of an internal (systemic) disease", "erythema migrans", "bullseye rash");  // 2026-12-03 · 2 players · lay name
+crowdAlias("Name a drug dosed once a week or less often", "insulin icodec", "icodec");  // 2026-12-03 · 2 players · same drug
+crowdAlias("Name a risk factor for a high-risk pregnancy", "history of miscarriage", "miscarriage");  // 2026-12-03 · 2 players · same
+crowdAlias("Name a disease of the esophagus or stomach", "zollinger-ellison syndrome", "gastrinoma");  // 2026-12-03 · 3 players · ZES is caused by gastrinoma
+crowdAlias("Name a cause of hiccups", "swallowing air", "air");  // 2026-12-03 · 3 players · aerophagia
+crowdAlias("Name a sign of low calcium", "muscle twitching", "twitching");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a salivary gland disorder", "dry mouth", "hyposalivation");  // 2026-12-03 · 3 players · salivary hypofunction
+crowdAlias("Name a cause of an enlarged liver", "alcoholic liver disease", "etoh");  // 2026-12-03 · 3 players · abbreviation for alcohol
+crowdAlias("Name a disease or sign named after a person", "wegener granulomatosis", "wegner");  // 2026-12-03 · 3 players · misspelling
+crowdAlias("Name a classification system or index used in dentistry", "plaque index", "plaque score");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a respiratory physiology term", "ventilation perfusion ratio", "vq");  // 2026-12-03 · 3 players · abbreviation
+crowdAlias("Name a type of dental X-ray or imaging", "periapical", "iopa");  // 2026-12-03 · 3 players · intraoral periapical
+crowdAlias("Name a dental diagnostic test", "cold test", "ethyl chloride");  // 2026-12-03 · 3 players · refrigerant used for cold test
+crowdAlias("Name an infection", "bacterial vaginosis", "vaginosis");  // 2026-12-03 · 3 players · same
+crowdAlias("Name an odontogenic tumor", "calcifying epithelial odontogenic tumor", "ceot");  // 2026-12-03 · 3 players · abbreviation
+crowdAlias("Name something that raises your cancer risk", "inflammatory bowel disease", "ibd");  // 2026-12-03 · 3 players · abbreviation
+crowdAlias("Name a right of medication administration", "right dose", "correct dose");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a reason people visit the dentist", "root canal", "rct");  // 2026-12-03 · 3 players · abbreviation
+crowdAlias("Name an endodontic term", "apical gauging", "gauging");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a sign of increased intracranial pressure", "decreased level of consciousness", "aloc");  // 2026-12-03 · 3 players · altered LOC
+crowdAlias("Name a healthy habit", "eating leafy greens", "greens");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a red flag for headache", "vision changes", "blindness|blurred vision");  // 2026-12-03 · 4 players · visual loss red flag
+crowdAlias("Name a problem with dentures", "denture stomatitis", "candida");  // 2026-12-03 · 3 players · denture candidiasis
+crowdAlias("Name a problem with dentures", "loose dentures", "movement");  // 2026-12-03 · 3 players · denture movement
+crowdAlias("Name a sign of a blood transfusion reaction", "allergic reaction", "allergy");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a structure of the abdominal wall or groin", "psoas major", "psoas muscle");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a hemostasis or coagulation term", "platelet adhesion", "adhesion");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a property of a dental material", "porosity", "porous");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a reason to limit epinephrine in local anesthetic", "severe cardiovascular disease", "heart disease");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a ligament or tendon", "achilles", "aquiles");  // 2026-12-03 · 3 players · misspelling
+crowdAlias("Name a reason someone goes to the ER", "earache", "ear pain");  // 2026-12-03 · 3 players · same
+crowdAlias("Name a famous person in dental history", "g v black", "black");  // 2026-12-03 · 4 players · G.V. Black
+crowdAlias("Name an oral surgery procedure", "flap surgery", "gum flap");  // 2026-12-03 · 4 players · periodontal flap surgery

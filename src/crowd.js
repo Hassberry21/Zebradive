@@ -8586,3 +8586,65 @@ crowd("Name a cause of sore throat", 64, "intubation|endotracheal intubation"); 
 crowd("Name a bone, joint or muscle disorder", 82, "slipping rib syndrome");  // 2026-12-04 · 1 player · costochondral hypermobility disorder
 crowd("Name a bone, joint or muscle disorder", 72, "fibrodysplasia ossificans progressiva|fop");  // 2026-12-04 · 2 players · heterotopic ossification disorder
 crowd("Name a condition with \"syndrome\" in its name", 87, "post intensive care syndrome|post icu syndrome|pics");  // 2026-12-04 · 1 player · PICS
+
+// ===== 2026-12-05 nightly review =====
+crowdAlias("Name something to teach a patient with chronic kidney disease", "avoid dehydration", "hydration|stay hydrated");  // 2026-12-05 · 13 players · same as avoid dehydration
+crowd("Name an implant surgery or osseointegration term", 45, "abutment|implant abutment");  // 2026-12-05 · 11 players · implant component
+crowdAlias("Name a cause of delirium", "icu stay", "icu");  // 2026-12-05 · 10 players · same as icu stay
+crowdAlias("Name a nail finding or nail disorder", "koilonychia", "spooning|spoon nails|spooned nails");  // 2026-12-05 · 9 players · same as koilonychia
+crowdAlias("Name a digital dentistry term or technology", "intraoral scanner", "scanner");  // 2026-12-05 · 8 players · same as intraoral scanner
+crowdAlias("Name a nail finding or nail disorder", "subungual melanoma", "melanoma|nail melanoma");  // 2026-12-05 · 8 players · same as subungual melanoma
+crowdAlias("Name a chronic disease", "high cholesterol", "hld|hyperlipidemia");  // 2026-12-05 · 8 players · same as high cholesterol
+crowdAlias("Name a nail finding or nail disorder", "onychomycosis", "fungus|nail fungus");  // 2026-12-05 · 6 players · same as onychomycosis
+crowdAlias("Name a joint in the body", "sacroiliac", "iliosacral|iliosacral joint");  // 2026-12-05 · 5 players · same as sacroiliac
+crowdAlias("Name a nail finding or nail disorder", "clubbing", "clubbed nails|clubbed fingers");  // 2026-12-05 · 5 players · same as clubbing
+crowdAlias("Name a newborn assessment or procedure", "blood glucose", "blood sugar");  // 2026-12-05 · 5 players · same as blood glucose
+crowdAlias("Name a chronic disease", "kidney disease", "kidney failure|chronic kidney failure");  // 2026-12-05 · 5 players · same as kidney disease
+crowdAlias("Name a risk factor for a urinary tract infection", "older age", "age");  // 2026-12-05 · 5 players · same as older age
+crowdAlias("Name a condition of the newborn (neonatal condition)", "respiratory distress syndrome", "nrds");  // 2026-12-05 · 4 players · same as respiratory distress syndrome
+crowdAlias("Name a pulpal or periapical diagnosis", "pulp necrosis", "necrosis|pulpal necrosis");  // 2026-12-05 · 4 players · same as pulp necrosis
+crowdAlias("Name a nail finding or nail disorder", "nail bed cyanosis", "cyanosis");  // 2026-12-05 · 4 players · same as nail bed cyanosis
+crowdAlias("Name a chronic disease", "coronary artery disease", "chd|coronary heart disease");  // 2026-12-05 · 4 players · same as coronary artery disease
+crowdAlias("Name a complication of immobility", "venous stasis", "blood pooling|venous pooling");  // 2026-12-05 · 4 players · same as venous stasis
+crowdAlias("Name a chronic disease", "interstitial lung disease", "ild");  // 2026-12-05 · 4 players · same as interstitial lung disease
+crowdAlias("Name a chronic disease", "heart failure", "hf");  // 2026-12-05 · 4 players · same as heart failure
+crowd("Name a dental degree, exam, license or credential", 65, "ucat|university clinical aptitude test");  // 2026-12-05 · 4 players · UK dental school admission test
+crowd("Name an occupational lung exposure or disease", 80, "tuberculosis|tb");  // 2026-12-05 · 4 players · occupational TB in healthcare workers
+crowd("Name a dental ethics or jurisprudence term", 71, "general dental council|gdc");  // 2026-12-05 · 3 players · UK dental regulator
+crowd("Name a dental charting term or tooth surface", 88, "pit and fissure|fissure|pits and fissures");  // 2026-12-05 · 3 players · charted for sealants and caries
+crowd("Name a dental laboratory step or term", 78, "impression|dental impression");  // 2026-12-05 · 3 players · core lab input
+crowd("Name a dental abbreviation or acronym", 78, "prn");  // 2026-12-05 · 3 players · as needed abbreviation used on dental prescriptions
+crowd("Name a dental brand or company", 90, "123dentist|123 dentist");  // 2026-12-05 · 3 players · Canadian dental support organization
+crowdAlias("Name a contraindication to nitrous oxide sedation", "copd", "emphysema");  // 2026-12-05 · 3 players · same as copd
+crowdAlias("Name a condition needing antibiotic prophylaxis before dental work", "prosthetic heart valve", "valve replacement|heart valve replacement");  // 2026-12-05 · 3 players · same as prosthetic heart valve
+crowd("Name a condition of the newborn (neonatal condition)", 82, "potter sequence|potter syndrome");  // 2026-12-05 · 3 players · neonatal oligohydramnios sequence
+crowdAlias("Name a common reason for a primary care visit", "sprain", "sprained ankle|ankle sprain");  // 2026-12-05 · 3 players · same as sprain
+crowdAlias("Name a complication of a tooth extraction", "retained tooth fragment", "root fragment|retained root");  // 2026-12-05 · 3 players · same as retained tooth fragment
+crowdAlias("Name a classic triad, tetrad or pentad in medicine", "hus triad", "hus");  // 2026-12-05 · 3 players · same as hus triad
+crowdAlias("Name a common injury in children", "wrist fracture", "broken wrist");  // 2026-12-05 · 3 players · same as wrist fracture
+crowdAlias("Name a common reason for a primary care visit", "high blood pressure", "htn");  // 2026-12-05 · 3 players · same as high blood pressure
+crowdAlias("Name a chronic disease", "polymyalgia rheumatica", "pmr");  // 2026-12-05 · 3 players · same as polymyalgia rheumatica
+crowdAlias("Name a common injury in children", "nursemaid elbow", "nurse maid|nurse maids elbow");  // 2026-12-05 · 3 players · same as nursemaid elbow
+crowdAlias("Name a component or function of saliva", "digestion", "breaking down food");  // 2026-12-05 · 3 players · same as digestion
+crowdAlias("Name a chronic disease", "cancer", "malignancy");  // 2026-12-05 · 3 players · same as cancer
+crowd("Name a chronic disease", 76, "paget disease of bone|paget|paget disease|pagets disease");  // 2026-12-05 · 3 players · chronic bone disease
+crowdAlias("Name a condition treated by an oral and maxillofacial surgeon", "oroantral fistula", "oac|oroantral communication");  // 2026-12-05 · 3 players · same as oroantral fistula
+crowd("Name a dental abbreviation or acronym", 78, "bis-gma|bis gma|bisgma");  // 2026-12-05 · 3 players · resin monomer abbreviation
+crowdAlias("Name a dental behavior management technique", "tell show do", "show tell|show and tell");  // 2026-12-05 · 3 players · same as tell show do
+crowd("Name a dental brand or company", 90, "zirc|zirc dental");  // 2026-12-05 · 3 players · dental products company
+crowd("Name a dental charting term or tooth surface", 88, "bpe|basic periodontal examination");  // 2026-12-05 · 3 players · UK periodontal screening chart
+crowdAlias("Name a chronic disease", "celiac disease", "coeliac|coeliac disease");  // 2026-12-05 · 3 players · same as celiac disease
+crowdAlias("Name a chronic disease", "eczema", "atopic dermatitis");  // 2026-12-05 · 3 players · same as eczema
+crowdAlias("Name a chronic disease", "atrial fibrillation", "afib");  // 2026-12-05 · 3 players · same as atrial fibrillation
+crowdAlias("Name a childproofing or home safety measure for young children", "corner guards", "bumpers|corner bumpers");  // 2026-12-05 · 3 players · same as corner guards
+crowdAlias("Name a cephalometric landmark, plane or measurement", "condylion", "condyle");  // 2026-12-05 · 3 players · same as condylion
+crowdAlias("Name a cause or type of dementia", "traumatic brain injury", "concussion|repeated concussions");  // 2026-12-05 · 3 players · same as traumatic brain injury
+crowdAlias("Name a childproofing or home safety measure for young children", "outlet covers", "socket plugs|plug covers");  // 2026-12-05 · 3 players · same as outlet covers
+crowdAlias("Name a chronic disease", "ehlers danlos syndrome", "heds|hypermobile ehlers danlos");  // 2026-12-05 · 3 players · same as ehlers danlos syndrome
+crowdAlias("Name a cause of ataxia", "guillain barre syndrome", "guillan barre");  // 2026-12-05 · 3 players · same as guillain barre syndrome
+crowdAlias("Name a cause of cyanosis", "cyanotic congenital heart disease", "congenital heart defect");  // 2026-12-05 · 3 players · same as cyanotic congenital heart disease
+crowdAlias("Name a breast condition or disease", "gynecomastia", "gyno");  // 2026-12-05 · 3 players · same as gynecomastia
+crowdAlias("Name a thyroid or parathyroid disorder", "anaplastic thyroid carcinoma", "anaplastic carcinoma");  // 2026-12-05 · 2 players · same as anaplastic thyroid carcinoma
+crowd("Name a birth control method", 81, "yuzpe method|yuzpe regimen");  // 2026-12-05 · 1 player · combined pill emergency contraception
+crowdAlias("Name a blood test", "lupus anticoagulant", "dilute russell viper venom time|drvvt");  // 2026-12-05 · 1 player · same as lupus anticoagulant
+crowdAlias("Name a blood test", "hemoglobin a1c", "h1bc");  // 2026-12-05 · 1 player · same as hemoglobin a1c

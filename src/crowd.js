@@ -8648,3 +8648,63 @@ crowdAlias("Name a thyroid or parathyroid disorder", "anaplastic thyroid carcino
 crowd("Name a birth control method", 81, "yuzpe method|yuzpe regimen");  // 2026-12-05 · 1 player · combined pill emergency contraception
 crowdAlias("Name a blood test", "lupus anticoagulant", "dilute russell viper venom time|drvvt");  // 2026-12-05 · 1 player · same as lupus anticoagulant
 crowdAlias("Name a blood test", "hemoglobin a1c", "h1bc");  // 2026-12-05 · 1 player · same as hemoglobin a1c
+
+crowdAlias("Name a postpartum complication", "postpartum psychosis", "psychosis");  // 2026-12-06 · 9 players · same as postpartum psychosis
+crowd("Name a drug with lung or breathing side effects", 32, "albuterol|salbutamol|ventolin|proair");  // 2026-12-06 · 9 players · paradoxical bronchospasm in labeling
+crowd("Name a drug that causes hallucinations", 37, "voriconazole|vfend");  // 2026-12-06 · 8 players · hallucinations in FDA labeling
+crowdAlias("Name a food that is good for your teeth", "green tea", "matcha");  // 2026-12-06 · 7 players · matcha is powdered green tea
+crowdAlias("Name a job in a dental office", "office manager", "manager|practice manager");  // 2026-12-06 · 7 players · same as office manager
+crowd("Name a drug with lung or breathing side effects", 42, "atenolol|tenormin");  // 2026-12-06 · 6 players · labeling warns bronchospasm in bronchospastic disease
+crowdAlias("Name a disease you can catch from animals", "bird flu", "avian flu");  // 2026-12-06 · 6 players · same as bird flu
+crowdAlias("Name a cause of shortness of breath", "pulmonary hypertension", "pulmonary arterial hypertension|pah");  // 2026-12-06 · 5 players · PAH = group 1 pulmonary hypertension
+crowdAlias("Name a cause of shortness of breath", "anxiety", "panic disorder|panic attack|panic attacks");  // 2026-12-06 · 5 players · anxiety disorder
+crowdAlias("Name a job in a dental office", "dental assistant", "assistant");  // 2026-12-06 · 5 players · same as dental assistant
+crowdAlias("Name a part of the ear", "stereocilia", "cilia");  // 2026-12-06 · 5 players · inner-ear hair cell cilia
+crowdAlias("Name a job in a dental office", "sterilization technician", "steriliser|sterilizer|sterilisation technician");  // 2026-12-06 · 5 players · same role
+crowdAlias("Name a cause of ST elevation", "left ventricular aneurysm", "aneurysm|ventricular aneurysm|lv aneurysm");  // 2026-12-06 · 4 players · LV aneurysm
+crowd("Name a medical professional society, organization or journal", 82, "society of general internal medicine|sgim");  // 2026-12-06 · 4 players · real US society
+crowdAlias("Name a structure seen on a panoramic radiograph", "teeth", "tooth");  // 2026-12-06 · 4 players · same answer
+crowdAlias("Name a part of the ear", "ear canal", "canal");  // 2026-12-06 · 4 players · same as ear canal
+crowd("Name a drug with lung or breathing side effects", 51, "metoprolol|lopressor|toprol");  // 2026-12-06 · 4 players · labeling warns bronchospasm
+crowdAlias("Name a sign of dehydration", "dry mouth", "dry mucosa");  // 2026-12-06 · 4 players · same sign as dry mucous membranes
+crowd("Name an eye disease or condition", 91, "keratomalacia");  // 2026-12-06 · 4 players · vitamin A deficiency corneal melting
+crowdAlias("Name a sign of Addison disease or adrenal crisis", "loss of body hair", "hair loss");  // 2026-12-06 · 4 players · same sign (axillary/pubic hair loss)
+crowdAlias("Name a cause of fever", "still disease", "juvenile idiopathic arthritis|jia|systemic jia|systemic juvenile idiopathic arthritis|juvenille idiopathic arthritis");  // 2026-12-06 · 3 players · systemic JIA = Still disease
+crowdAlias("Name a pathogen that causes endocarditis or myocarditis", "streptococcus mutans", "strep mutans|s mutans");  // 2026-12-06 · 3 players · same organism
+crowdAlias("Name a symptom of ADHD", "hyperfocus", "hyperfixation");  // 2026-12-06 · 3 players · same as hyperfocus
+crowdAlias("Name an ophthalmologic procedure or eye test", "cataract surgery", "lens replacement");  // 2026-12-06 · 3 players · lay term for cataract surgery
+crowd("Name a periodontal term or condition", 88, "ankylosis|dental ankylosis|dentoalveolar ankylosis");  // 2026-12-06 · 3 players · fusion of root to bone, AAP glossary
+crowdAlias("Name a drug that commonly causes weight gain", "olanzapine", "zyprexa");  // 2026-12-06 · 3 players · brand of olanzapine
+crowdAlias("Name an infection a traveler could bring home", "hiv", "aids");  // 2026-12-06 · 3 players · same infection
+crowdAlias("Name a reason someone goes to the ER", "fall", "falling");  // 2026-12-06 · 3 players · same as fall
+crowd("Name a nursing documentation or charting term", 59, "npo|nothing by mouth|nil by mouth|nil per os");  // 2026-12-06 · 3 players · standard charting/order term
+crowdAlias("Name a complication of an IV", "allergic reaction", "allergy");  // 2026-12-06 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "gunshot wound", "bullet wound|gsw");  // 2026-12-06 · 3 players · same as gunshot wound
+crowdAlias("Name a dermatologic procedure or skin test", "tuberculin skin test", "tuberculosis test|tb test|tb skin test");  // 2026-12-06 · 3 players · same test
+crowdAlias("Name a leading cause of death", "heart failure", "chf|congestive heart failure");  // 2026-12-06 · 3 players · same as heart failure
+crowdAlias("Name a part of the heart", "coronary artery", "arteries|coronary arteries");  // 2026-12-06 · 3 players · coronary arteries
+crowd("Name a urologic test or procedure", 87, "cystogram|cystography|voiding cystourethrogram");  // 2026-12-06 · 3 players · bladder contrast study
+crowdAlias("Name something found in a hospital room", "iv bag", "iv drip");  // 2026-12-06 · 3 players · same item
+crowdAlias("Name a risk factor for pneumonia", "older age", "age|advanced age");  // 2026-12-06 · 3 players · same risk factor
+crowdAlias("Name a cause of bad breath", "dental abscess", "abscess|tooth abscess");  // 2026-12-06 · 3 players · dental abscess
+crowd("Name a head and neck embryology term", 75, "dental follicle|dental sac|follicle");  // 2026-12-06 · 3 players · tooth germ embryology
+crowdAlias("Name a hereditary cancer or tumor predisposition syndrome", "familial adenomatous polyposis", "polyposis");  // 2026-12-06 · 3 players · FAP
+crowd("Name a type of exercise or therapeutic exercise", 73, "anaerobic exercise|anaerobic|anaerobic training");  // 2026-12-06 · 3 players · standard exercise type
+crowdAlias("Name a pulpal or periapical diagnosis", "periapical cyst", "radicular cyst");  // 2026-12-06 · 3 players · same lesion
+crowdAlias("Name a sign of a dental infection", "bad taste", "taste|altered taste");  // 2026-12-06 · 3 players · same sign
+crowdAlias("Name an operating room or surgical term", "loupes", "loops|surgical loupes");  // 2026-12-06 · 3 players · misspelling of loupes
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 83, "cervical intraepithelial neoplasia|cin");  // 2026-12-06 · 3 players · precancer grading term
+crowdAlias("Name a structure seen on a panoramic radiograph", "cervical vertebrae", "c2|axis");  // 2026-12-06 · 3 players · cervical vertebra
+crowdAlias("Name an ophthalmologic procedure or eye test", "air puff test", "air pressure|air pressure test");  // 2026-12-06 · 3 players · non-contact tonometry
+crowdAlias("Name a part of the ear", "otoliths", "crystals|ear crystals");  // 2026-12-06 · 3 players · otoconia
+crowdAlias("Name an infection", "tapeworm", "taenia|taeniasis");  // 2026-12-06 · 3 players · Taenia = tapeworm
+crowdAlias("Name a symptom of multiple sclerosis", "vision problems", "blindness|vision loss");  // 2026-12-06 · 3 players · MS vision loss (optic neuritis)
+crowd("Name a photosensitizing drug", 65, "sulfasalazine|azulfidine");  // 2026-12-06 · 3 players · sulfonamide photosensitivity in labeling
+crowdAlias("Name a cause of ataxia", "head injury", "brain injury|traumatic brain injury|tbi");  // 2026-12-06 · 3 players · same as head injury
+crowdAlias("Name a sign of drug or alcohol intoxication", "dilated pupils", "pupil dilation|mydriasis");  // 2026-12-06 · 3 players · same sign
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 83, "vegf|vascular endothelial growth factor");  // 2026-12-06 · 3 players · angiogenesis/targeted therapy term
+crowdAlias("Name an autosomal dominant disease", "achondroplasia", "dwarfism");  // 2026-12-06 · 3 players · achondroplasia is the AD dwarfism
+crowd("Name a sign of Addison disease or adrenal crisis", 74, "low cortisol|hypocortisolism|cortisol deficiency");  // 2026-12-06 · 3 players · defining finding
+crowdAlias("Name a body fluid or secretion", "breast milk", "milk");  // 2026-12-06 · 3 players · same answer
+crowdAlias("Name a head and neck embryology term", "bell stage", "bell");  // 2026-12-06 · 3 players · same term
+crowdAlias("Name a preventive screening test", "diabetes screening", "blood glucose|blood sugar test");  // 2026-12-06 · 3 players · same screening

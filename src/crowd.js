@@ -8830,3 +8830,63 @@ crowd("Name a ligament or tendon", 94, "hepatorenal ligament|hepatorenal");  // 
 crowd("Name a drug with lung or breathing side effects", 57, "bisoprolol|zebeta");  // 2026-12-08 · 3 players · beta blocker bronchospasm
 crowd("Name a drug that comes as a powder for reconstitution", 63, "oseltamivir|tamiflu|oseltamivir suspension");  // 2026-12-08 · 3 players · Tamiflu powder for oral suspension
 crowd("Name a drug dispensed with a Medication Guide", 67, "apixaban|eliquis");  // 2026-12-08 · 3 players · FDA Medication Guide
+crowdAlias("Name a disease spread by mosquitoes or ticks", "babesiosis", "babesia");  // 2026-12-09 · 16 players · causative organism of babesiosis
+crowd("Name a famous person in medical history", 51, "andrew taylor still|a t still|at still|a.t. still|a. t. still|still|andrew still");  // 2026-12-09 · 20 players · founder of osteopathic medicine
+crowdAlias("Name a sign of a cavity", "shadow under enamel", "shadowing|underlying shadow|grey shadowing");  // 2026-12-09 · 21 players · same sign
+crowdAlias("Name a famous person in medical history", "michael debakey", "debakey");  // 2026-12-09 · 10 players · surname
+crowdAlias("Name a famous person in medical history", "harvey cushing", "cushing");  // 2026-12-09 · 10 players · surname
+crowdAlias("Name a common allergy or allergen", "melons", "watermelon|watermelons");  // 2026-12-09 · 10 players · melon allergy
+crowdAlias("Name a common allergy or allergen", "citrus", "lemon|lemons|lime|limes");  // 2026-12-09 · 16 players · citrus fruits
+crowdAlias("Name a cause of food poisoning", "bacillus cereus", "b cereus|b. cereus|b.cereus");  // 2026-12-09 · 13 players · abbreviation
+crowdAlias("Name a cause of headache", "brain tumor", "brain cancer|glioblastoma|gbm|craniopharyngioma|ependymoma|epyndemoma");  // 2026-12-09 · 14 players · brain tumor types
+crowd("Name a famous person in medical history", 69, "allen whipple|whipple|allen o whipple|george whipple");  // 2026-12-09 · 8 players · Whipple procedure / Nobel-winning Whipple
+crowdAlias("Name a famous person in medical history", "rudolf virchow", "virchow");  // 2026-12-09 · 7 players · surname
+crowdAlias("Name a drug that can cause depression or suicidal thoughts", "ssris", "lexapro|zoloft|prozac|fluvoxamine|luvox");  // 2026-12-09 · 12 players · SSRIs (boxed warning)
+crowdAlias("Name a drug that can cause depression or suicidal thoughts", "antidepressants", "mirtazapine|remeron|amitriptyline|elavil");  // 2026-12-09 · 6 players · antidepressant boxed warning
+crowdAlias("Name a patient right", "informed consent", "consent");  // 2026-12-09 · 7 players · same right
+crowdAlias("Name a patient right", "refuse treatment", "refusal|to refuse");  // 2026-12-09 · 12 players · same right
+crowdAlias("Name a sign of a cavity", "brown stain", "staining|stain");  // 2026-12-09 · 6 players · same sign
+crowdAlias("Name a disease spread by mosquitoes or ticks", "anaplasmosis", "anaplasma");  // 2026-12-09 · 6 players · causative organism
+crowdAlias("Name a cause of dry mouth", "radiation therapy", "radiotherapy");  // 2026-12-09 · 6 players · same thing
+crowdAlias("Name a famous person in medical history", "louis pasteur", "pasteur");  // 2026-12-09 · 6 players · surname
+crowdAlias("Name a cause of headache", "concussion", "trauma|tbi|traumatic brain injury");  // 2026-12-09 · 9 players · head trauma already accepted
+crowd("Name a famous person in medical history", 77, "joseph babinski|babinski");  // 2026-12-09 · 5 players · neurologist, Babinski sign
+crowd("Name a famous person in medical history", 77, "eugene stead|stead|eugene a stead");  // 2026-12-09 · 5 players · founder of the physician assistant profession
+crowdAlias("Name a famous person in medical history", "gregor mendel", "mendel");  // 2026-12-09 · 5 players · surname
+crowdAlias("Name a famous person in medical history", "sigmund freud", "freud");  // 2026-12-09 · 5 players · surname
+crowdAlias("Name a famous person in medical history", "william osler", "osler");  // 2026-12-09 · 5 players · surname
+crowdAlias("Name a famous person in medical history", "watson and crick", "crick");  // 2026-12-09 · 5 players · surname
+crowdAlias("Name a disease spread by mosquitoes or ticks", "lyme disease", "lime|borrelia burgdorferi|borrelia bordorferi|borrelia");  // 2026-12-09 · 6 players · misspelling / organism
+crowd("Name a part of the spine", 77, "t3|t3 vertebra|third thoracic vertebra");  // 2026-12-09 · 5 players · thoracic vertebra like t1/t12
+crowd("Name a piece of equipment in a dental office", 84, "flat plastic|plastic instrument|plastic filling instrument");  // 2026-12-09 · 5 players · restorative hand instrument
+crowdAlias("Name a common allergy or allergen", "nickel", "metal|metals|metal allergy");  // 2026-12-09 · 5 players · metal allergy is mainly nickel
+crowdAlias("Name a food or drink that causes cavities", "energy drinks", "monster|monster energy|red bull|redbull|alani nu|alani");  // 2026-12-09 · 8 players · energy drink brands
+crowdAlias("Name a food or drink that causes cavities", "soda", "dr pepper|thumbs up|mountain dew|moutian dew|vanilla dr pepper");  // 2026-12-09 · 8 players · soda brands
+crowdAlias("Name a famous person in medical history", "jonas salk", "salk");  // 2026-12-09 · 4 players · surname
+crowdAlias("Name a famous person in medical history", "carl wernicke", "wernicke");  // 2026-12-09 · 4 players · surname
+crowdAlias("Name a famous person in medical history", "marie curie", "curie");  // 2026-12-09 · 4 players · surname
+crowdAlias("Name a famous person in medical history", "jean martin charcot", "charcot");  // 2026-12-09 · 4 players · surname
+crowdAlias("Name a cause of low back pain", "dysmenorrhea", "period|periods|menstruation|period cramps");  // 2026-12-09 · 6 players · menstrual back pain
+crowdAlias("Name a cause of low back pain", "spinal tuberculosis", "tb");  // 2026-12-09 · 4 players · spinal TB
+crowdAlias("Name a cause of crooked teeth", "small jaw", "narrow jaw");  // 2026-12-09 · 4 players · same cause
+crowdAlias("Name a contraindication to nitrous oxide sedation", "nasal congestion", "blocked nose|blocked nostrils");  // 2026-12-09 · 4 players · same thing
+crowdAlias("Name a course or subject in dental school", "dental materials", "biomaterials");  // 2026-12-09 · 4 players · same course
+crowdAlias("Name a cause of bleeding gums", "periodontitis", "periodontal disease");  // 2026-12-09 · 4 players · same thing
+crowd("Name a medical abbreviation", 84, "ibs|irritable bowel syndrome");  // 2026-12-09 · 4 players · irritable bowel syndrome
+crowdAlias("Name a common allergy or allergen", "fish", "tuna");  // 2026-12-09 · 4 players · fish allergy
+crowdAlias("Name a common allergy or allergen", "tree pollen", "oak");  // 2026-12-09 · 4 players · tree pollen
+crowd("Name a common allergy or allergen", 71, "mice|mouse|rodents|mouse allergen|rats");  // 2026-12-09 · 4 players · major indoor allergen
+crowdAlias("Name a cause of food poisoning", "mycotoxins", "mold|mould|moldy food");  // 2026-12-09 · 4 players · mycotoxins from moldy food
+crowdAlias("Name a common allergy or allergen", "pollen", "hayfever|hay fever");  // 2026-12-09 · 4 players · pollen allergy
+crowdAlias("Name an endodontic term", "root canal", "rct|root canal treatment");  // 2026-12-09 · 4 players · abbreviation
+crowdAlias("Name a medical emergency in the dental office", "adrenal crisis", "addisonian crisis");  // 2026-12-09 · 4 players · same emergency
+crowdAlias("Name a medical imaging test", "datscan", "dat scan");  // 2026-12-09 · 4 players · same test
+crowd("Name a famous person in medical history", 80, "friedrich wegener|wegener");  // 2026-12-09 · 4 players · pathologist, Wegener granulomatosis
+crowdAlias("Name a common allergy or allergen", "fire ants", "ants|ant");  // 2026-12-09 · 4 players · ant sting allergy
+crowdAlias("Name a course or subject in dental school", "radiology", "xray|x ray|x-ray|xrays");  // 2026-12-09 · 3 players · dental radiography
+crowdAlias("Name a common allergy or allergen", "pet dander", "pets");  // 2026-12-09 · 3 players · same allergen
+crowdAlias("Name a common allergy or allergen", "poison ivy", "ivy");  // 2026-12-09 · 3 players · same allergen
+crowdAlias("Name a common allergy or allergen", "shellfish", "crustacean|crustaceans");  // 2026-12-09 · 3 players · same allergen
+crowdAlias("Name a liver disease", "hepatitis c", "hep c");  // 2026-12-09 · 3 players · abbreviation
+crowdAlias("Name a drug with a REMS program", "opioids", "methadone");  // 2026-12-09 · 3 players · opioid analgesic REMS
+crowdAlias("Name a drug of abuse or commonly misused substance", "amphetamines", "vyvanse|lisdexamfetamine");  // 2026-12-09 · 3 players · amphetamine prodrug

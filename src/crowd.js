@@ -8890,3 +8890,191 @@ crowdAlias("Name a common allergy or allergen", "shellfish", "crustacean|crustac
 crowdAlias("Name a liver disease", "hepatitis c", "hep c");  // 2026-12-09 · 3 players · abbreviation
 crowdAlias("Name a drug with a REMS program", "opioids", "methadone");  // 2026-12-09 · 3 players · opioid analgesic REMS
 crowdAlias("Name a drug of abuse or commonly misused substance", "amphetamines", "vyvanse|lisdexamfetamine");  // 2026-12-09 · 3 players · amphetamine prodrug
+crowdAlias("Name a bacterium that causes disease in humans", "mycobacterium abscessus", "mycobacterium absesca");  // 2026-12-10 · 1 player · misspelling of M. abscessus
+crowd("Name a bony process, tubercle or other bone marking", 91, "maxillary tuberosity");  // 2026-12-10 · 1 player · standard maxillary bone marking
+crowdAlias("Name a cause of a chipped or broken tooth", "falls", "falling");  // 2026-12-10 · 4 players · same as falls
+crowdAlias("Name a cause of a chipped or broken tooth", "biting hard food", "hard food|hard foods");  // 2026-12-10 · 5 players · same as biting hard food
+crowdAlias("Name a cause of a chipped or broken tooth", "chewing ice", "ice");  // 2026-12-10 · 4 players · same as chewing ice
+crowdAlias("Name a cause of a chipped or broken tooth", "trauma", "injury|dental injury");  // 2026-12-10 · 11 players · same as trauma
+crowdAlias("Name a cause of anemia", "vitamin b6 deficiency", "b6 deficiency|pyridoxine deficiency");  // 2026-12-10 · 2 players · abbreviation
+crowdAlias("Name a cause of eosinophilia", "allergies", "allergic|allergic disease");  // 2026-12-10 · 1 player · same as allergies
+crowdAlias("Name a cause of fatigue", "anemia", "sideroblastic anemia");  // 2026-12-10 · 1 player · subtype of anemia
+crowdAlias("Name a cause of fever", "chorioamnionitis", "intra-amniotic infection|intra amniotic infection|intraamniotic infection");  // 2026-12-10 · 1 player · current name for chorioamnionitis
+crowdAlias("Name a cause of food poisoning", "leftover rice", "rice");  // 2026-12-10 · 4 players · B. cereus rice; same as leftover rice
+crowdAlias("Name a cause of headache", "hydrocephalus", "obstructive hydrocephalus");  // 2026-12-10 · 1 player · subtype of hydrocephalus
+crowdAlias("Name a cause of joint pain", "aging", "age");  // 2026-12-10 · 4 players · same as aging
+crowdAlias("Name a cause of joint pain", "psoriatic arthritis", "psoriasis");  // 2026-12-10 · 6 players · joint pain of psoriasis = psoriatic arthritis
+crowdAlias("Name a cause of joint pain", "rheumatoid arthritis", "ra");  // 2026-12-10 · 6 players · abbreviation
+crowdAlias("Name a cause of joint pain", "septic arthritis", "staph aureus|staphylococcus aureus|s aureus");  // 2026-12-10 · 5 players · commonest cause of septic arthritis
+crowdAlias("Name a cause of low back pain", "primary spinal tumor", "osteoblastoma");  // 2026-12-10 · 1 player · type of primary spinal tumor
+crowdAlias("Name a cause of mouth sores", "oral cancer", "cancer|mouth cancer");  // 2026-12-10 · 5 players · same as oral cancer here
+crowdAlias("Name a cause of mouth sores", "lichenoid drug reaction", "medication|medications|drug reaction");  // 2026-12-10 · 4 players · drug-induced oral lesions
+crowdAlias("Name a cause of neck pain", "carotid artery dissection", "carotid dissection");  // 2026-12-10 · 1 player · same thing
+crowd("Name a cause of neutropenia", 80, "medications|drugs|drug induced neutropenia|medication");  // 2026-12-10 · 4 players · drug-induced neutropenia
+crowdAlias("Name a cause of urinary retention", "urinary tract infection", "bladder infection");  // 2026-12-10 · 1 player · same as UTI/cystitis
+crowdAlias("Name a complication of orthodontic treatment", "nerve injury", "nerve damage");  // 2026-12-10 · 3 players · same as nerve injury
+crowdAlias("Name a dementia care strategy", "meaningful activities", "puzzle|puzzles|jigsaw puzzles");  // 2026-12-10 · 3 players · cognitive activity
+crowdAlias("Name a dementia care strategy", "meaningful activities", "puzzles");  // 2026-12-10 · 3 players · cognitive activity
+crowdAlias("Name a dementia care strategy", "reorientation", "reorienting");  // 2026-12-10 · 3 players · same as reorientation
+crowd("Name a dental charting term or tooth surface", 89, "bo|ob|bucco occlusal|occlusobuccal|buccal occlusal");  // 2026-12-10 · 3 players · two-surface notation like MO/DO
+crowd("Name a dental charting term or tooth surface", 89, "cej|cementoenamel junction|cemento enamel junction");  // 2026-12-10 · 3 players · reference point for recession/attachment charting
+crowdAlias("Name a dental charting term or tooth surface", "mesial", "mesial side|mesial surface");  // 2026-12-10 · 1 player · same as mesial
+crowdAlias("Name a dental emergency", "broken tooth", "break|broken");  // 2026-12-10 · 3 players · same as broken tooth
+crowd("Name a dental insurance or billing term", 73, "nhs band|band|nhs dental band|band 1|band 2|band 3");  // 2026-12-10 · 4 players · NHS dental charge bands
+crowdAlias("Name a dental insurance or billing term", "fee schedule", "fee|fees");  // 2026-12-10 · 5 players · fee schedule term
+crowd("Name a dental insurance or billing term", 77, "nhs|nhs dentistry|nhs dental");  // 2026-12-10 · 3 players · public payer like medicaid
+crowd("Name a dental insurance or billing term", 66, "uda|units of dental activity|unit of dental activity");  // 2026-12-10 · 6 players · NHS England dental contract unit
+crowdAlias("Name a dental procedure", "cleaning", "polishing|coronal polishing|tooth polishing");  // 2026-12-10 · 3 players · part of prophylaxis
+crowdAlias("Name a disease linked to an HLA type", "lupus", "sle|systemic lupus erythematosus");  // 2026-12-10 · 3 players · SLE: HLA-DR2/DR3
+crowdAlias("Name a disease or sign named after a person", "ehlers danlos syndrome", "eds");  // 2026-12-10 · 3 players · abbreviation
+crowdAlias("Name a disease of the esophagus or stomach", "achalasia", "achalasia cardia");  // 2026-12-10 · 1 player · same disease
+crowdAlias("Name a disease of the esophagus or stomach", "gastritis", "chemical gastritis|reactive gastritis");  // 2026-12-10 · 1 player · subtype of gastritis
+crowdAlias("Name a disease of the esophagus or stomach", "eosinophilic esophagitis", "eoisoniphilic esophagitis|eosinophillic esophagitis");  // 2026-12-10 · 1 player · misspelling
+crowdAlias("Name a disease of the pancreas, gallbladder or bile ducts", "gallstones", "cholecystolithiasis");  // 2026-12-10 · 1 player · same as cholelithiasis
+crowdAlias("Name a disease spread by mosquitoes or ticks", "lyme disease", "lyme");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a disease you can catch from animals", "chagas disease", "chagas");  // 2026-12-10 · 1 player · same
+crowd("Name a drug dispensed with a Medication Guide", 67, "pembrolizumab|keytruda");  // 2026-12-10 · 3 players · labeling includes a Medication Guide
+crowd("Name a drug dosed once a week or less often", 84, "belatacept|nulojix");  // 2026-12-10 · 1 player · maintenance infusion every 4 weeks
+crowdAlias("Name a drug name stem (a suffix or prefix like -pril)", "-olol", "lol");  // 2026-12-10 · 4 players · same stem
+crowdAlias("Name a drug name stem (a suffix or prefix like -pril)", "-tinib", "nib");  // 2026-12-10 · 3 players · -nib stem
+crowdAlias("Name a drug that causes Stevens-Johnson syndrome", "nsaids", "ibuprofen");  // 2026-12-10 · 3 players · NSAID class labeling warns of SJS
+crowdAlias("Name a drug that causes drug-induced lupus", "propylthiouracil", "ptu");  // 2026-12-10 · 4 players · abbreviation
+crowdAlias("Name a drug that causes gynecomastia", "estrogens", "estradiol");  // 2026-12-10 · 3 players · estrogen
+crowd("Name a drug used in veterinary medicine (pets or livestock)", 62, "pregabalin|bonqat");  // 2026-12-10 · 4 players · FDA-approved for cats (Bonqat)
+crowd("Name a drug whose generic name ends in -ide", 83, "amisulpride|amilsupride");  // 2026-12-10 · 1 player · ends in -ide
+crowd("Name a drug whose generic name ends in -ide", 83, "etoposide");  // 2026-12-10 · 1 player · ends in -ide
+crowd("Name a drug whose generic name ends in -ide", 83, "flecainide");  // 2026-12-10 · 1 player · ends in -ide
+crowdAlias("Name a drug-induced syndrome or named drug reaction (like red man syndrome)", "drug-induced lupus", "lupus|drug lupus");  // 2026-12-10 · 5 players · same
+crowdAlias("Name a famous person in medical history", "edward jenner", "jenner");  // 2026-12-10 · 3 players · surname
+crowd("Name a famous person in medical history", 88, "phineas gage|gage");  // 2026-12-10 · 2 players · landmark frontal lobe case
+crowdAlias("Name a famous person in medical history", "thomas willis", "willis");  // 2026-12-10 · 3 players · surname
+crowdAlias("Name a food high in calcium", "milk", "dairy|dairy products");  // 2026-12-10 · 3 players · plain-English group for milk
+crowdAlias("Name a food high in folate", "fortified bread", "bread");  // 2026-12-10 · 3 players · enriched bread
+crowdAlias("Name a food high in protein", "beans", "legumes|legume|pulses");  // 2026-12-10 · 3 players · same food group
+crowdAlias("Name a food to avoid with braces", "caramel apples", "candied apple|candied apples|candy apple");  // 2026-12-10 · 1 player · same
+crowd("Name a genetic disorder", 93, "ipex syndrome|ipex");  // 2026-12-10 · 3 players · X-linked FOXP3 disorder
+crowd("Name a head and neck embryology term", 70, "ameloblast|ameloblasts");  // 2026-12-10 · 4 players · enamel-forming cell
+crowdAlias("Name a healthcare profession", "medical scribe", "scribe");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a healthcare profession", "nurse", "sexual assault nurse examiner|sexual assualt nurse examiner|sane nurse");  // 2026-12-10 · 1 player · nurse subtype
+crowdAlias("Name a healthy habit", "cancer screening", "lung cancer screening");  // 2026-12-10 · 1 player · subtype of cancer screening
+crowdAlias("Name a healthy habit", "consistent bedtime", "sleeping on time|regular sleep schedule");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a heart, lung or abdominal exam finding (like egophony or shifting dullness)", "increased tactile fremitus", "fremitus");  // 2026-12-10 · 1 player · same finding
+crowdAlias("Name a hepatotoxic drug", "acetaminophen", "apap");  // 2026-12-10 · 3 players · abbreviation
+crowdAlias("Name a hereditary cancer or tumor predisposition syndrome", "hereditary breast and ovarian cancer syndrome", "brca");  // 2026-12-10 · 1 player · gene name
+crowdAlias("Name a hospital unit or department", "gyn", "obgyn|ob gyn");  // 2026-12-10 · 3 players · same department
+crowdAlias("Name a job in a dental office", "dental hygiene assistant", "hygeine assistant|hygiene assistant");  // 2026-12-10 · 1 player · same role
+crowdAlias("Name a job in a dental office", "insurance coordinator", "insurance manager");  // 2026-12-10 · 1 player · same role
+crowdAlias("Name a job in a dental office", "sterilization technician", "sterilizer tech|sterilization tech");  // 2026-12-10 · 1 player · same role
+crowdAlias("Name a joint in the body", "interphalangeal", "distal interphalangeal|dip joint");  // 2026-12-10 · 1 player · subtype of IP joint
+crowdAlias("Name a kidney disease", "glomerulonephritis", "nephritis");  // 2026-12-10 · 4 players · common usage
+crowdAlias("Name a kidney disease", "post streptococcal glomerulonephritis", "post strep glomerulonephritis|post strep gn");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a lymphatic structure or lymph node group", "lymphoid follicle", "follicle|lymph follicle");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a lymphatic structure or lymph node group", "inguinal lymph nodes", "groin|groin lymph nodes|groin nodes");  // 2026-12-10 · 3 players · plain-English
+crowdAlias("Name a major medical discovery or invention", "dna structure", "dna helix");  // 2026-12-10 · 3 players · same discovery
+crowdAlias("Name a major medical discovery or invention", "ultrasound", "doppler ultrasound");  // 2026-12-10 · 1 player · ultrasound subtype
+crowd("Name a medical abbreviation", 87, "ca");  // 2026-12-10 · 3 players · cancer or calcium
+crowd("Name a medical abbreviation", 87, "cat|cat scan");  // 2026-12-10 · 3 players · computed axial tomography
+crowd("Name a medical abbreviation", 87, "gp");  // 2026-12-10 · 3 players · general practitioner
+crowd("Name a medical abbreviation", 87, "heds");  // 2026-12-10 · 3 players · hypermobile ehlers danlos syndrome
+crowd("Name a medical abbreviation", 87, "lhon");  // 2026-12-10 · 3 players · leber hereditary optic neuropathy
+crowd("Name a medical abbreviation", 87, "pcos");  // 2026-12-10 · 3 players · polycystic ovary syndrome
+crowd("Name a medical abbreviation", 87, "pku");  // 2026-12-10 · 3 players · phenylketonuria
+crowdAlias("Name a medical ethics or legal concept", "justice", "distributive justice");  // 2026-12-10 · 1 player · form of justice
+crowd("Name a medical ethics or legal concept", 86, "privacy|right to privacy");  // 2026-12-10 · 3 players · distinct from confidentiality
+crowd("Name a medical imaging test", 92, "bladder scan|bladder ultrasound|bladder scanner");  // 2026-12-10 · 4 players · bedside bladder ultrasound
+crowdAlias("Name a medical imaging test", "tagged red blood cell", "rbc scintigraphy|tagged rbc scan");  // 2026-12-10 · 1 player · same test
+crowdAlias("Name a medical prefix, suffix or word root", "litho", "lithiasis|-lithiasis");  // 2026-12-10 · 3 players · same root
+crowd("Name a medical professional society, organization or journal", 94, "american board of emergency medicine|abem");  // 2026-12-10 · 1 player · specialty board
+crowd("Name a medical professional society, organization or journal", 94, "american burn association");  // 2026-12-10 · 1 player · real professional society
+crowd("Name a medical professional society, organization or journal", 86, "cdc|centers for disease control and prevention");  // 2026-12-10 · 3 players · public health organization (like WHO)
+crowd("Name a medical professional society, organization or journal", 94, "latino medical student association|lmsa");  // 2026-12-10 · 1 player · real student organization
+crowd("Name a medical professional society, organization or journal", 86, "royal college of psychiatrists|rcpsych");  // 2026-12-10 · 3 players · UK professional body
+crowdAlias("Name a medical specialty", "gynecologic oncology", "gynecological oncology|gynaecological oncology");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a medical specialty", "gynecologic oncology", "gynecology oncology");  // 2026-12-10 · 1 player · same
+crowd("Name a medical term with a color in it", 88, "code black");  // 2026-12-10 · 1 player · hospital emergency code with a color
+crowdAlias("Name a medication dosage form", "tablet", "tabs|tab");  // 2026-12-10 · 3 players · abbreviation
+crowdAlias("Name a mental health nursing intervention", "active listening", "listening");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a metabolic pathway or cycle", "krebs cycle", "tca");  // 2026-12-10 · 3 players · abbreviation
+crowd("Name a microbiology term", 92, "clue cells|clue cell");  // 2026-12-10 · 3 players · BV wet-mount finding
+crowd("Name a microbiology term", 90, "methylene blue|methylene blue stain");  // 2026-12-10 · 4 players · classic simple stain
+crowd("Name a microbiology term", 97, "mssa|methicillin susceptible staphylococcus aureus");  // 2026-12-10 · 1 player · counterpart of MRSA
+crowdAlias("Name a microbiology term", "petri dish", "plate|culture plate|agar plate");  // 2026-12-10 · 3 players · same
+crowd("Name a microbiology term", 92, "protozoa|protozoan|protozoans");  // 2026-12-10 · 3 players · microbe category
+crowdAlias("Name a microscopic (histologic) structure of an organ or tissue", "islets of langerhans", "langerhans");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a muscle of the head or neck", "lateral pterygoid", "pterygoid|pterygoids|pterygoid muscle");  // 2026-12-10 · 3 players · common shorthand
+crowd("Name a muscle or musculoskeletal physiology term", 87, "abduction");  // 2026-12-10 · 3 players · movement term
+crowd("Name a muscle or musculoskeletal physiology term", 87, "brachialis");  // 2026-12-10 · 3 players · muscle (list includes muscles)
+crowd("Name a muscle or musculoskeletal physiology term", 84, "flexor carpi ulnaris|fcu");  // 2026-12-10 · 4 players · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 84, "iliacus");  // 2026-12-10 · 4 players · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "lumbricals|lumbrical");  // 2026-12-10 · 1 player · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 84, "pectineus");  // 2026-12-10 · 4 players · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 87, "scalenes|scalene|scalene muscles|anterior scalene|middle scalene");  // 2026-12-10 · 3 players · muscle group
+crowd("Name a muscle or musculoskeletal physiology term", 87, "tensor fasciae latae|tensor fascia lata|tfl");  // 2026-12-10 · 3 players · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 84, "teres minor");  // 2026-12-10 · 4 players · rotator cuff muscle
+crowd("Name a muscle or musculoskeletal physiology term", 84, "tibialis posterior|posterior tibialis");  // 2026-12-10 · 4 players · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 87, "triceps|tricep|triceps brachii");  // 2026-12-10 · 3 players · muscle
+crowdAlias("Name a nail finding or nail disorder", "clubbing", "clubbed|clubbed nails");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a nail finding or nail disorder", "nail lichen planus", "lichen planus");  // 2026-12-10 · 1 player · same in nail context
+crowdAlias("Name a nail finding or nail disorder", "subungual melanoma", "peronychium melanoma|periungual melanoma");  // 2026-12-10 · 1 player · nail-unit melanoma
+crowdAlias("Name a nail finding or nail disorder", "nail psoriasis", "psoriasis");  // 2026-12-10 · 3 players · same in nail context
+crowdAlias("Name a nerve", "terminal", "cn 0|cn0|cranial nerve 0");  // 2026-12-10 · 3 players · cranial nerve zero
+crowdAlias("Name a nerve", "nerve to subclavius", "subclavian|subclavian nerve");  // 2026-12-10 · 3 players · synonym
+crowdAlias("Name a nerve or nerve block used in dentistry", "infraorbital", "io|io block");  // 2026-12-10 · 3 players · abbreviation
+crowdAlias("Name a neurologic test or part of the neurological exam", "clock drawing test", "clock test");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a neurologic test or part of the neurological exam", "heel to shin test", "heel shin|heel-shin");  // 2026-12-10 · 3 players · same
+crowdAlias("Name a neurologic test or part of the neurological exam", "pupillary light reflex", "perrla");  // 2026-12-10 · 3 players · pupil exam acronym
+crowd("Name a neurophysiology term", 91, "neurapraxia|neuropraxia");  // 2026-12-10 · 3 players · Seddon nerve injury grade
+crowd("Name a neurotransmitter", 94, "gastrin releasing peptide|grp");  // 2026-12-10 · 3 players · neuropeptide transmitter
+crowdAlias("Name a part of a tooth", "tertiary dentin", "reactionary dentine|reactionary dentin");  // 2026-12-10 · 1 player · type of tertiary dentin
+crowdAlias("Name a part of the kidney or urinary tract", "distal convoluted tubule", "dct");  // 2026-12-10 · 6 players · abbreviation
+crowdAlias("Name a part of the respiratory system", "pleura", "serous pleura");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a part or layer of the skin", "sweat gland", "eccrin sweat glands|eccrine sweat glands|eccrine sweat gland");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a pediatric dentistry term or procedure", "pulpotomy", "cvek pulpotomy|partial pulpotomy");  // 2026-12-10 · 1 player · pulpotomy type
+crowdAlias("Name a periodontal term or condition", "necrotizing periodontitis", "necrotizing ulcerative periodontitis|nup");  // 2026-12-10 · 1 player · same
+crowd("Name a piece of equipment in a dental office", 95, "dental dam clamp|rubber dam clamp|dam clamp");  // 2026-12-10 · 1 player · separate instrument
+crowd("Name a piece of equipment in a dental office", 95, "scalpel|surgical blade|scalpel blade");  // 2026-12-10 · 1 player · surgical instrument
+crowdAlias("Name a postoperative complication", "hypertrophic scar", "scarring|scar");  // 2026-12-10 · 4 players · plain-English
+crowdAlias("Name a postpartum assessment", "lochia", "bleeding|postpartum bleeding|vaginal bleeding");  // 2026-12-10 · 4 players · same assessment
+crowdAlias("Name a reason a filling or crown fails", "recurrent decay", "bacteria|bacterial leakage");  // 2026-12-10 · 4 players · recurrent caries cause
+crowdAlias("Name a reason people visit the dentist", "trauma", "assault/trauma|assault");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a reason someone goes to the ER", "diarrhea", "diarihia");  // 2026-12-10 · 1 player · misspelling
+crowdAlias("Name a reason to limit epinephrine in local anesthetic", "hyperthyroidism", "graves disease|graves");  // 2026-12-10 · 1 player · cause of hyperthyroidism
+crowd("Name a risk factor for heart disease", 93, "noonan syndrome|noonan");  // 2026-12-10 · 1 player · congenital heart disease/HCM
+crowdAlias("Name a side effect of chemotherapy", "hemorrhagic cystitis", "hemmorhagic cystitis|haemorrhagic cystitis");  // 2026-12-10 · 1 player · misspelling
+crowdAlias("Name a side effect of chemotherapy", "fatigue", "tired");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a sign of a cavity", "bad breath", "smell|bad smell|foul smell");  // 2026-12-10 · 4 players · same
+crowdAlias("Name a sign that a patient is close to death", "death rattle", "rattle breathing|rattling breathing");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a step in a dental cleaning visit", "ultrasonic scaling", "ultrasonic scaler");  // 2026-12-10 · 1 player · same step
+crowdAlias("Name a structure seen on a panoramic radiograph", "body of the mandible", "mandible|mandibular");  // 2026-12-10 · 4 players · same
+crowdAlias("Name a suture material or suturing technique", "chromic gut", "4-0 chromic gut");  // 2026-12-10 · 1 player · size variant
+crowdAlias("Name a symptom of an eating disorder", "dehydration", "dehydrated");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a transplant medicine or transplant immunology term", "hla matching", "hla compatibility");  // 2026-12-10 · 1 player · same
+crowdAlias("Name a type of wound dressing", "tegaderm", "chg tegaderm|tegaderm chg");  // 2026-12-10 · 1 player · variant
+crowdAlias("Name a urine test or finding on a urinalysis", "pregnancy test", "hcg|urine pregnancy test");  // 2026-12-10 · 7 players · same
+crowdAlias("Name a urine test or finding on a urinalysis", "urine metanephrines", "metanephrines");  // 2026-12-10 · 4 players · same
+crowdAlias("Name a way to prevent cavities", "prescription fluoride toothpaste", "prevident|prevident 5000");  // 2026-12-10 · 5 players · brand
+crowd("Name an anesthesia technique, airway device or nerve block", 94, "superior laryngeal nerve block");  // 2026-12-10 · 1 player · airway nerve block for awake intubation
+crowdAlias("Name an animal known for its teeth or tusks", "saber toothed tiger", "sabre tooth tiger|sabre toothed tiger");  // 2026-12-10 · 1 player · same
+crowd("Name an endocrine or reproductive physiology term", 95, "17 alpha hydroxylase|17a hydroxylase|cyp17|cyp17a1");  // 2026-12-10 · 1 player · steroidogenic enzyme
+crowd("Name an endodontic term", 86, "paper point|paper points|absorbent paper point");  // 2026-12-10 · 4 players · canal drying
+crowd("Name an enzyme in the human body", 92, "glycerol kinase");  // 2026-12-10 · 1 player · human enzyme
+crowd("Name an eye disease or condition", 97, "congenital stationary night blindness|csnb");  // 2026-12-10 · 1 player · inherited retinal disorder
+crowd("Name an herbal supplement", 88, "lagundi|vitex negundo");  // 2026-12-10 · 2 players · Philippine herbal medicine
+crowdAlias("Name an instruction given after a tooth extraction", "avoid hard foods", "dont eat something tough|avoid tough foods");  // 2026-12-10 · 1 player · same
+crowdAlias("Name an item in a dental emergency kit", "epinephrine", "epi");  // 2026-12-10 · 2 players · abbreviation
+crowdAlias("Name an item on a crash cart", "sodium bicarbonate", "bicarb");  // 2026-12-10 · 5 players · abbreviation
+crowdAlias("Name an item on a crash cart", "iv supplies", "iv");  // 2026-12-10 · 4 players · same
+crowdAlias("Name an oral side effect of a medication", "mouth ulcers", "apthous ulcer|aphthous ulcer|aphthous ulcers");  // 2026-12-10 · 1 player · same
+crowd("Name an orthodontic appliance", 86, "upper removable appliance|ura");  // 2026-12-10 · 4 players · UK removable appliance
+crowd("Name something that weakens the immune system", 70, "acute myeloid leukemia|aml");  // 2026-12-10 · 4 players · marrow failure/neutropenia
+crowd("Name something that weakens the immune system", 62, "cisplatin");  // 2026-12-10 · 6 players · myelosuppressive chemotherapy drug
+crowdAlias("Name something that weakens the immune system", "kidney failure", "ckd|chronic kidney disease");  // 2026-12-10 · 6 players · uremic immune dysfunction
+crowdAlias("Name something that weakens the immune system", "cytomegalovirus", "cmv");  // 2026-12-10 · 6 players · abbreviation
+crowdAlias("Name something that weakens the immune system", "alcohol", "drinking|drinking alcohol");  // 2026-12-10 · 4 players · same
+crowdAlias("Name something that weakens the immune system", "steroids", "glucocorticoids|glucocorticoid");  // 2026-12-10 · 5 players · same class
+crowdAlias("Name something that weakens the immune system", "trauma", "injury");  // 2026-12-10 · 4 players · same
+crowdAlias("Name something that weakens the immune system", "cancer", "malignancy");  // 2026-12-10 · 4 players · same
+crowdAlias("Name something that weakens the immune system", "parasitic infections", "parasites");  // 2026-12-10 · 4 players · same
+crowdAlias("Name something that weakens the immune system", "lupus", "sle");  // 2026-12-10 · 4 players · abbreviation
+crowdAlias("Name something that weakens the immune system", "smoking", "smoke");  // 2026-12-10 · 4 players · same
+crowdAlias("Name something that weakens the immune system", "major surgery", "surgery");  // 2026-12-10 · 10 players · same

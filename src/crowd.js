@@ -10052,3 +10052,150 @@ crowdAlias("Name something that raises blood pressure", "methamphetamine", "meth
 crowdAlias("Name a drug that depletes a vitamin or mineral", "colesevelam", "colesava,");  // 2026-12-11 · 1 player · same answer
 crowdAlias("Name an oral hygiene product", "end tuft brush", "end-tufted brush");  // 2026-12-11 · 1 player · same answer
 crowdAlias("Name an oral hygiene product", "interdental brush", "proxy brush");  // 2026-12-11 · 1 player · same answer
+crowd("Name a cause of insomnia", 73, "narcolepsy");  // 2026-12-12 · 5 players · disrupted nocturnal sleep is a core narcolepsy feature
+crowd("Name a nursing job title or role", 47, "advanced practice registered nurse|aprn|advanced practice nurse|apn");  // 2026-12-12 · 5 players · APRN umbrella role (NP, CNS, CRNA, CNM)
+crowd("Name a sign of anaphylaxis", 59, "hypoxia|hypoxemia|low oxygen saturation");  // 2026-12-12 · 5 players · hypoxemia is a respiratory criterion of anaphylaxis
+crowd("Name a type of tooth", 81, "tuberculate tooth|tuberculate");  // 2026-12-12 · 5 players · tuberculate supernumerary form, like conical tooth
+crowd("Name a reason people visit the dentist", 89, "gum pain|sore gums");  // 2026-12-12 · 3 players · common dental complaint
+crowd("Name a poisoning or toxic exposure", 90, "pfas|forever chemicals|perfluoroalkyl substances");  // 2026-12-12 · 3 players · recognized environmental toxicant (ATSDR)
+crowd("Name a part of a removable partial denture", 89, "rpi clasp|rpi|rpi system");  // 2026-12-12 · 3 players · rest-proximal plate-I-bar clasp assembly
+crowd("Name a physical exam sign named after a person", 94, "giordano sign|giordano|pasternatsky sign");  // 2026-12-12 · 3 players · renal percussion sign, named eponym
+crowd("Name a piece of equipment in a dental office", 89, "chisel|enamel chisel");  // 2026-12-12 · 3 players · hand cutting instrument
+crowd("Name a piece of equipment in a dental office", 89, "microbrush|micro brush|applicator brush");  // 2026-12-12 · 3 players · bonding/etch applicator
+crowd("Name a piece of equipment in a dental office", 89, "needle|dental needle|anesthetic needle");  // 2026-12-12 · 3 players · local anesthetic needle
+crowd("Name a plastic or reconstructive surgery procedure", 82, "vulvoplasty");  // 2026-12-12 · 3 players · vulvar reconstructive surgery
+crowd("Name a drug that blocks a receptor (receptor antagonist)", 71, "buprenorphine");  // 2026-12-12 · 3 players · kappa-opioid antagonist (partial mu agonist)
+crowd("Name a drug used in dentistry", 89, "edta|ethylenediaminetetraacetic acid");  // 2026-12-12 · 3 players · endodontic chelating irrigant
+crowd("Name a drug used in dentistry", 95, "sodium hypochlorite|naocl|bleach irrigant");  // 2026-12-12 · 1 player · endodontic irrigant
+crowd("Name a public health program, agency or intervention", 90, "kementerian kesihatan malaysia|kkm|ministry of health malaysia");  // 2026-12-12 · 3 players · Malaysian health ministry
+crowd("Name a cause of insomnia", 80, "fatal familial insomnia|familial insomnia|ffi");  // 2026-12-12 · 3 players · prion disease presenting with insomnia
+crowd("Name a cause of thrombocytopenia", 86, "hemophagocytic lymphohistiocytosis|hlh");  // 2026-12-12 · 3 players · cytopenias incl. thrombocytopenia are diagnostic criteria
+crowd("Name a syndrome with dental manifestations", 78, "sjogren syndrome|sjogrens|sjogren's syndrome|sjrogens|sjogren");  // 2026-12-12 · 2 players · xerostomia, caries
+crowd("Name a cause of fatigue", 91, "babesiosis");  // 2026-12-12 · 1 player · fatigue is a main symptom
+crowd("Name a cause of fatigue", 91, "dermatomyositis");  // 2026-12-12 · 1 player · fatigue with proximal weakness
+crowd("Name a cause of fatigue", 91, "primary sclerosing cholangitis|psc");  // 2026-12-12 · 1 player · fatigue is common in PSC
+crowd("Name a cause of fever", 92, "candidemia|candiemia|candida bloodstream infection");  // 2026-12-12 · 1 player · fungal bloodstream infection
+crowd("Name a cause of fever", 92, "fournier gangrene|fourniers gangrene|fourneiers gangrebne");  // 2026-12-12 · 1 player · necrotizing perineal infection
+crowd("Name a cause of fever", 92, "pericarditis");  // 2026-12-12 · 1 player · fever common in acute pericarditis
+crowd("Name a cause of hair loss", 92, "myotonic dystrophy");  // 2026-12-12 · 1 player · frontal balding is classic
+crowd("Name a cause of hypotension", 83, "dobutamine");  // 2026-12-12 · 1 player · beta2 vasodilation can lower BP (labeling)
+crowd("Name a cause of jaundice", 92, "pyloric stenosis|hypertrophic pyloric stenosis|icteropyloric syndrome");  // 2026-12-12 · 1 player · indirect hyperbilirubinemia in infants with HPS
+crowd("Name a cause of joint pain", 92, "palindromic rheumatism");  // 2026-12-12 · 1 player · episodic arthritis
+crowd("Name a cause of low back pain", 92, "cluneal neuropathy|cluneal nerve entrapment");  // 2026-12-12 · 1 player · superior cluneal nerve entrapment
+crowd("Name a cause of low back pain", 92, "psoas abscess");  // 2026-12-12 · 1 player · presents with back/flank pain
+crowd("Name a cause of shortness of breath", 92, "hypertrophic cardiomyopathy|hocm|hcm|hypertrophic obstructive cardiomyopathy|hypertrophic obsturctive myoparhy");  // 2026-12-12 · 1 player · exertional dyspnea
+crowd("Name a cause of taste changes", 92, "glossitis");  // 2026-12-12 · 1 player · papillary atrophy alters taste
+crowd("Name a chronic disease", 89, "amyloidosis");  // 2026-12-12 · 1 player · chronic systemic disease
+crowd("Name a chronic disease", 89, "mast cell activation syndrome|mcas");  // 2026-12-12 · 1 player · chronic mast cell disorder
+crowd("Name a classic sign or physical finding of an infection", 92, "satellite lesions");  // 2026-12-12 · 1 player · sign of cutaneous candidiasis
+crowd("Name a condition of the newborn (neonatal condition)", 92, "phenylketonuria|pku");  // 2026-12-12 · 1 player · inborn error found on newborn screen
+crowd("Name a condition of the newborn (neonatal condition)", 92, "tricuspid atresia");  // 2026-12-12 · 1 player · cyanotic congenital heart defect
+crowd("Name a condition of the newborn (neonatal condition)", 92, "ebstein anomaly|ebsteins anomaly|epsteins anomaly");  // 2026-12-12 · 1 player · congenital tricuspid malformation
+crowd("Name a condition that causes a rash", 92, "incontinentia pigmenti");  // 2026-12-12 · 1 player · X-linked genodermatosis with staged rash
+crowd("Name a CT, MRI or ultrasound term", 91, "accordion sign");  // 2026-12-12 · 1 player · CT sign of pseudomembranous colitis
+crowd("Name a dental procedure", 95, "operculectomy");  // 2026-12-12 · 1 player · removal of operculum
+crowd("Name a disorder of the penis, testicles, scrotum or prostate", 92, "bell clapper deformity|bell clapper");  // 2026-12-12 · 1 player · predisposes to testicular torsion
+crowd("Name a drug dosed once a week or less often", 87, "fluoxetine|prozac weekly");  // 2026-12-12 · 1 player · 90 mg weekly delayed-release form
+crowd("Name a drug given by IV push", 85, "enoxaparin|lovenox");  // 2026-12-12 · 1 player · IV bolus in STEMI/PCI per labeling
+crowd("Name a drug that causes diarrhea", 79, "sacituzumab govitecan|trodelvy");  // 2026-12-12 · 1 player · boxed warning for diarrhea
+crowd("Name a drug that causes hallucinations", 78, "cefepime");  // 2026-12-12 · 1 player · cefepime neurotoxicity
+crowd("Name a drug that causes headache", 82, "regadenoson|lexiscan");  // 2026-12-12 · 1 player · headache very common
+crowd("Name a drug that causes nausea or vomiting", 79, "buspirone|buspar|buspiron");  // 2026-12-12 · 1 player · nausea common adverse effect
+crowd("Name a drug that interacts with grapefruit juice", 75, "imatinib|gleevec");  // 2026-12-12 · 1 player · CYP3A4 substrate; avoid grapefruit
+crowd("Name a drug that must be stored in the refrigerator", 87, "rilonacept|arcalyst");  // 2026-12-12 · 1 player · refrigerated storage
+crowd("Name a drug that needs renal dose adjustment", 84, "amoxicillin");  // 2026-12-12 · 1 player · adjust when CrCl < 30
+crowd("Name a drug that needs renal dose adjustment", 84, "ceftaroline|teflaro");  // 2026-12-12 · 1 player · renal dose adjustment
+crowd("Name a drug whose generic name ends in -ide", 83, "finasteride|proscar|propecia");  // 2026-12-12 · 1 player · generic name ends in -ide
+crowd("Name a drug with a REMS program", 85, "teclistamab|tecvayli");  // 2026-12-12 · 1 player · REMS for CRS/neurotoxicity
+crowd("Name a genetic disorder", 97, "charge syndrome|charge");  // 2026-12-12 · 1 player · CHD7 genetic syndrome
+crowd("Name a medical emergency", 91, "scleroderma renal crisis");  // 2026-12-12 · 1 player · hypertensive renal emergency
+crowd("Name a medical emergency", 91, "epidural abscess|spinal epidural abscess");  // 2026-12-12 · 1 player · neurosurgical emergency
+crowd("Name a medical emergency", 91, "vaso occlusive crisis|voc|sickle cell crisis|vaso-occlusive crisis");  // 2026-12-12 · 1 player · sickle cell emergency
+crowd("Name a symptom", 88, "platypnea");  // 2026-12-12 · 1 player · dyspnea when upright
+crowdAlias("Name a medical instrument or tool", "reflex hammer", "hammer");  // 2026-12-12 · 8 players · same answer
+crowdAlias("Name a cause of jaundice", "crigler najjar syndrome", "crigler najar|criggler najar|crigler nagar");  // 2026-12-12 · 8 players · same answer
+crowdAlias("Name a cause of insomnia", "sleep apnea", "osa|obstructive sleep apnea");  // 2026-12-12 · 6 players · same answer
+crowdAlias("Name a narrow therapeutic index drug", "aminoglycosides", "amikacin");  // 2026-12-12 · 4 players · same answer
+crowdAlias("Name an oral or dental condition", "squamous cell carcinoma", "scc");  // 2026-12-12 · 4 players · same answer
+crowdAlias("Name a structure in the thorax or mediastinum", "thoracic vertebrae", "spine");  // 2026-12-12 · 4 players · same answer
+crowdAlias("Name an activity of daily living", "hair care", "brushing hair|hair brushing");  // 2026-12-12 · 4 players · same answer
+crowdAlias("Name a resuscitation step, drug or term (BLS, ACLS, PALS or ATLS)", "endotracheal intubation", "intubate");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason people visit the dentist", "cleaning", "scale and polish");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason people visit the dentist", "dental exam", "exam");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a psychiatric sign, symptom or mental status exam finding", "depressed mood", "sad");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a psychiatric sign, symptom or mental status exam finding", "confusion", "confused");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a pulmonary function test or lung procedure", "fvc", "vital capacity");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "unconscious", "coma");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a preventive screening test", "newborn screening", "neonatal screening");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a piece of equipment in a dental office", "elevator", "periosteal elevator");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a piece of equipment in a dental office", "elevator", "warrick james|warwick james");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a postpartum complication", "perineal tear", "tear");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a preventive screening test", "eye exam", "eye test");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason people visit the dentist", "night guard", "bruxism");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "domestic violence", "abuse");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "shortness of breath", "cant breathe|can't breathe");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "gunshot wound", "gun");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a piece of equipment in a dental office", "cotton pliers", "tweezer|tweezers");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a habit that harms teeth", "opening bottles with teeth", "bottle opening|holding a pin|holding pins in teeth");  // 2026-12-12 · 4 players · same answer
+crowdAlias("Name a dental brand or company", "henry schein", "schein");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a diet order", "dysphagia diet", "soft and bite sized|soft & bite sized|iddsi level 6");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a habit that harms teeth", "smoking", "tobacco");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of joint pain", "lupus", "sle|systemic lupus erythematosus");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a nursing organization or professional association", "canadian nurses association", "cna");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a piece of equipment in a dental office", "intraoral camera", "camera");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a piece of equipment in a dental office", "endodontic file", "hedstrom file|hedstrom|h-file");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a piece of PPE or infection control measure", "goggles", "glasses");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a postpartum assessment", "vital signs", "bp");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a postpartum complication", "amniotic fluid embolism", "amniotic embolism");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a preventive screening test", "group b strep screening", "gbs|gbs screening");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of jaundice", "gallstones", "cholelithiasis");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a property of a dental material", "elastic modulus", "young's modulus|youngs modulus|young modulus");  // 2026-12-12 · 4 players · same answer
+crowdAlias("Name a pulmonary function test or lung procedure", "lung volumes", "residual volume|tlc|total lung capacity");  // 2026-12-12 · 6 players · same answer
+crowdAlias("Name a reason a filling or crown fails", "poor fit", "bad margins|poor margins");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason a filling or crown fails", "improper curing", "curing");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason a filling or crown fails", "biting hard foods", "hard candy");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason people visit the dentist", "jaw pain", "tmd|temporomandibular disorder");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "stroke symptoms", "cva");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "hypertensive crisis", "htn emergency");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason someone goes to the ER", "dental pain", "tooth pain");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a reason to limit epinephrine in local anesthetic", "arrhythmia", "tachycardia");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a respiratory tract infection", "haemophilus influenzae pneumonia", "h flu");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of eosinophilia", "allergies", "allergic reaction");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of crooked teeth", "tumors", "ameloblastoma");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of bleeding gums", "necrotizing gingivitis", "nug|necrotizing ulcerative gingivitis");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of dry mouth", "medications", "meds");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of hair loss", "chemotherapy", "cisplatin");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of hair loss", "male pattern baldness", "dht");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of insomnia", "medications", "drugs");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of atrial fibrillation", "coronary artery disease", "heart attack|myocardial infarction");  // 2026-12-12 · 3 players · same answer
+crowdAlias("Name a cause of heart palpitations", "pulmonary embolism", "pe");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of hemolytic anemia", "sickle cell disease", "sickle cell");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of insomnia", "bipolar disorder", "bipolar i|manic episode|bipolar 1");  // 2026-12-12 · 2 players · same answer
+crowdAlias("Name a cause of insomnia", "cushing syndrome", "cushings disease|cushing disease");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of insomnia", "screens", "doomscrolling");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of insomnia", "depression", "major depressive disorder");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of insomnia", "stimulants", "stiumulant abuse|stimulant use");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of jaundice", "hemolysis", "autoimmune hemlysis|autoimmune hemolysis");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of jaundice", "drug induced liver injury", "dili");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of jaundice", "liver cancer", "hepatic angiosarcoma");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a cause of jaundice", "fatty liver", "non alcoholic fatty liver disease|nafld");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a common reason for a primary care visit", "cuts", "skin wouynd|skin wound");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a condition needing antibiotic prophylaxis before dental work", "prosthetic heart valve", "mitrovalve replacement|mitral valve replacement");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a dental emergency", "hypochlorite accident", "sodium hypochlorite extrusion|hypochlorite extrusion");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a discharge teaching topic", "medications", "med adherence|medication adherence");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a drug that can cause thrombocytopenia", "enoxaparin", "tinzaparin");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a habit that harms teeth", "drinking soda", "drinking acidic drink|fizzy drinks|acidic drinks|fizzy drink");  // 2026-12-12 · 2 players · same answer
+crowdAlias("Name a nursing job title or role", "nurse manager", "manager");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a part of a head-to-toe assessment", "vital signs", "blood pressure");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a pharmacy calculation or formula", "equianalgesic dosing", "morphine conversion");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a pharmacy insurance or billing term", "prior authorization", "pre certification|precertification");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a reflex", "grasp", "palmar reflex");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a sign of abuse or neglect", "withdrawal", "social withdrawl|social withdrawal");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a supportive care drug used with chemotherapy", "dexrazoxane", "dexrozaxone");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a trigger of an asthma attack", "allergies", "allergic reaction");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a type of malocclusion", "division 1", "class ii type 1");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name a type of shock", "neurogenic", "neurological|neurogenic shock");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name an activity of daily living", "dressing", "clothes|clothing");  // 2026-12-12 · 2 players · same answer
+crowdAlias("Name an activity of daily living", "sexual activity", "sex");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name an artery", "middle meningeal", "meningeal artery|middle meningeal artery");  // 2026-12-12 · 1 player · same answer
+crowdAlias("Name an ion channel, pump or transporter", "nkcc2", "sodium potassium dichloride");  // 2026-12-12 · 1 player · same answer

@@ -10380,3 +10380,131 @@ crowdAlias("Name a step in a dental cleaning visit", "air polishing", "airflow|a
 crowdAlias("Name a skin sign of an internal (systemic) disease", "ecchymoses", "bruise|bruises");  // 2026-12-13 · 3 players · ecchymoses
 crowdAlias("Name a sexually transmitted infection", "zika", "zika virus");  // 2026-12-13 · 3 players · same
 crowdAlias("Name an X-linked recessive disease", "adrenoleukodystrophy", "x linked adrenoleukodystrophy");  // 2026-12-13 · 1 player · same
+crowd("Name a cause of nausea and vomiting", 84, "typhoid fever|typhoid|enteric fever|paratyphoid|paratyphoid fever");  // 2026-12-14 · 3 players · enteric fever causes GI upset with vomiting
+crowd("Name a blood test", 97, "cobalt level|cobalt|serum cobalt|blood cobalt");  // 2026-12-14 · 1 player · metal-on-metal hip monitoring
+crowd("Name a bony process, tubercle or other bone marking", 91, "apophysis|apophyses");  // 2026-12-14 · 1 player · bony outgrowth at tendon attachment
+crowdAlias("Name a cause of acute pancreatitis", "hereditary pancreatitis", "genetics|genetic");  // 2026-12-14 · 4 players · same as hereditary pancreatitis
+crowdAlias("Name a cause of eosinophilia", "allergic bronchopulmonary aspergillosis", "abpa");  // 2026-12-14 · 5 players · same as allergic bronchopulmonary aspergillosis
+crowdAlias("Name a cause of heart palpitations", "heart valve disease", "rhd|rheumatic heart disease");  // 2026-12-14 · 1 player · same as heart valve disease
+crowdAlias("Name a cause of low oxygen saturation", "opioids", "overdose|drug overdose");  // 2026-12-14 · 1 player · same as opioids
+crowdAlias("Name a cause of meningitis or encephalitis", "eastern equine encephalitis", "east equine|eastern equine");  // 2026-12-14 · 1 player · same as eastern equine encephalitis
+crowdAlias("Name a cause of meningitis or encephalitis", "prion disease", "jacob creutzfeld|creutzfeld jacob|creutzfeldt jakob");  // 2026-12-14 · 1 player · same as prion disease
+crowdAlias("Name a cause of meningitis or encephalitis", "group b streptococcus", "s agalactaie|s agalactiae");  // 2026-12-14 · 1 player · same as group b streptococcus
+crowdAlias("Name a cause of meningitis or encephalitis", "west nile virus", "west nile disease|west nile");  // 2026-12-14 · 1 player · same as west nile virus
+crowdAlias("Name a cause of nausea and vomiting", "glaucoma attack", "angle closure glaucoma");  // 2026-12-14 · 1 player · same as glaucoma attack
+crowdAlias("Name a cause of nausea and vomiting", "gallstones", "choledocholithiasis|choledocolithiasis");  // 2026-12-14 · 1 player · same as gallstones
+crowdAlias("Name a cause of nausea and vomiting", "medication side effect", "naltrexone");  // 2026-12-14 · 1 player · same as medication side effect
+crowdAlias("Name a cause of nausea and vomiting", "anxiety", "panic attack|panic attacks");  // 2026-12-14 · 1 player · same as anxiety
+crowdAlias("Name a cause of unintentional weight loss", "depression", "mdd|major depressive disorder");  // 2026-12-14 · 1 player · same as depression
+crowdAlias("Name a cause of unintentional weight loss", "vasculitis", "polyarteritis nodosa");  // 2026-12-14 · 1 player · same as vasculitis
+crowdAlias("Name a cause of unintentional weight loss", "short bowel syndrome", "short gut|short gut syndrome");  // 2026-12-14 · 1 player · same as short bowel syndrome
+crowdAlias("Name a cause of unintentional weight loss", "medications", "vyvanse|lisdexamfetamine|bupropion|buproprion|wellbutrin");  // 2026-12-14 · 1 player · same as medications
+crowdAlias("Name a cause or risk factor for cleft lip or palate", "maternal infection", "infection");  // 2026-12-14 · 1 player · same as maternal infection
+crowdAlias("Name a choking hazard for a young child", "coins", "pennies|penny");  // 2026-12-14 · 1 player · same as coins
+crowd("Name a chronic disease", 89, "hailey hailey disease|hailey hailey|familial benign chronic pemphigus");  // 2026-12-14 · 1 player · chronic genetic blistering disease
+crowd("Name a classification system or index used in dentistry", 91, "smith and knight tooth wear index|smith and knight|tooth wear index|twi");  // 2026-12-14 · 1 player · standard tooth wear index
+crowd("Name a complete denture term", 85, "nasolabial angle|nasiolabial angle");  // 2026-12-14 · 1 player · used to set anterior teeth / lip support
+crowd("Name a complication of a spinal cord injury", 82, "progressive post traumatic myelomalacic myelopathy|progressive myelomalacia|myelomalacia|pppm");  // 2026-12-14 · 1 player · late SCI complication
+crowdAlias("Name a complication of alcohol use disorder", "marchiafava bignami disease", "marchiafava bigmani|marchiafava bignami");  // 2026-12-14 · 1 player · same as marchiafava bignami disease
+crowd("Name a dementia care strategy", 80, "camouflaging exits|painting over doors|disguising doors|door murals");  // 2026-12-14 · 1 player · exit camouflage reduces exit seeking
+crowd("Name a dental abbreviation or acronym", 92, "lanap|laser assisted new attachment procedure");  // 2026-12-14 · 1 player · periodontal laser procedure
+crowd("Name a dental brand or company", 96, "meisinger|hager and meisinger");  // 2026-12-14 · 1 player · dental bur manufacturer
+crowd("Name a dental brand or company", 96, "vitis|dentaid");  // 2026-12-14 · 1 player · oral care brand (Dentaid)
+crowd("Name a dental instrument", 88, "warwick james elevator|warwick james|warrick james");  // 2026-12-14 · 1 player · exodontia elevator
+crowd("Name a dental laboratory step or term", 91, "festooning|festoon");  // 2026-12-14 · 1 player · denture wax-up gingival contouring
+crowd("Name a dental material", 88, "eucalyptol|eucalyptus oil|euclyptus oil");  // 2026-12-14 · 1 player · gutta-percha solvent
+crowd("Name a dental material", 88, "polycarbonate|polycarbonate crown");  // 2026-12-14 · 1 player · preformed provisional crown material
+crowd("Name a dental organization or professional association", 92, "dental council of new zealand|dcnz");  // 2026-12-14 · 1 player · NZ dental regulator
+crowd("Name a dental procedure", 95, "osteotomy|implant osteotomy");  // 2026-12-14 · 1 player · implant site prep / orthognathic
+crowdAlias("Name a dental public health or research term", "health disparities", "healthcare inequality|health inequality|health inequalities");  // 2026-12-14 · 1 player · same as health disparities
+crowd("Name a dental radiation safety or X-ray physics term", 96, "field of view|fov");  // 2026-12-14 · 1 player · CBCT exposure parameter
+crowd("Name a dental radiation safety or X-ray physics term", 96, "focal trough|image layer");  // 2026-12-14 · 1 player · panoramic imaging physics
+crowd("Name a disorder of puberty or sexual development", 91, "functional hypothalamic amenorrhea|functional hypothalamic amenorrhoea|hypothalamic amenorrhea|fha");  // 2026-12-14 · 1 player · causes delayed puberty/amenorrhea
+crowdAlias("Name a drug for colorectal, stomach, liver or pancreatic cancer", "trifluridine/tipiracil", "tipiracil|trifluridine|trifluradine");  // 2026-12-14 · 1 player · same as trifluridine/tipiracil
+crowd("Name a drug information resource or reference", 82, "newt guidelines|newt");  // 2026-12-14 · 1 player · UK swallowing/administration reference
+crowd("Name a drug information resource or reference", 82, "nice cks|clinical knowledge summaries|cks");  // 2026-12-14 · 1 player · NICE Clinical Knowledge Summaries
+crowd("Name a drug information resource or reference", 82, "nursing central|unbound nursing central");  // 2026-12-14 · 1 player · drug/nursing reference app
+crowd("Name a drug name stem (a suffix or prefix like -pril)", 87, "-rasib|rasib");  // 2026-12-14 · 1 player · RAS inhibitor stem (sotorasib)
+crowdAlias("Name a drug that causes fatigue or weakness", "antihistamines", "loratadine|loratdaine|claritin");  // 2026-12-14 · 1 player · same as antihistamines
+crowdAlias("Name a drug that causes fatigue or weakness", "methotrexate", "mtx");  // 2026-12-14 · 1 player · same as methotrexate
+crowd("Name a drug that causes hair loss", 82, "cladribine|mavenclad");  // 2026-12-14 · 1 player · alopecia in labeling
+crowd("Name a drug that causes hallucinations", 78, "armodafinil|nuvigil|armodafonil");  // 2026-12-14 · 1 player · psychiatric AEs incl hallucinations in label
+crowdAlias("Name a drug that causes hypoglycemia", "insulin", "lantus|insulin glargine|glargine");  // 2026-12-14 · 1 player · same as insulin
+crowd("Name a drug that causes itching", 76, "isotretinoin|accutane|acutane|absorica");  // 2026-12-14 · 1 player · pruritus in labeling
+crowd("Name a drug that comes as a powder for reconstitution", 85, "mycophenolate mofetil|mycophenolate|cellcept");  // 2026-12-14 · 1 player · CellCept oral suspension/IV powder
+crowd("Name a drug that comes as an oral liquid", 85, "amantadine|amantadine syrup");  // 2026-12-14 · 1 player · oral solution available
+crowd("Name a drug that comes as an oral liquid", 85, "phenylephrine|sudafed pe");  // 2026-12-14 · 1 player · children's liquid decongestant
+crowd("Name a drug that must be stored in the refrigerator", 87, "arformoterol|brovana|arfomoterol");  // 2026-12-14 · 1 player · refrigerated storage per label
+crowd("Name a drug that must be stored in the refrigerator", 87, "exparel|liposomal bupivacaine");  // 2026-12-14 · 1 player · refrigerated storage per label
+crowd("Name a drug that must be stored in the refrigerator", 87, "gabapentin oral solution|oral gabapentin|neurontin oral solution");  // 2026-12-14 · 1 player · oral solution refrigerated
+crowd("Name a drug that requires routine lab monitoring", 82, "fezolinetant|veozah");  // 2026-12-14 · 1 player · LFT monitoring (boxed warning)
+crowd("Name a drug that requires routine lab monitoring", 82, "gemcitabine|gemzar");  // 2026-12-14 · 1 player · CBC/LFT/renal monitoring
+crowd("Name a drug that requires routine lab monitoring", 82, "paclitaxel|taxol");  // 2026-12-14 · 1 player · CBC monitoring
+crowd("Name a drug that requires routine lab monitoring", 82, "palopegteriparatide|yorvipath");  // 2026-12-14 · 1 player · serum calcium monitoring
+crowdAlias("Name a drug used in dentistry", "amoxicillin clavulanate", "co-amoxiclav|coamoxiclav");  // 2026-12-14 · 1 player · same as amoxicillin clavulanate
+crowd("Name a drug used in dentistry", 95, "ferric subsulfate|viscostat|astringedent|monsel solution");  // 2026-12-14 · 1 player · hemostatic for retraction
+crowd("Name a drug used in veterinary medicine (pets or livestock)", 84, "alprazolam|xanax");  // 2026-12-14 · 1 player · used for anxiety in dogs/cats
+crowd("Name a drug used in veterinary medicine (pets or livestock)", 84, "etorphine|m99");  // 2026-12-14 · 1 player · large-animal immobilization
+crowd("Name a drug-induced syndrome or named drug reaction (like red man syndrome)", 84, "daptomycin eosinophilic pneumonia|dapto pneumonitis|daptomycin pneumonitis");  // 2026-12-14 · 1 player · labeled named reaction
+crowd("Name a famous person in medical history", 93, "magdi yacoub|magdy yacoub|dr magdy yaqoub|yacoub");  // 2026-12-14 · 1 player · pioneering cardiac surgeon
+crowd("Name a famous person in medical history", 93, "gavriil ilizarov|ilizarov");  // 2026-12-14 · 1 player · Ilizarov apparatus
+crowd("Name a famous person in medical history", 93, "sergei korsakoff|korsakoff|korsakov");  // 2026-12-14 · 1 player · Korsakoff syndrome
+crowd("Name a famous person in medical history", 93, "paul langerhans|langerhans|langerhands");  // 2026-12-14 · 1 player · islets of Langerhans
+crowd("Name a famous person in medical history", 93, "seshagiri mallampati|mallampati");  // 2026-12-14 · 1 player · Mallampati classification
+crowd("Name a famous person in medical history", 93, "j marion sims|marion sims|sims");  // 2026-12-14 · 1 player · father of modern gynecology (controversial)
+crowd("Name a famous person in medical history", 93, "ole worm|olaus wormius");  // 2026-12-14 · 1 player · Wormian bones
+crowd("Name a medication that needs regular lab monitoring", 92, "palopegteriparatide|yorvipath");  // 2026-12-14 · 1 player · serum calcium monitoring
+crowdAlias("Name a skin or soft tissue infection", "gas gangrene", "clostridium perfringens|c perfringens");  // 2026-12-14 · 4 players · same as gas gangrene
+crowdAlias("Name an oral health problem common in older adults", "bone loss", "residual ridge resorption|residual ridge resorbtion");  // 2026-12-14 · 1 player · same as bone loss
+crowdAlias("Name an oral health problem common in older adults", "tooth loss", "teeth falling out");  // 2026-12-14 · 1 player · same as tooth loss
+crowdAlias("Name an oral side effect of a medication", "oral thrush", "thrush");  // 2026-12-14 · 6 players · same as oral thrush
+crowdAlias("Name a food high in iron", "red meat", "meat");  // 2026-12-14 · 5 players · same as red meat
+crowdAlias("Name a medical sign or term named after an animal", "zebra stripe sign", "zebra sign");  // 2026-12-14 · 5 players · same as zebra stripe sign
+crowdAlias("Name a sports injury", "labral tear", "torn labrum|labrum tear");  // 2026-12-14 · 4 players · same as labral tear
+crowdAlias("Name a cause of nausea and vomiting", "bowel obstruction", "sbo");  // 2026-12-14 · 4 players · same as bowel obstruction
+crowd("Name an operative or restorative dentistry term", 74, "bridge|fixed bridge|fixed partial denture");  // 2026-12-14 · 4 players · core restorative prosthesis
+crowdAlias("Name a question on a dental health history form", "smoking", "smoker|are you a smoker");  // 2026-12-14 · 4 players · same as smoking
+crowdAlias("Name a choking hazard for a young child", "small toys", "toy|toys");  // 2026-12-14 · 4 players · same as small toys
+crowd("Name something to teach new parents about newborn care", 77, "feeding frequency|feeding schedule|how often to feed");  // 2026-12-14 · 3 players · standard newborn feeding teaching
+crowdAlias("Name an eye or ENT exam or test", "dilated fundus exam", "eye dilation");  // 2026-12-14 · 3 players · same as dilated fundus exam
+crowdAlias("Name an infection", "ebv", "epstein barr|epstein barr virus");  // 2026-12-14 · 3 players · same as ebv
+crowdAlias("Name something found in a hospital room", "trash can", "dustbin|rubbish bin");  // 2026-12-14 · 3 players · same as trash can
+crowdAlias("Name an autonomic nervous system term", "autonomic dysreflexia", "dysreflexia");  // 2026-12-14 · 3 players · same as autonomic dysreflexia
+crowd("Name an ophthalmologic procedure or eye test", 88, "near point of convergence|convergence|convergence test|npc");  // 2026-12-14 · 3 players · standard orthoptic test
+crowd("Name an over-the-counter medication", 80, "co-codamol|cocodamol|codeine|solpadeine");  // 2026-12-14 · 4 players · OTC codeine combos (UK pharmacy, some US states)
+crowdAlias("Name something to teach new parents about newborn care", "room sharing", "co sleeping|cosleeping|co-sleeping");  // 2026-12-14 · 3 players · same as room sharing
+crowdAlias("Name a type of denture or dental prosthesis", "cast partial", "cobalt chrome|colbalt chrome|cobalt chrome denture|cobalt chromium partial");  // 2026-12-14 · 3 players · same as cast partial
+crowdAlias("Name a urine test or finding on a urinalysis", "urine copper", "copper");  // 2026-12-14 · 3 players · same as urine copper
+crowdAlias("Name a pharmacy job or setting", "retail", "drug store|drugstore");  // 2026-12-14 · 3 players · same as retail
+crowdAlias("Name a symptom of a heart attack", "sense of impending doom", "fear");  // 2026-12-14 · 3 players · same as sense of impending doom
+crowd("Name an operative or restorative dentistry term", 78, "fissure|pits and fissures|pit and fissure");  // 2026-12-14 · 3 players · Black class I pits and fissures
+crowdAlias("Name something that raises your cancer risk", "radiation", "gamma rays|gamma radiation");  // 2026-12-14 · 3 players · same as radiation
+crowd("Name an operating room or surgical term", 92, "graft|grafting");  // 2026-12-14 · 3 players · standard surgical term
+crowdAlias("Name a type of malocclusion", "division 1", "class 2 type 1");  // 2026-12-14 · 3 players · same as division 1
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 83, "cd20");  // 2026-12-14 · 3 players · B-cell tumor antigen, rituximab target
+crowdAlias("Name an age-appropriate toy or play activity for a child", "toy cars", "cars");  // 2026-12-14 · 3 players · same as toy cars
+crowdAlias("Name an oral health problem common in older adults", "oral candidiasis", "candida|pseudomembranous candidosis|pseudomembranous candidiasis");  // 2026-12-14 · 3 players · same as oral candidiasis
+crowdAlias("Name a drug that causes dry mouth", "opioids", "codeine");  // 2026-12-14 · 3 players · same as opioids
+crowdAlias("Name something that raises blood pressure", "exercise", "activity|exertion|physical activity");  // 2026-12-14 · 3 players · same as exercise
+crowdAlias("Name something that raises blood pressure", "cocaine", "crack|crack cocaine");  // 2026-12-14 · 3 players · same as cocaine
+crowdAlias("Name a warning sign of stroke", "face drooping", "droop|drooping");  // 2026-12-14 · 3 players · same as face drooping
+crowdAlias("Name something to teach a patient with diabetes", "wash and dry feet", "dry feet");  // 2026-12-14 · 3 players · same as wash and dry feet
+crowdAlias("Name something measured at a checkup", "vision", "eye exam");  // 2026-12-14 · 3 players · same as vision
+crowdAlias("Name an ophthalmologic procedure or eye test", "fluorescein stain", "fluorescin|fluorescein");  // 2026-12-14 · 3 players · same as fluorescein stain
+crowd("Name an inhaler or asthma/COPD medication", 73, "fostair|beclometasone formoterol|beclomethasone formoterol");  // 2026-12-14 · 3 players · ICS/LABA inhaler (UK)
+crowd("Name an endocrine or reproductive physiology term", 89, "gamete|gametes|gametogenesis");  // 2026-12-14 · 3 players · reproductive physiology term
+crowdAlias("Name a symptom", "flatulence", "gas");  // 2026-12-14 · 3 players · same as flatulence
+crowdAlias("Name an endocrine test", "growth hormone level", "gh");  // 2026-12-14 · 3 players · same as growth hormone level
+crowdAlias("Name an infection", "hand foot and mouth disease", "hand foot mouth|hand foot and mouth");  // 2026-12-14 · 3 players · same as hand foot and mouth disease
+crowdAlias("Name something measured at a checkup", "hemoglobin", "hb");  // 2026-12-14 · 3 players · same as hemoglobin
+crowd("Name an implant surgery or osseointegration term", 71, "bone level implant|bone level");  // 2026-12-14 · 3 players · bone-level vs tissue-level implant design
+crowdAlias("Name a urologic test or procedure", "cystometry", "bladder pressure|bladder pressure test");  // 2026-12-14 · 3 players · same as cystometry
+crowdAlias("Name an infection", "babesiosis", "babesia");  // 2026-12-14 · 3 players · same as babesiosis
+crowd("Name a supportive care drug used with chemotherapy", 71, "atropine");  // 2026-12-14 · 3 players · irinotecan cholinergic syndrome (FDA label)
+crowdAlias("Name a sports injury", "achilles tendon rupture", "achilles tear|achilles tendon tear|torn achilles");  // 2026-12-14 · 3 players · same as achilles tendon rupture
+crowdAlias("Name a workplace hazard for dental professionals", "bites", "biting");  // 2026-12-14 · 3 players · same as bites
+crowdAlias("Name a salivary gland disorder", "sialolithiasis", "blockage|salivary duct obstruction|duct obstruction");  // 2026-12-14 · 3 players · same as sialolithiasis
+crowdAlias("Name a workplace hazard for dental professionals", "chemical exposure", "acid|acid burn|chemical burn");  // 2026-12-14 · 3 players · same as chemical exposure
+crowdAlias("Name a cause of a lung nodule, mass or cavity", "lung abscess", "abscess");  // 2026-12-14 · 3 players · same as lung abscess
+crowdAlias("Name something that raises your cancer risk", "processed meat", "bacon");  // 2026-12-14 · 3 players · same as processed meat
+crowdAlias("Name something in a first aid kit", "emergency blanket", "blanket|hypothermia blanket|foil blanket");  // 2026-12-14 · 3 players · same as emergency blanket

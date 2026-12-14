@@ -10508,3 +10508,4 @@ crowdAlias("Name a workplace hazard for dental professionals", "chemical exposur
 crowdAlias("Name a cause of a lung nodule, mass or cavity", "lung abscess", "abscess");  // 2026-12-14 · 3 players · same as lung abscess
 crowdAlias("Name something that raises your cancer risk", "processed meat", "bacon");  // 2026-12-14 · 3 players · same as processed meat
 crowdAlias("Name something in a first aid kit", "emergency blanket", "blanket|hypothermia blanket|foil blanket");  // 2026-12-14 · 3 players · same as emergency blanket
+crowdAlias("Name an eye or ENT exam or test", "tonometry", "eye pressure|eye pressure test");  // 2026-12-14 · 3 players · same as tonometry

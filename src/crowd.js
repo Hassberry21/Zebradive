@@ -10687,3 +10687,186 @@ crowdAlias("Name a symptom of diabetes", "acanthosis nigricans", "nigricans");  
 crowdAlias("Name a bedside procedure", "pleurx catheter", "intrapleural catheter|indwelling pleural catheter");  // 2026-12-15 · 1 player · same as pleurx catheter
 crowdAlias("Name a bedside procedure", "iv placement", "iv catheter|peripheral iv catheter");  // 2026-12-15 · 1 player · same as iv placement
 crowdAlias("Name a medical ethics or legal concept", "dnr", "durable dnr");  // 2026-12-15 · 1 player · same as dnr
+crowdAlias("Name a cause of dizziness or vertigo", "vestibular schwannoma", "schwannoma");  // 2026-12-16 · 7 players · same as vestibular schwannoma
+crowdAlias("Name a symptom of an eating disorder", "dental erosion", "tooth decay|dental decay");  // 2026-12-16 · 6 players · same as dental erosion
+crowdAlias("Name a cause of dizziness or vertigo", "tumor", "glioblastoma|gbm");  // 2026-12-16 · 6 players · same as tumor
+crowdAlias("Name a food high in saturated fat or cholesterol", "red meat", "meat");  // 2026-12-16 · 6 players · same as red meat
+crowdAlias("Name a risk factor for preterm labor", "advanced maternal age", "age|maternal age");  // 2026-12-16 · 6 players · same as advanced maternal age
+crowdAlias("Name a symptom of an eating disorder", "weight fluctuations", "weight gain");  // 2026-12-16 · 6 players · same as weight fluctuations
+crowdAlias("Name a symptom of COPD", "shortness of breath", "sob");  // 2026-12-16 · 5 players · same as shortness of breath
+crowdAlias("Name a neurological disorder", "functional neurological disorder", "pnes|psychogenic nonepileptic seizures");  // 2026-12-16 · 5 players · same as functional neurological disorder
+crowdAlias("Name a cause of dizziness or vertigo", "inner ear infection", "ear infection");  // 2026-12-16 · 5 players · same as inner ear infection
+crowd("Name a dental hygiene instrumentation term", 75, "pmpr|professional mechanical plaque removal");  // 2026-12-16 · 5 players · standard periodontal instrumentation term
+crowdAlias("Name a drug for smoking cessation or addiction treatment", "nicotine lozenge", "lozenge");  // 2026-12-16 · 4 players · same as nicotine lozenge
+crowdAlias("Name a symptom of Parkinson disease", "postural instability", "unsteady gait|unstable gait");  // 2026-12-16 · 4 players · same as postural instability
+crowdAlias("Name a cause of dizziness or vertigo", "head trauma", "trauma");  // 2026-12-16 · 4 players · same as head trauma
+crowd("Name an anatomical variant (a normal variation in anatomy)", 77, "heterochromia|heterochromia iridis");  // 2026-12-16 · 4 players · benign congenital variant
+crowdAlias("Name a urologic test or procedure", "renal ultrasound", "ultrasound");  // 2026-12-16 · 3 players · same as renal ultrasound
+crowdAlias("Name a cause of anion gap metabolic acidosis", "lactic acidosis", "hypoxia|tissue hypoxia");  // 2026-12-16 · 3 players · same as lactic acidosis
+crowdAlias("Name an electrolyte imbalance", "hypokalemia", "potassium deficiency");  // 2026-12-16 · 3 players · same as hypokalemia
+crowdAlias("Name a type of dental X-ray or imaging", "lateral oblique", "oblique");  // 2026-12-16 · 3 players · same as lateral oblique
+crowdAlias("Name a type of IV fluid", "normal saline", "nss");  // 2026-12-16 · 3 players · same as normal saline
+crowdAlias("Name a medical document or form", "hipaa authorization", "release form|release of information form");  // 2026-12-16 · 3 players · same as hipaa authorization
+crowdAlias("Name a way to prevent cavities", "fluoride toothpaste", "toothpaste");  // 2026-12-16 · 3 players · same as fluoride toothpaste
+crowdAlias("Name a fixed prosthodontics term", "occlusal registration", "jaw reg|jaw registration");  // 2026-12-16 · 3 players · same as occlusal registration
+crowdAlias("Name a drug for smoking cessation or addiction treatment", "nicotine gum", "gum");  // 2026-12-16 · 3 players · same as nicotine gum
+crowdAlias("Name a vascular surgery procedure", "vein stripping", "varicose vein removal");  // 2026-12-16 · 3 players · same as vein stripping
+crowdAlias("Name a type of dental X-ray or imaging", "panoramic", "pan");  // 2026-12-16 · 3 players · same as panoramic
+crowdAlias("Name a way to promote sleep in a patient", "dim the lights", "lights off");  // 2026-12-16 · 3 players · same as dim the lights
+crowdAlias("Name a complication of obesity", "heart disease", "cad|coronary artery disease");  // 2026-12-16 · 3 players · same as heart disease
+crowdAlias("Name a white or red lesion of the mouth", "thermal burn", "burn");  // 2026-12-16 · 3 players · same as thermal burn
+crowdAlias("Name a fixed prosthodontics term", "vertical dimension of occlusion", "ovd|occlusal vertical dimension");  // 2026-12-16 · 3 players · same as vertical dimension of occlusion
+crowdAlias("Name a transfusion medicine term or blood product", "rh factor", "rhesus");  // 2026-12-16 · 3 players · same as rh factor
+crowdAlias("Name a lip condition", "lip swelling", "swelling");  // 2026-12-16 · 3 players · same as lip swelling
+crowdAlias("Name a workplace hazard for dental professionals", "hiv", "aids");  // 2026-12-16 · 3 players · same as hiv
+crowdAlias("Name a treatment for gum disease", "gum graft", "periodontal graft");  // 2026-12-16 · 3 players · same as gum graft
+crowdAlias("Name an eye or ENT exam or test", "air puff tonometry", "puff");  // 2026-12-16 · 3 players · same as air puff tonometry
+crowdAlias("Name a drug that causes SIADH", "tricyclic antidepressants", "tca|tcas");  // 2026-12-16 · 3 players · same as tricyclic antidepressants
+crowdAlias("Name a transfusion medicine term or blood product", "rhogam", "rho|rho d immune globulin");  // 2026-12-16 · 3 players · same as rhogam
+crowdAlias("Name an environmental or wilderness injury or illness", "tick bite", "lone star tick");  // 2026-12-16 · 3 players · same as tick bite
+crowdAlias("Name a vaccine-preventable disease", "plague", "yersinia");  // 2026-12-16 · 3 players · same as plague
+crowdAlias("Name an endocrine test", "trh stimulation test", "trh");  // 2026-12-16 · 3 players · same as trh stimulation test
+crowdAlias("Name a sedation or anesthesia term used in dentistry", "epinephrine", "adrenaline");  // 2026-12-16 · 3 players · same as epinephrine
+crowdAlias("Name an endocrine test", "thyroid function tests", "thyroid test");  // 2026-12-16 · 3 players · same as thyroid function tests
+crowdAlias("Name a symptom of an eating disorder", "lanugo", "hair growth");  // 2026-12-16 · 3 players · same as lanugo
+crowdAlias("Name an eye disease or condition", "herpes zoster ophthalmicus", "shingles");  // 2026-12-16 · 3 players · same as herpes zoster ophthalmicus
+crowdAlias("Name a workplace hazard for dental professionals", "legionella", "waterlines|dental unit waterlines");  // 2026-12-16 · 3 players · same as legionella
+crowdAlias("Name a risk factor for type 2 diabetes", "obesity", "fat");  // 2026-12-16 · 3 players · same as obesity
+crowdAlias("Name an EEG, EMG, nerve conduction or sleep study term or finding", "electrographic seizure", "seizure");  // 2026-12-16 · 3 players · same as electrographic seizure
+crowdAlias("Name a vaccine", "bcg", "tb|tb vaccine");  // 2026-12-16 · 3 players · same as bcg
+crowdAlias("Name a warning sign of oral cancer", "red patch", "redness");  // 2026-12-16 · 3 players · same as red patch
+crowdAlias("Name a bacterium that causes disease in humans", "staphylococcus aureus", "staff");  // 2026-12-16 · 3 players · same as staphylococcus aureus
+crowdAlias("Name an eye or ENT exam or test", "ocular ultrasound", "ultrasound");  // 2026-12-16 · 3 players · same as ocular ultrasound
+crowdAlias("Name a classification system or index used in dentistry", "asa classification", "asa");  // 2026-12-16 · 3 players · same as asa classification
+crowdAlias("Name an environmental or wilderness injury or illness", "rocky mountain spotted fever", "rocky mountain fever");  // 2026-12-16 · 3 players · same as rocky mountain spotted fever
+crowdAlias("Name a symptom of an eating disorder", "weight loss", "skinny");  // 2026-12-16 · 3 players · same as weight loss
+crowdAlias("Name a cause of facial asymmetry", "facial surgery", "surgery");  // 2026-12-16 · 3 players · same as facial surgery
+crowdAlias("Name a patient safety or quality improvement term", "six sigma", "sigma");  // 2026-12-16 · 3 players · same as six sigma
+crowd("Name a cause of eosinophilia", 62, "hiv|aids");  // 2026-12-16 · 6 players · HIV is a recognized cause of eosinophilia
+crowd("Name a cause of sore throat", 45, "throat trauma|trauma");  // 2026-12-16 · 3 players · mechanical/thermal throat injury
+crowd("Name a vascular surgery procedure", 86, "port placement|port|chemo port|port a cath");  // 2026-12-16 · 3 players · vascular access procedure
+crowd("Name a type of dental X-ray or imaging", 91, "pa mandible|posteroanterior mandible|pa mandible view");  // 2026-12-16 · 3 players · standard OMFS radiographic view
+crowd("Name a preventive screening test", 94, "bpe|basic periodontal examination");  // 2026-12-16 · 3 players · periodontal screening
+crowd("Name a transplant medicine or transplant immunology term", 82, "methotrexate");  // 2026-12-16 · 3 players · GVHD prophylaxis in transplant
+crowd("Name an endocrine or reproductive physiology term", 89, "melatonin");  // 2026-12-16 · 3 players · pineal hormone
+crowd("Name a sedation or anesthesia term used in dentistry", 82, "procaine|novocaine|novacaine|novacane");  // 2026-12-16 · 3 players · ester local anesthetic
+crowd("Name an endodontic term", 89, "pulp vitality test|pulp vitality|vitality testing");  // 2026-12-16 · 3 players · endodontic diagnostic
+crowd("Name a prodrug", 67, "tamoxifen");  // 2026-12-16 · 3 players · activated to endoxifen by CYP2D6
+crowd("Name a type of dental X-ray or imaging", 91, "parallax technique|parallax|slob rule|tube shift technique");  // 2026-12-16 · 3 players · localization technique
+crowd("Name a fixed prosthodontics term", 81, "intaglio surface|intaglio");  // 2026-12-16 · 4 players · fitting surface of a restoration
+crowd("Name an anesthesia technique, airway device or nerve block", 82, "king airway|king lt|king laryngeal tube|king");  // 2026-12-16 · 4 players · supraglottic airway
+crowd("Name a nephrotoxic drug", 67, "indomethacin");  // 2026-12-16 · 3 players · NSAID nephrotoxicity
+crowd("Name an environmental or wilderness injury or illness", 92, "splinter|splinters");  // 2026-12-16 · 3 players · wilderness foreign body
+crowdAlias("Name a body cavity or anatomical space", "subarachnoid space", "intrathecal|intrathecal space");  // 2026-12-16 · 1 player · same as subarachnoid space
+crowdAlias("Name a cause of abdominal pain", "polycystic kidney disease", "adpkd");  // 2026-12-16 · 1 player · same as polycystic kidney disease
+crowdAlias("Name a cause of abdominal pain", "carcinoid tumor", "carcinoid syndrome");  // 2026-12-16 · 1 player · same as carcinoid tumor
+crowdAlias("Name a cause of abdominal pain", "hirschsprung disease", "hirschprungs");  // 2026-12-16 · 1 player · same as hirschsprung disease
+crowdAlias("Name a cause of abdominal pain", "toxic megacolon", "megacolon");  // 2026-12-16 · 1 player · same as toxic megacolon
+crowdAlias("Name a cause of abdominal pain", "mesenteric adenitis", "mesenteric lymphadenitis");  // 2026-12-16 · 1 player · same as mesenteric adenitis
+crowdAlias("Name a cause of abdominal pain", "gastric outlet obstruction", "pyloric outflow obstruction");  // 2026-12-16 · 1 player · same as gastric outlet obstruction
+crowdAlias("Name a cause of abdominal pain", "ectopic pregnancy", "ruptured ectopic");  // 2026-12-16 · 1 player · same as ectopic pregnancy
+crowdAlias("Name a cause of dizziness or vertigo", "bppv", "bvpp");  // 2026-12-16 · 1 player · same as bppv
+crowdAlias("Name a cause of dizziness or vertigo", "bppv", "crystals|crystal|ear crystals");  // 2026-12-16 · 1 player · same as bppv
+crowdAlias("Name a cause of dizziness or vertigo", "acoustic neuroma", "vestibulococlear tumor|vestibulocochlear tumor");  // 2026-12-16 · 1 player · same as acoustic neuroma
+crowdAlias("Name a cause of dizziness or vertigo", "superior canal dehiscence", "superior semicircular canal dehiscence|superior semi circular canal dehisnce|superior semicircular canal dehiscense");  // 2026-12-16 · 1 player · same as superior canal dehiscence
+crowdAlias("Name a cause of dizziness or vertigo", "perilymph fistula", "perilymphatic fistula");  // 2026-12-16 · 1 player · same as perilymph fistula
+crowdAlias("Name a cause of dizziness or vertigo", "medications", "digoxin");  // 2026-12-16 · 1 player · same as medications
+crowdAlias("Name a cause of dizziness or vertigo", "medications", "buspirone");  // 2026-12-16 · 1 player · same as medications
+crowdAlias("Name a cause of dizziness or vertigo", "blood loss", "hemorrhagic shock");  // 2026-12-16 · 1 player · same as blood loss
+crowdAlias("Name a cause of itching (pruritus)", "bug bites", "chiggers");  // 2026-12-16 · 1 player · same as bug bites
+crowdAlias("Name a cause of taste changes", "dry mouth", "hyposalivation");  // 2026-12-16 · 1 player · same as dry mouth
+crowdAlias("Name a cause of vaginitis or vaginal discharge", "foreign body", "foreign object");  // 2026-12-16 · 1 player · same as foreign body
+crowdAlias("Name a component or function of saliva", "serous saliva", "serrous");  // 2026-12-16 · 1 player · same as serous saliva
+crowdAlias("Name a component or function of saliva", "antimicrobial", "remove germs");  // 2026-12-16 · 1 player · same as antimicrobial
+crowdAlias("Name a controlled substance", "fentanyl", "fentylal");  // 2026-12-16 · 1 player · same as fentanyl
+crowdAlias("Name a dental hygiene instrumentation term", "gracey 11 12", "11-12|11 12");  // 2026-12-16 · 1 player · same as gracey 11 12
+crowdAlias("Name a drug for smoking cessation or addiction treatment", "nicotine lozenge", "lozenge");  // 2026-12-16 · 1 player · same as nicotine lozenge
+crowdAlias("Name a drug for thyroid disease", "propylthiouracil", "propyluracil");  // 2026-12-16 · 1 player · same as propylthiouracil
+crowdAlias("Name a dental laboratory step or term", "lab prescription", "lab card");  // 2026-12-16 · 1 player · same as lab prescription
+crowdAlias("Name a fixed prosthodontics term", "path of insertion", "draw");  // 2026-12-16 · 1 player · same as path of insertion
+crowdAlias("Name a food high in carbohydrates", "cake", "angel food cake");  // 2026-12-16 · 1 player · same as cake
+crowdAlias("Name a food high in carbohydrates", "cereal", "rice crispy|rice krispies");  // 2026-12-16 · 1 player · same as cereal
+crowdAlias("Name a food high in carbohydrates", "bread", "rye|rye bread");  // 2026-12-16 · 1 player · same as bread
+crowdAlias("Name a food high in carbohydrates", "bread", "toast");  // 2026-12-16 · 1 player · same as bread
+crowdAlias("Name a genetic or molecular lab technique", "western blot", "western blotting");  // 2026-12-16 · 1 player · same as western blot
+crowdAlias("Name a healthcare profession", "nurse practitioner", "anp");  // 2026-12-16 · 1 player · same as nurse practitioner
+crowdAlias("Name a heart condition", "arrhythmia", "arytmia");  // 2026-12-16 · 1 player · same as arrhythmia
+crowdAlias("Name a lip condition", "lip incompetence", "incompetance");  // 2026-12-16 · 1 player · same as lip incompetence
+crowdAlias("Name a medical imaging test", "ct", "abdominal ct");  // 2026-12-16 · 1 player · same as ct
+crowdAlias("Name a medical sign or term named after an animal", "buffalo hump", "buffalo neck");  // 2026-12-16 · 1 player · same as buffalo hump
+crowdAlias("Name a neurological disorder", "guillain barre", "gullen barre syndrome");  // 2026-12-16 · 1 player · same as guillain barre
+crowdAlias("Name a neurological disorder", "wernicke encephalopathy", "korsakof psychosis|korsakoff psychosis");  // 2026-12-16 · 1 player · same as wernicke encephalopathy
+crowdAlias("Name a patient safety or quality improvement term", "readmission rate", "readmit rate");  // 2026-12-16 · 1 player · same as readmission rate
+crowdAlias("Name a periodontal term or condition", "primary herpetic gingivostomatitis", "gingivostomatitis");  // 2026-12-16 · 1 player · same as primary herpetic gingivostomatitis
+crowdAlias("Name a pharmacy insurance or billing term", "submission clarification code", "clarification code");  // 2026-12-16 · 1 player · same as submission clarification code
+crowdAlias("Name a phrase or idiom involving teeth or the mouth", "like pulling teeth", "pulling teeth");  // 2026-12-16 · 1 player · same as like pulling teeth
+crowdAlias("Name a question on a dental health history form", "smoking", "how many cigarettes");  // 2026-12-16 · 1 player · same as smoking
+crowdAlias("Name a question on a dental health history form", "smoking", "reverse smoking");  // 2026-12-16 · 1 player · same as smoking
+crowdAlias("Name a risk factor for falls", "neuropathy", "guillain barre");  // 2026-12-16 · 1 player · same as neuropathy
+crowdAlias("Name a risk factor for falls", "weakness", "myasthenia gravis");  // 2026-12-16 · 1 player · same as weakness
+crowdAlias("Name a risk factor for type 2 diabetes", "high blood pressure", "blood pressure");  // 2026-12-16 · 1 player · same as high blood pressure
+crowdAlias("Name a risk factor for type 2 diabetes", "high cholesterol", "hyperlipedima|hyperlipidemia");  // 2026-12-16 · 1 player · same as high cholesterol
+crowdAlias("Name a risk factor for type 2 diabetes", "physical inactivity", "immobility");  // 2026-12-16 · 1 player · same as physical inactivity
+crowdAlias("Name a sedation or anesthesia term used in dentistry", "intraligamentary injection", "intra ligmantry");  // 2026-12-16 · 1 player · same as intraligamentary injection
+crowdAlias("Name a side effect of antidepressants", "sweating", "hyperhidrosis");  // 2026-12-16 · 1 player · same as sweating
+crowdAlias("Name a side effect of antidepressants", "sexual dysfunction", "impotence");  // 2026-12-16 · 1 player · same as sexual dysfunction
+crowdAlias("Name a side effect of antidepressants", "drowsiness", "sleepy");  // 2026-12-16 · 1 player · same as drowsiness
+crowdAlias("Name a structure in the neck", "cervical vertebrae", "vertebrae");  // 2026-12-16 · 1 player · same as cervical vertebrae
+crowdAlias("Name a sports injury", "sprained ankle", "deltoid ligament rupture|deltoid ligament sprain");  // 2026-12-16 · 1 player · same as sprained ankle
+crowdAlias("Name a surgical procedure", "intramedullary nailing", "medullary nail insertion");  // 2026-12-16 · 1 player · same as intramedullary nailing
+crowdAlias("Name a symptom of Parkinson disease", "shuffling gait", "gait disturbances|gait disturbance");  // 2026-12-16 · 1 player · same as shuffling gait
+crowdAlias("Name a symptom of Parkinson disease", "shuffling gait", "slow walk");  // 2026-12-16 · 1 player · same as shuffling gait
+crowdAlias("Name a symptom of Parkinson disease", "postural instability", "unstable gait");  // 2026-12-16 · 1 player · same as postural instability
+crowdAlias("Name a symptom or complication of inflammatory bowel disease", "fecal incontinence", "involuntary bowel movements");  // 2026-12-16 · 1 player · same as fecal incontinence
+crowdAlias("Name a type of bone fracture", "tibial tubercle fracture", "teibial tuberosity|tibial tuberosity");  // 2026-12-16 · 1 player · same as tibial tubercle fracture
+crowdAlias("Name a white or red lesion of the mouth", "oral submucous fibrosis", "submucosa fibrosis");  // 2026-12-16 · 1 player · same as oral submucous fibrosis
+crowdAlias("Name a white or red lesion of the mouth", "lichen planus", "wikhams striae|wickham striae");  // 2026-12-16 · 1 player · same as lichen planus
+crowdAlias("Name an eye disease or condition", "crossed eyes", "boss eyed");  // 2026-12-16 · 1 player · same as crossed eyes
+crowdAlias("Name an endodontic term", "cracked tooth", "tooth fracture");  // 2026-12-16 · 1 player · same as cracked tooth
+crowdAlias("Name an oral or dental condition", "cold sore", "oral herpes");  // 2026-12-16 · 1 player · same as cold sore
+crowdAlias("Name an oral or dental condition", "fusion", "fused tooth");  // 2026-12-16 · 1 player · same as fusion
+crowdAlias("Name something that weakens the immune system", "diGeorge syndrome", "thmyic aplasia|thymic aplasia");  // 2026-12-16 · 1 player · same as diGeorge syndrome
+crowdAlias("Name an opportunistic infection", "mucormycosis", "murcyomiosis");  // 2026-12-16 · 1 player · same as mucormycosis
+crowd("Name a cause of abdominal pain", 90, "wilms tumor|wilms tumour|nephroblastoma");  // 2026-12-16 · 2 players · pediatric abdominal mass with pain
+crowd("Name a cause of abdominal pain", 94, "splenic rupture|ruptured spleen");  // 2026-12-16 · 1 player · surgical cause of abdominal pain
+crowd("Name a cause of abdominal pain", 94, "ileus|paralytic ileus");  // 2026-12-16 · 1 player · pain and distension
+crowd("Name a cause of dehydration", 71, "insensible losses|insensible loss|insensible water loss");  // 2026-12-16 · 1 player · unreplaced insensible losses
+crowd("Name a clinical scoring system or decision rule", 94, "hay-ison criteria|hay ison");  // 2026-12-16 · 1 player · BV Gram stain grading
+crowd("Name a clinical scoring system or decision rule", 94, "virsta score|virsta");  // 2026-12-16 · 1 player · S aureus endocarditis risk score
+crowd("Name a healthcare profession", 97, "epileptologist|epileptoligist");  // 2026-12-16 · 1 player · neurology subspecialist
+crowd("Name a healthcare profession", 97, "urogynecologist|urogyencologist|urogynaecologist");  // 2026-12-16 · 1 player · FPMRS subspecialist
+crowd("Name a hormone", 92, "fgf19|fibroblast growth factor 19");  // 2026-12-16 · 1 player · ileal enterokine
+crowd("Name a fascia, membrane or connective tissue covering in the body", 93, "bicipital aponeurosis|bicep aponeurosis|lacertus fibrosus");  // 2026-12-16 · 1 player · forearm fascia
+crowd("Name a medical device or supply sold in a pharmacy", 82, "glucose tablets|glucose tablts|glucose tabs");  // 2026-12-16 · 1 player · OTC hypoglycemia treatment
+crowd("Name a medical ethics or legal concept", 94, "guardianship|guardian|legal guardian");  // 2026-12-16 · 1 player · legal decision-maker
+crowd("Name a medical ethics or legal concept", 94, "conservatorship");  // 2026-12-16 · 1 player · court-appointed management
+crowd("Name a common reason for a primary care visit", 97, "dyspepsia|indigestion");  // 2026-12-16 · 1 player · common office complaint
+crowd("Name a sign of low calcium", 85, "erb sign|erbs sign");  // 2026-12-16 · 1 player · motor nerve hyperexcitability
+crowd("Name a side effect of long-term corticosteroids", 85, "central serous chorioretinopathy|cscr|csr");  // 2026-12-16 · 1 player · steroid-associated
+crowd("Name a teratogen", 89, "paroxetine|paxil");  // 2026-12-16 · 1 player · cardiac malformation risk
+crowd("Name a teratogen", 89, "trimethoprim");  // 2026-12-16 · 1 player · folate antagonist
+crowd("Name a normal physiologic change of aging", 81, "decreased reflexes|diminished reflexes|decreased ankle reflexes");  // 2026-12-16 · 1 player · reduced ankle jerks with age
+crowd("Name a part of a head-to-toe assessment", 82, "pronator drift");  // 2026-12-16 · 1 player · neuro exam
+crowd("Name a part of a head-to-toe assessment", 82, "cardinal fields of gaze|cardinal gaze");  // 2026-12-16 · 1 player · eye exam
+crowd("Name a part of the eye", 93, "amacrine cells|amacrine");  // 2026-12-16 · 1 player · retinal interneurons
+crowd("Name a part or layer of the skin", 92, "pilosebaceous unit|pilosebacous unit");  // 2026-12-16 · 1 player · follicle+gland
+crowd("Name a part of the heart", 97, "left fibrous trigone|left fiborus trigone");  // 2026-12-16 · 1 player · cardiac skeleton
+crowd("Name a part of the brain", 97, "inferior salivatory nucleus|inferior salivary nuclei|inferior salivatory nuclei");  // 2026-12-16 · 1 player · medullary CN IX nucleus
+crowd("Name a muscle or musculoskeletal physiology term", 94, "serratus anterior");  // 2026-12-16 · 1 player · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "tibialis anterior");  // 2026-12-16 · 1 player · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "palmaris longus");  // 2026-12-16 · 1 player · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "erector spinae");  // 2026-12-16 · 1 player · muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "genioglossus");  // 2026-12-16 · 1 player · muscle
+crowd("Name a prodrug", 84, "candesartan|candesartan cilexetil|candesarten");  // 2026-12-16 · 1 player · ester prodrug
+crowd("Name a prodrug", 84, "pretomanid");  // 2026-12-16 · 1 player · activated by Ddn
+crowd("Name a photosensitizing drug", 85, "omadacycline|nuzyra");  // 2026-12-16 · 1 player · tetracycline-class photosensitivity
+crowd("Name a drug that interacts with grapefruit juice", 76, "suzetrigine|journavx|suzetragine");  // 2026-12-16 · 1 player · label: avoid grapefruit
+crowd("Name a drug that interacts with alcohol", 80, "clonidine");  // 2026-12-16 · 1 player · label: potentiates alcohol CNS depression
+crowd("Name a stage of labor or labor and delivery term", 81, "multigravida");  // 2026-12-16 · 1 player · OB term
+crowd("Name a piece of equipment in a dental office", 95, "papoose board|papoose");  // 2026-12-16 · 1 player · pediatric stabilization
+crowd("Name a piece of equipment in a dental office", 95, "rongeur");  // 2026-12-16 · 1 player · bone instrument
+crowd("Name a surgical procedure", 94, "lymph node biopsy|lymph node bioppsy");  // 2026-12-16 · 1 player · procedure
+crowd("Name a surgical procedure", 94, "mandibulectomy");  // 2026-12-16 · 1 player · procedure
+crowd("Name a reason people visit the dentist", 95, "food impaction");  // 2026-12-16 · 1 player · common complaint
+crowd("Name a reason people visit the dentist", 95, "supernumerary teeth|supernumary teeth");  // 2026-12-16 · 1 player · common referral
+crowd("Name a neurological disorder", 94, "septo-optic dysplasia|septo optic dysplasia|de morsier syndrome");  // 2026-12-16 · 1 player · neurodevelopmental malformation

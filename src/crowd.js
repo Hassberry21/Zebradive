@@ -11034,3 +11034,143 @@ crowdAlias("Name a surgical procedure", "dacryocystorhinostomy", "dacrocystotemy
 crowdAlias("Name a symptom of lupus", "fatigue", "lethargy");  // 2026-12-17 · 1 player · same
 crowdAlias("Name a symptom of multiple sclerosis", "breathing problems", "respiratory distress");  // 2026-12-17 · 1 player · same
 crowdAlias("Name an over-the-counter medication", "aspirin", "asa");  // 2026-12-17 · 1 player · abbreviation
+
+// ===== 2026-12-18 nightly review =====
+crowdAlias("Name a bacterium that causes disease in humans", "e coli", "ecolo");  // 2026-12-18 · 2 players · misspelling
+crowdAlias("Name a barrier to communication or a nontherapeutic response", "asking why questions", "why");  // 2026-12-18 · 2 players · same thing
+crowdAlias("Name a bedside procedure", "intraosseous line", "io");  // 2026-12-18 · 2 players · abbreviation
+crowdAlias("Name a bedside procedure", "bedside echo", "echo");  // 2026-12-18 · 2 players · same thing
+crowdAlias("Name a bedside procedure", "fingerstick glucose", "glucose");  // 2026-12-18 · 2 players · same thing
+crowdAlias("Name a bedside procedure", "nasolaryngoscopy", "laryngoscopy|flexible laryngoscopy");  // 2026-12-18 · 2 players · bedside ENT scope
+crowdAlias("Name a biopsy or tissue sampling procedure", "nail biopsy", "nail matrix biopsy");  // 2026-12-18 · 2 players · nail biopsy subtype
+crowdAlias("Name a birth control method", "depo provera", "injection|birth control shot|birth control injection");  // 2026-12-18 · 2 players · the contraceptive injection
+crowdAlias("Name a body fluid or secretion", "pus", "purulence");  // 2026-12-18 · 2 players · same thing
+crowdAlias("Name a body fluid or secretion", "cerebrospinal fluid", "brain fluid");  // 2026-12-18 · 2 players · plain English
+crowdAlias("Name a body fluid or secretion", "menstrual blood", "period");  // 2026-12-18 · 2 players · plain English
+crowdAlias("Name a body part that comes in pairs", "glutes", "gluteus maximus");  // 2026-12-18 · 2 players · same thing
+crowdAlias("Name a cause of difficulty swallowing", "enlarged left atrium", "cardiomegaly|atrial enlargement");  // 2026-12-18 · 3 players · LA enlargement compresses esophagus
+crowdAlias("Name a cause of difficulty swallowing", "esophageal cancer", "scc|squamous cell carcinoma|esophageal squamous cell carcinoma");  // 2026-12-18 · 7 players · main esophageal cancer type
+crowdAlias("Name a cause of difficulty swallowing", "thyroid cancer", "thyroid tumour|thyroid tumor");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a cause of difficulty swallowing", "acid reflux", "refluks");  // 2026-12-18 · 1 player · misspelling
+crowdAlias("Name a cause of difficulty swallowing", "neck surgery", "thyroidectomy|thyroid surgery");  // 2026-12-18 · 3 players · post-thyroidectomy dysphagia
+crowdAlias("Name a cause of facial swelling", "odontogenic keratocyst", "kerotycyst|keratocyst");  // 2026-12-18 · 1 player · misspelling
+crowdAlias("Name a cause of facial swelling", "wisdom tooth extraction", "wisdom teeth removal");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a cause of jaw or facial pain", "paroxysmal hemicrania", "hemicranial");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a cause of jaw or facial pain", "tmj osteoarthritis", "osteoarthritis");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a cause of pancytopenia", "visceral leishmaniasis", "leishmaniasis");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name a cause of pancytopenia", "chemotherapy", "doxorubicin");  // 2026-12-18 · 1 player · chemo drug
+crowdAlias("Name a cause of pancytopenia", "myelodysplastic syndrome", "myelodysplasia");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a cause of trismus", "inferior alveolar nerve block", "idb|inferior dental block");  // 2026-12-18 · 4 players · UK abbreviation
+crowdAlias("Name a cause of trismus", "hematoma", "submasseteric bleed");  // 2026-12-18 · 1 player · post-injection hematoma
+crowdAlias("Name a complication of pregnancy", "miscarriage", "abortion|spontaneous abortion");  // 2026-12-18 · 3 players · medical term for miscarriage
+crowdAlias("Name a complication of pregnancy", "sheehan syndrome", "hypopituatism|postpartum hypopituitarism|hypopituitarism");  // 2026-12-18 · 1 player · Sheehan = postpartum hypopituitarism
+crowdAlias("Name a complication of pregnancy", "anemia in pregnancy", "iron deficiency|iron deficiency anemia");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a complication of pregnancy", "pruritic urticarial papules and plaques of pregnancy", "pruritic eruption|polymorphic eruption of pregnancy");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a complication of pregnancy", "cesarean scar pregnancy", "scad implantation|scar implantation");  // 2026-12-18 · 2 players · same thing
+crowdAlias("Name a complication of pregnancy", "cerebral venous sinus thrombosis", "cerebral sinus thrombosis");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a drug given by intramuscular (IM) injection", "epinephrine", "epi");  // 2026-12-18 · 4 players · abbreviation
+crowdAlias("Name a vasopressor or ICU drip", "epinephrine", "epi");  // 2026-12-18 · 3 players · abbreviation
+crowdAlias("Name a drug that commonly causes drowsiness", "opioids", "tapentadol|opana|opana er|oxymorphone");  // 2026-12-18 · 5 players · opioid
+crowdAlias("Name a food high in folate", "fortified cereal", "cereal");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a food high in oxalate", "swiss chard", "chard");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a food to avoid during pregnancy", "alcohol", "tequila");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a head and neck embryology term", "tooth bud", "tooth germ");  // 2026-12-18 · 4 players · same structure
+crowdAlias("Name a law or equation of physiology", "henderson hasselbalch equation", "hennselbach");  // 2026-12-18 · 1 player · misspelling
+crowdAlias("Name a law or equation of physiology", "frank starling law", "starling mechanism");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a law or equation of physiology", "cardiac output equation", "co=sv * hr|co = sv x hr");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a medical ethics or legal concept", "dnr", "do not resucitate|do not resuscitate");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a nephrotoxic drug", "nsaids", "ketorlac|ketorolac");  // 2026-12-18 · 1 player · NSAID
+crowdAlias("Name a part of the reproductive system", "seminiferous tubules", "semiferous");  // 2026-12-18 · 1 player · misspelling
+crowdAlias("Name a part of the reproductive system", "appendix testis", "hydatid of morgagni");  // 2026-12-18 · 1 player · eponym
+crowdAlias("Name a part of the reproductive system", "oocyte", "primary ovum|primary oocyte");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a pharmacy law or regulation", "usp 797", "797");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name a pharmacy law or regulation", "schedule ii", "c2|cii");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name a pharmacy law or regulation", "controlled substances act", "controled");  // 2026-12-18 · 1 player · misspelling
+crowdAlias("Name a sign of pregnancy", "breast tenderness", "tender breasts");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name a sign of pregnancy", "positive pregnancy test", "hcg test");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a side effect of radiation therapy", "radiation necrosis", "necrosis");  // 2026-12-18 · 4 players · same thing
+crowdAlias("Name a side effect of radiation therapy", "skin changes", "rash|skin breakdown|radiation dermatitis");  // 2026-12-18 · 4 players · radiation skin reaction
+crowdAlias("Name a symptom of PTSD", "trembling", "tremors|tremor|shaking");  // 2026-12-18 · 10 players · physical arousal symptom
+crowdAlias("Name a symptom of Parkinson disease", "shuffling gait", "impaired gait|gait disturbance");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name a symptom of anemia", "pale skin", "paleness");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name a symptom of bipolar mania", "hypersexuality", "sex");  // 2026-12-18 · 1 player · same thing
+crowdAlias("Name an autosomal dominant disease", "huntington disease", "hutington");  // 2026-12-18 · 1 player · misspelling
+crowdAlias("Name an ion channel, pump or transporter", "p-glycoprotein", "pgp");  // 2026-12-18 · 1 player · abbreviation
+crowdAlias("Name something measured at a checkup", "urinalysis", "ua");  // 2026-12-18 · 3 players · abbreviation
+crowdAlias("Name something measured at a checkup", "blood count", "fbc|mcv|full blood count");  // 2026-12-18 · 7 players · CBC / CBC index
+crowdAlias("Name something measured at a checkup", "hiv test", "hiv");  // 2026-12-18 · 5 players · same thing
+crowdAlias("Name something measured at a checkup", "sti screening", "std");  // 2026-12-18 · 5 players · same thing
+crowdAlias("Name something that raises your cancer risk", "apc gene", "apc");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something to teach a patient taking a blood thinner", "inr monitoring", "inr");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something to teach a pregnant patient", "avoid deli meats", "no deli meat");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name an environmental or wilderness injury or illness", "exertional rhabdomyolysis", "rhabdomyolysis");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name a vein", "vorticose veins", "vortex|vortex veins");  // 2026-12-18 · 1 player · same thing
+crowd("Name a cause of difficulty swallowing", 66, "anaphylaxis|anaphylactic shock|anaphalaxis|anaphalctic shock");  // 2026-12-18 · 12 players · airway/pharyngeal edema
+crowd("Name a part of the reproductive system", 80, "rete ovarii");  // 2026-12-18 · 6 players · ovarian homolog of rete testis
+crowd("Name a healthcare system or insurance term", 83, "payer|payor|third party payer|third-party payer");  // 2026-12-18 · 4 players · core insurance term
+crowd("Name something that raises your cancer risk", 85, "lupus|systemic lupus erythematosus|sle");  // 2026-12-18 · 3 players · SLE raises lymphoma risk
+crowd("Name a body part that comes in pairs", 78, "femoral veins|femoral vein");  // 2026-12-18 · 2 players · paired, like femoral arteries
+crowd("Name a body part that comes in pairs", 78, "anterior cerebral arteries|anterior cerebral artery|aca");  // 2026-12-18 · 2 players · paired cerebral arteries
+crowd("Name a biostatistics or epidemiology term", 90, "genome wide association study|gwas|genome-wide association study");  // 2026-12-18 · 2 players · genetic epidemiology design
+crowd("Name a pharmaceutical company", 81, "azurity pharmaceuticals|azurity|azuritt");  // 2026-12-18 · 2 players · US specialty pharma
+crowd("Name an artery", 90, "frontopolar artery|polar frontal artery|polar frontal");  // 2026-12-18 · 2 players · ACA branch
+crowd("Name a cause of difficulty swallowing", 94, "thyroglossal duct cyst");  // 2026-12-18 · 1 player · neck mass, can cause dysphagia
+crowd("Name a complication of pregnancy", 94, "septic pelvic thrombophlebitis|ovarian vein thrombophlebitis");  // 2026-12-18 · 1 player · postpartum complication
+crowd("Name a medical professional society, organization or journal", 94, "society of gynecologic oncology|sgo");  // 2026-12-18 · 1 player · real society
+crowd("Name a medical professional society, organization or journal", 94, "triological society|triological");  // 2026-12-18 · 1 player · ENT society
+crowd("Name a microbiology term", 97, "aseptic technique");  // 2026-12-18 · 1 player · lab technique
+crowd("Name a microbiology term", 97, "crystal violet");  // 2026-12-18 · 1 player · Gram stain primary stain
+crowd("Name a microbiology term", 97, "robertson cooked meat broth|robertsons cooked meat broth|cooked meat broth|cooked meat medium");  // 2026-12-18 · 1 player · anaerobic medium
+crowd("Name a microbiology term", 97, "hippurate hydrolysis|hippurate|hippurate test");  // 2026-12-18 · 1 player · biochemical ID test
+crowd("Name a part of the respiratory system", 92, "kulchitsky cells|kulchitsky cell|pulmonary neuroendocrine cells");  // 2026-12-18 · 1 player · airway neuroendocrine cells
+crowd("Name a periodontal term or condition", 95, "lateral periodontal cyst|lareral periodontal cyst");  // 2026-12-18 · 1 player · periodontal cyst
+crowd("Name a periodontal term or condition", 95, "pyogenic granuloma|pyogenic grnauloma");  // 2026-12-18 · 1 player · gingival lesion
+crowd("Name a rare disease (a true zebra diagnosis)", 92, "catecholaminergic polymorphic ventricular tachycardia|cpvt");  // 2026-12-18 · 1 player · rare channelopathy
+crowd("Name a rare disease (a true zebra diagnosis)", 92, "jervell and lange-nielsen syndrome|jervell lange nielsen|jervel lange neilson");  // 2026-12-18 · 1 player · rare LQTS + deafness
+crowd("Name a rare disease (a true zebra diagnosis)", 92, "hydranencephaly");  // 2026-12-18 · 1 player · rare brain malformation
+crowd("Name a rare disease (a true zebra diagnosis)", 92, "paroxysmal kinesigenic dyskinesia|pkd");  // 2026-12-18 · 1 player · rare movement disorder
+crowd("Name a rare disease (a true zebra diagnosis)", 92, "double outlet right ventricle|dorv");  // 2026-12-18 · 1 player · rare congenital heart defect
+crowd("Name a risk factor for periodontal disease", 77, "papillon lefevre syndrome|papillon-lefevre syndrome|papillon lefevre");  // 2026-12-18 · 1 player · causes aggressive periodontitis
+crowd("Name a risk factor for periodontal disease", 77, "chediak higashi syndrome|chediak higashi");  // 2026-12-18 · 1 player · neutrophil defect, periodontitis
+crowd("Name a syndrome with dental manifestations", 88, "chediak higashi syndrome|chediak higashi");  // 2026-12-18 · 1 player · severe periodontitis
+crowd("Name a syndrome with dental manifestations", 88, "klinefelter syndrome|klinefelter|kleinfelter|xxy");  // 2026-12-18 · 1 player · taurodontism
+crowd("Name an endocrine disorder", 93, "triple a syndrome|allgrove syndrome");  // 2026-12-18 · 1 player · adrenal insufficiency syndrome
+crowd("Name an eye disease or condition", 97, "norrie disease");  // 2026-12-18 · 1 player · X-linked retinal dysplasia
+crowd("Name an eye disease or condition", 97, "septo-optic dysplasia|septo optic dysplasia|de morsier syndrome");  // 2026-12-18 · 1 player · optic nerve hypoplasia
+crowd("Name an eye disease or condition", 97, "scleromalacia perforans");  // 2026-12-18 · 1 player · necrotizing scleritis without inflammation
+crowd("Name an anesthesia technique, airway device or nerve block", 94, "gow gates block|gow gates|gow-gates");  // 2026-12-18 · 1 player · mandibular nerve block
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 93, "folfox");  // 2026-12-18 · 1 player · chemo regimen
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 93, "psammoma bodies|psammoma body");  // 2026-12-18 · 1 player · tumor histology
+crowd("Name an ophthalmologic procedure or eye test", 95, "maddox rod test|maddox rod");  // 2026-12-18 · 1 player · strabismus test
+crowd("Name an ophthalmologic procedure or eye test", 95, "hirschberg test|hirschberg|hirschburg");  // 2026-12-18 · 1 player · corneal light reflex test
+crowd("Name an operating room or surgical term", 96, "tap block|transversus abdominis plane block");  // 2026-12-18 · 1 player · regional block
+crowd("Name a type of cancer", 93, "atypical fibroxanthoma|afx");  // 2026-12-18 · 1 player · skin sarcoma
+crowd("Name a word ending in -emia (a blood condition)", 87, "carotenemia");  // 2026-12-18 · 1 player · ends in -emia
+crowd("Name a word ending in -itis", 85, "encephalomyeloradiculitis");  // 2026-12-18 · 1 player · ends in -itis
+crowd("Name an anatomical variant (a normal variation in anatomy)", 92, "right aortic arch");  // 2026-12-18 · 1 player · arch variant
+crowd("Name a protein in the human body", 95, "myeloperoxidase|mpo");  // 2026-12-18 · 1 player · neutrophil enzyme
+crowd("Name a protein in the human body", 95, "semenogelin");  // 2026-12-18 · 1 player · seminal protein
+crowd("Name a respiratory physiology term", 96, "lamellar bodies|lamellar body|lamaller body");  // 2026-12-18 · 1 player · surfactant storage
+crowd("Name a type of cell in the human body", 93, "epsilon cells|epsilon cell");  // 2026-12-18 · 1 player · ghrelin islet cells
+crowd("Name a type of cell in the human body", 93, "umbrella cells|umbrella cell");  // 2026-12-18 · 1 player · urothelial surface cell
+crowd("Name an artery", 94, "middle genicular artery|middle genicular|middle geniuclar");  // 2026-12-18 · 1 player · knee artery
+crowd("Name a neurosurgical or spine procedure", 93, "facetectomy");  // 2026-12-18 · 1 player · spine decompression
+crowd("Name a neurosurgical or spine procedure", 93, "vertebral body tethering|vbt");  // 2026-12-18 · 1 player · scoliosis surgery
+crowd("Name a nursing leadership or management concept", 86, "teamstepps");  // 2026-12-18 · 1 player · AHRQ teamwork program
+crowd("Name a postoperative complication", 95, "cardiac tamponade|tamponade");  // 2026-12-18 · 1 player · after cardiac surgery
+crowd("Name a drug that commonly causes drowsiness", 90, "lamotrigine|lamictal");  // 2026-12-18 · 1 player · somnolence in label
+crowd("Name a drug that commonly causes drowsiness", 90, "fenfluramine|fintepla");  // 2026-12-18 · 1 player · somnolence common
+crowd("Name a medical specialty", 92, "neuroimmunology");  // 2026-12-18 · 1 player · neurology subspecialty
+crowd("Name a mobility aid or assistive device", 82, "supramalleolar orthosis|smo");  // 2026-12-18 · 1 player · ankle orthosis
+crowd("Name a nursing skill learned in school", 80, "motivational interviewing|motivational interview");  // 2026-12-18 · 1 player · nursing communication skill
+crowd("Name a nursing skill learned in school", 80, "de-escalation|deescalation|de escalation");  // 2026-12-18 · 1 player · nursing skill
+crowdAlias("Name something measured at a checkup", "lung sounds", "breath sounds");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something measured at a checkup", "hydration status", "skin turgor");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something measured at a checkup", "scoliosis check", "spine|spine check");  // 2026-12-18 · 5 players · spine/scoliosis check
+crowdAlias("Name something measured at a checkup", "oral health", "gums");  // 2026-12-18 · 3 players · gum check
+crowdAlias("Name something measured at a checkup", "skin color", "pallor");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something measured at a checkup", "balance", "romberg|romberg test");  // 2026-12-18 · 4 players · balance test
+crowdAlias("Name something measured at a checkup", "urine protein", "protein");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something measured at a checkup", "substance use screening", "drugs|drug use");  // 2026-12-18 · 3 players · same thing
+crowdAlias("Name something measured at a checkup", "cognitive screening", "dementia|dementia screening");  // 2026-12-18 · 1 player · same thing
+crowd("Name something measured at a checkup", 82, "fundoscopy|fundoscopic exam|ophthalmoscopy|funduscopy");  // 2026-12-18 · 3 players · eye fundus exam at physicals

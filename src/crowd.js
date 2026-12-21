@@ -11441,3 +11441,146 @@ crowdAlias("Name an infection", "staph aureus", "mssa|methicillin sensitive stap
 crowd("Name an infection", 94, "perianal abscess|peranal abcess|perianal abcess");  // 2026-12-20 · 1 player · abscess type
 crowd("Name an ophthalmologic procedure or eye test", 95, "pinhole test");  // 2026-12-20 · 1 player · visual acuity test
 crowd("Name an ophthalmologic procedure or eye test", 95, "rose bengal stain|rose bengal");  // 2026-12-20 · 1 player · ocular surface stain
+crowd("Name a bacterium that causes disease in humans", 96, "porphyromonas gingivalis|p gingivalis");  // 2026-12-21 · 2 players · periodontal pathogen
+crowdAlias("Name a body cavity or anatomical space", "peritoneal cavity", "intraperitoneal|intraperitoneal space");  // 2026-12-21 · 2 players · same space
+crowd("Name a body part that comes in pairs", 78, "incus|incudes");  // 2026-12-21 · 2 players · one in each ear
+crowdAlias("Name a cardiac procedure or intervention", "percutaneous coronary intervention", "drug eluting stent|des");  // 2026-12-21 · 2 players · coronary stent
+crowdAlias("Name a cause of abnormal vaginal bleeding", "breakthrough bleeding", "birth control|birth control pills");  // 2026-12-21 · 2 players · hormonal contraception bleeding
+crowdAlias("Name a cause of acute pancreatitis", "post operative", "surgery");  // 2026-12-21 · 2 players · same cause
+crowdAlias("Name a cause of acute pancreatitis", "glp 1 agonists", "semaglutide");  // 2026-12-21 · 2 players · GLP-1 agonist
+crowdAlias("Name a cause of acute pancreatitis", "scorpion sting", "scorpion bite|scorpian bite");  // 2026-12-21 · 2 players · same cause
+crowdAlias("Name a cause of acute pancreatitis", "glp 1 agonists", "ozempic");  // 2026-12-21 · 2 players · semaglutide brand
+crowdAlias("Name a cause of acute pancreatitis", "medications", "medicine");  // 2026-12-21 · 2 players · same meaning
+crowd("Name a cause of acute pancreatitis", 91, "systemic lupus erythematosus|lupus|sle");  // 2026-12-21 · 2 players · lupus pancreatitis
+crowdAlias("Name a cause of acute pancreatitis", "trauma", "injury");  // 2026-12-21 · 2 players · same meaning
+crowd("Name a cause of an abnormal gait or limp", 71, "hip dislocation|dislocated hip");  // 2026-12-21 · 2 players · painful shortened limb
+crowdAlias("Name a cause of an enlarged liver", "hepatitis c", "hep c");  // 2026-12-21 · 2 players · abbreviation
+crowdAlias("Name a cause of an enlarged liver", "hepatitis b", "hep b");  // 2026-12-21 · 2 players · abbreviation
+crowdAlias("Name a cause of an enlarged liver", "hemolytic anemia", "hemolysis");  // 2026-12-21 · 2 players · same entity
+crowdAlias("Name a cause of an enlarged liver", "budd chiari syndrome", "budd chiarj");  // 2026-12-21 · 2 players · typo
+crowdAlias("Name a cause of an enlarged liver", "alcoholic liver disease", "ash|alcoholic steatohepatitis");  // 2026-12-21 · 2 players · alcoholic steatohepatitis
+crowd("Name a cause of an enlarged liver", 93, "andersen disease|anderson disease|glycogen storage disease type 4");  // 2026-12-21 · 2 players · GSD IV hepatomegaly
+crowdAlias("Name a cause of an enlarged liver", "amebic liver abscess", "amoeba|amoebic liver abscess");  // 2026-12-21 · 2 players · hepatic amebiasis
+crowdAlias("Name a cause of anion gap metabolic acidosis", "iron", "iron tablets");  // 2026-12-21 · 2 players · iron overdose
+crowdAlias("Name a cause of ascites", "heart failure", "hf");  // 2026-12-21 · 2 players · abbreviation
+crowd("Name a cause of ascites", 91, "cholangiocarcinoma|bile duct cancer");  // 2026-12-21 · 2 players · malignant ascites
+crowdAlias("Name a cause of ascites", "budd-chiari syndrome", "bud chiari");  // 2026-12-21 · 2 players · typo
+crowdAlias("Name a cause of ascites", "cirrhosis", "alcoholic liver disease");  // 2026-12-21 · 2 players · alcoholic cirrhosis already listed
+crowdAlias("Name a cause of ascites", "cirrhosis", "alcohol abuse");  // 2026-12-21 · 2 players · alcohol already listed here
+crowdAlias("Name a cause of ataxia", "stroke", "apoplexy|apoplex");  // 2026-12-21 · 2 players · older name for stroke
+crowdAlias("Name a cause of ataxia", "ataxia telangiectasia", "atm|atm mutation");  // 2026-12-21 · 2 players · causative gene
+crowdAlias("Name a cause of ataxia", "cerebellar hemorrhage", "brain bleed");  // 2026-12-21 · 2 players · intracranial bleed
+crowdAlias("Name a cause of ataxia", "cerebral palsy", "cp");  // 2026-12-21 · 2 players · abbreviation
+crowdAlias("Name a cause of ataxia", "vestibular neuritis", "inner ear infection");  // 2026-12-21 · 2 players · labyrinthitis already listed here
+crowdAlias("Name a cause of ataxia", "subacute combined degeneration", "scd");  // 2026-12-21 · 2 players · abbreviation
+crowd("Name a cause of erectile dysfunction", 81, "chemotherapy|chemo");  // 2026-12-21 · 4 players · recognised treatment effect
+crowdAlias("Name a cause of erectile dysfunction", "pelvic trauma", "trauma");  // 2026-12-21 · 4 players · same cause
+crowdAlias("Name a cause of erectile dysfunction", "aging", "old age");  // 2026-12-21 · 4 players · same meaning
+crowdAlias("Name a cause of erectile dysfunction", "ssris", "antidepressants");  // 2026-12-21 · 3 players · SSRIs are the usual cause
+crowdAlias("Name a cause of erectile dysfunction", "psychogenic erectile dysfunction", "psychological");  // 2026-12-21 · 3 players · same meaning
+crowdAlias("Name a cause of erectile dysfunction", "spinal cord injury", "paralysis");  // 2026-12-21 · 3 players · same cause
+crowd("Name a cause of erectile dysfunction", 89, "paroxysmal nocturnal hemoglobinuria|pnh");  // 2026-12-21 · 2 players · nitric oxide depletion
+crowdAlias("Name a cause of high blood sugar", "sugary food", "mountain dew|soda");  // 2026-12-21 · 1 player · sugary drink
+crowdAlias("Name a cause of hyponatremia", "psychogenic polydipsia", "primary polydipsia|primary polydypsia");  // 2026-12-21 · 1 player · same condition
+crowd("Name a cause of low oxygen saturation", 74, "right to left shunt|shunt|shunting|patent foramen ovale|pfo");  // 2026-12-21 · 3 players · shunt hypoxemia
+crowdAlias("Name a cause of numbness of the lip, chin, tongue or face", "local anesthesia", "idb");  // 2026-12-21 · 3 players · inferior dental block abbreviation
+crowdAlias("Name a cause of numbness of the lip, chin, tongue or face", "trigeminal nerve injury", "post traumatic neuropathic|post traumatic neuropathy|post traumatic trigeminal neuropathy");  // 2026-12-21 · 1 player · same entity
+crowdAlias("Name a classic radiology sign", "mercedes benz sign", "benz");  // 2026-12-21 · 1 player · short form
+crowdAlias("Name a complication of high blood pressure", "retinopathy", "blindness");  // 2026-12-21 · 4 players · hypertensive vision loss
+crowdAlias("Name a complication of high blood pressure", "retinopathy", "blind");  // 2026-12-21 · 1 player · hypertensive vision loss
+crowdAlias("Name a complication of high blood pressure", "papilledema", "papillary edema");  // 2026-12-21 · 1 player · same finding
+crowdAlias("Name a controlled substance", "ritalin", "jornay|jornay pm|journay");  // 2026-12-21 · 1 player · methylphenidate brand
+crowdAlias("Name a dental charting term or tooth surface", "caries", "decay");  // 2026-12-21 · 1 player · same finding
+crowdAlias("Name a dental instrument", "plastic filling instrument", "flat plastic|flat plastic instrument");  // 2026-12-21 · 1 player · same instrument
+crowd("Name a drug that causes vision problems", 66, "ssris|ssri|sertraline|zoloft|lexapro|escitalopram");  // 2026-12-21 · 3 players · label: angle closure, blurred vision
+crowd("Name a drug that causes vision problems", 66, "furosemide|lasix");  // 2026-12-21 · 3 players · label: blurred vision, xanthopsia
+crowdAlias("Name a drug that comes from a plant or natural source", "tacrolimus", "prograf");  // 2026-12-21 · 1 player · brand name
+crowdAlias("Name a drug that needs renal dose adjustment", "piperacillin tazobactam", "zosyn");  // 2026-12-21 · 3 players · brand name
+crowdAlias("Name a drug with a boxed (black box) warning", "stimulants", "lisdexamfetamine|vyvanse");  // 2026-12-21 · 1 player · CNS stimulant boxed warning
+crowdAlias("Name a heart condition", "coarctation of the aorta", "coarticarion of the aorta");  // 2026-12-21 · 1 player · typo
+crowdAlias("Name a hospital unit or department", "step down", "dou|definitive observation unit");  // 2026-12-21 · 4 players · same unit
+crowd("Name a medical device or supply sold in a pharmacy", 69, "enema|enema kit|fleet enema");  // 2026-12-21 · 3 players · sold in pharmacies
+crowdAlias("Name a microbiology identification test", "tzanck smear", "tzank");  // 2026-12-21 · 4 players · typo
+crowdAlias("Name a microbiology identification test", "pas stain", "pas");  // 2026-12-21 · 4 players · abbreviation
+crowdAlias("Name a microbiology identification test", "gomori methenamine silver", "silver stain");  // 2026-12-21 · 3 players · same stain
+crowdAlias("Name a microbiology identification test", "multiplex pcr panel", "biofire");  // 2026-12-21 · 3 players · BioFire is a multiplex PCR panel
+crowdAlias("Name a microbiology identification test", "pas stain", "pas schiff");  // 2026-12-21 · 1 player · same stain
+crowdAlias("Name a movement disorder", "creutzfeldt jakob disease", "kreutzfeld jacob");  // 2026-12-21 · 1 player · typo
+crowd("Name a muscle or musculoskeletal physiology term", 94, "cricothyroid|cricothyroid muscle");  // 2026-12-21 · 1 player · laryngeal muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "extensor digitorum longus");  // 2026-12-21 · 1 player · leg muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "extensor pollicis longus|extensor pollicus longus");  // 2026-12-21 · 1 player · forearm muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "fibularis longus|peroneus longus");  // 2026-12-21 · 1 player · leg muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "orbicularis oris|obicularis oris");  // 2026-12-21 · 1 player · facial muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "palmaris brevis");  // 2026-12-21 · 1 player · hand muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "styloglossus|styloglossues");  // 2026-12-21 · 1 player · tongue muscle
+crowd("Name a muscle or musculoskeletal physiology term", 94, "transversospinalis");  // 2026-12-21 · 1 player · deep back muscle group
+crowd("Name a neurophysiology term", 96, "disinhibition");  // 2026-12-21 · 1 player · loss of inhibition
+crowd("Name a neurophysiology term", 96, "jendrassik maneuver|jendrassik");  // 2026-12-21 · 1 player · reflex reinforcement
+crowd("Name a neurophysiology term", 96, "nissl bodies|nissl substance");  // 2026-12-21 · 1 player · neuronal rough ER
+crowdAlias("Name a nursing documentation or charting term", "allergy documentation", "nkda|no known drug allergies");  // 2026-12-21 · 1 player · allergy charting
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "early ambulation", "moving");  // 2026-12-21 · 3 players · plain English
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "iv fluids", "saline");  // 2026-12-21 · 3 players · IV fluid
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "antibiotics", "abx administration|abx");  // 2026-12-21 · 1 player · abbreviation
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "pressure injury prevention", "braden scale chart|braden scale");  // 2026-12-21 · 1 player · pressure injury risk scale
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "sequential compression devices", "compression socks");  // 2026-12-21 · 1 player · compression stockings already listed here
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "early ambulation", "movement");  // 2026-12-21 · 1 player · plain English
+crowdAlias("Name a nursing intervention to prevent postoperative complications", "turning and repositioning", "rotations");  // 2026-12-21 · 1 player · same action
+crowdAlias("Name a parasite that infects humans", "diphyllobothrium latum", "latum");  // 2026-12-21 · 3 players · short form
+crowdAlias("Name a parasite that infects humans", "diphyllobothrium latum", "d. latum");  // 2026-12-21 · 1 player · abbreviation
+crowdAlias("Name a part of a dental implant", "implant neck", "neck");  // 2026-12-21 · 3 players · short form
+crowd("Name a piece of equipment in a dental office", 95, "glick instrument|glick");  // 2026-12-21 · 1 player · endodontic plugger
+crowd("Name a property of a dental material", 95, "film thickness");  // 2026-12-21 · 1 player · luting cement property
+crowd("Name a protein in the human body", 95, "adam10|adam 10");  // 2026-12-21 · 1 player · alpha secretase
+crowd("Name a protein in the human body", 95, "sphingosine kinase 2|sphk2");  // 2026-12-21 · 1 player · lipid kinase
+crowd("Name a public health program, agency or intervention", 96, "designed to smile|design to smile");  // 2026-12-21 · 1 player · Welsh oral health programme
+crowd("Name a public health program, agency or intervention", 96, "indian council of medical research|icmr");  // 2026-12-21 · 1 player · India research agency
+crowd("Name a public health program, agency or intervention", 96, "vision 2020|vision2020|vision 2020 the right to sight");  // 2026-12-21 · 1 player · WHO/IAPB blindness initiative
+crowd("Name a pulmonary function test or lung procedure", 95, "peak cough flow");  // 2026-12-21 · 1 player · cough strength test
+crowd("Name a respiratory physiology term", 96, "pulmonary arterial pressure|pulmonary artery pressure");  // 2026-12-21 · 1 player · pulmonary circulation
+crowdAlias("Name a side effect of antidepressants", "sexual dysfunction", "libido|low libido");  // 2026-12-21 · 4 players · same effect
+crowdAlias("Name a sign of a concussion or traumatic brain injury", "dizziness", "dizzy");  // 2026-12-21 · 3 players · same symptom
+crowdAlias("Name a sign of a concussion or traumatic brain injury", "balance problems", "abnormal gait");  // 2026-12-21 · 1 player · gait instability
+crowd("Name a structure seen on a panoramic radiograph", 87, "epiglottis");  // 2026-12-21 · 1 player · seen on panoramic films
+crowd("Name a structure seen on a panoramic radiograph", 87, "external auditory meatus|external acoustic meatus");  // 2026-12-21 · 1 player · seen on panoramic films
+crowd("Name a structure seen on a panoramic radiograph", 87, "hamular process|pterygoid hamulus");  // 2026-12-21 · 1 player · seen on panoramic films
+crowd("Name a structure seen on a panoramic radiograph", 87, "palatoglossal airspace|palatoglossal air space");  // 2026-12-21 · 1 player · seen on panoramic films
+crowdAlias("Name a symptom of a TMJ disorder", "jaw pain", "soreness|jaw soreness");  // 2026-12-21 · 3 players · same symptom
+crowdAlias("Name a teratogen", "tetracyclines", "doxycycline|doxycyline");  // 2026-12-21 · 1 player · tetracycline class
+crowd("Name a term used to describe how an oral lesion looks or feels", 76, "homogeneous|homogenous");  // 2026-12-21 · 3 players · standard leukoplakia descriptor
+crowd("Name a term used to describe how an oral lesion looks or feels", 76, "hairy");  // 2026-12-21 · 3 players · hairy leukoplakia, hairy tongue
+crowdAlias("Name a tract, nucleus or pathway in the nervous system", "cuneocerebellar tract", "cuneocerebellar pathway");  // 2026-12-21 · 1 player · same tract
+crowdAlias("Name a trigger of a migraine", "head trauma", "concussion");  // 2026-12-21 · 4 players · same trigger
+crowdAlias("Name a trigger of a migraine", "head trauma", "trauma");  // 2026-12-21 · 3 players · same trigger
+crowdAlias("Name a trigger of a migraine", "lack of sleep", "insomnia");  // 2026-12-21 · 3 players · same trigger
+crowd("Name a type of exercise or therapeutic exercise", 87, "romanian deadlift|romainia deadlift|rdl");  // 2026-12-21 · 1 player · hamstring exercise
+crowdAlias("Name a type of vasculitis", "buerger disease", "burgeurs");  // 2026-12-21 · 1 player · typo
+crowd("Name a urologic test or procedure", 95, "urethrectomy|urethraectomy");  // 2026-12-21 · 1 player · removal of the urethra
+crowdAlias("Name a word ending in -scopy (a look inside)", "cystoscopy", "flexible cystoscopy");  // 2026-12-21 · 1 player · type of cystoscopy
+crowdAlias("Name an anatomical landmark used in physical exams or procedures", "ischial tuberosity", "ischium");  // 2026-12-21 · 3 players · same bone landmark
+crowdAlias("Name an anatomical landmark used in physical exams or procedures", "pulmonic area", "second left ics|2nd left ics");  // 2026-12-21 · 1 player · left second intercostal space
+crowd("Name an autonomic nervous system term", 95, "carotid sinus massage");  // 2026-12-21 · 1 player · vagal maneuver
+crowd("Name an autonomic nervous system term", 95, "nodose ganglion|nodose ganglia|inferior vagal ganglion");  // 2026-12-21 · 1 player · vagal sensory ganglion
+crowd("Name an autonomic nervous system term", 95, "thermoregulation");  // 2026-12-21 · 1 player · autonomic function
+crowd("Name an endocrine or reproductive physiology term", 95, "corticotropin releasing hormone|crh");  // 2026-12-21 · 1 player · hypothalamic hormone
+crowd("Name an endodontic term", 95, "martensite|martensitic phase");  // 2026-12-21 · 1 player · NiTi file phase
+crowd("Name an eye disease or condition", 97, "ocular albinism|albinism");  // 2026-12-21 · 1 player · foveal hypoplasia, nystagmus
+crowd("Name an eye disease or condition", 97, "progressive outer retinal necrosis");  // 2026-12-21 · 1 player · VZV retinitis
+crowd("Name an eye or ENT exam or test", 96, "toynbee test|toynbe test|toynbee maneuver");  // 2026-12-21 · 1 player · eustachian tube test
+crowd("Name an infection of the eye, ear, nose or throat", 96, "cervicofacial actinomycosis|cervicofacial actinomyces");  // 2026-12-21 · 1 player · head and neck infection
+crowdAlias("Name an oncology term (cancer staging, treatment or tumor biology)", "distant metastasis", "m1");  // 2026-12-21 · 1 player · TNM M1
+crowd("Name an operating room or surgical term", 96, "capsulorrhaphy");  // 2026-12-21 · 1 player · joint capsule repair
+crowd("Name an operating room or surgical term", 96, "sphincterotomy");  // 2026-12-21 · 1 player · cutting a sphincter
+crowdAlias("Name an operative or restorative dentistry term", "resin modified glass ionomer", "vitrebond");  // 2026-12-21 · 1 player · RMGI liner brand
+crowd("Name an ophthalmologic procedure or eye test", 95, "air fluid exchange|fluid air exchange");  // 2026-12-21 · 1 player · vitrectomy step
+crowd("Name an ophthalmologic procedure or eye test", 95, "optic nerve sheath fenestration");  // 2026-12-21 · 1 player · for papilledema
+crowd("Name an oral hygiene product", 96, "fluoride lozenges|fluoride lozenge");  // 2026-12-21 · 1 player · topical fluoride
+crowd("Name an oral hygiene product", 96, "tooth powder");  // 2026-12-21 · 1 player · cleaning product
+crowd("Name an oral hygiene product", 96, "xylimelts|xylimelt");  // 2026-12-21 · 1 player · dry mouth discs
+crowdAlias("Name an oral lesion or growth", "acinic cell carcinoma", "acinic carcinoma");  // 2026-12-21 · 1 player · same tumor
+crowd("Name an oral lesion or growth", 93, "glandular odontogenic cyst");  // 2026-12-21 · 1 player · WHO odontogenic cyst
+crowd("Name an orthodontic appliance", 95, "2x4 appliance|2x4|2 by 4 appliance");  // 2026-12-21 · 1 player · mixed dentition appliance
+crowd("Name an orthodontic appliance", 95, "oral screen|vestibular screen");  // 2026-12-21 · 1 player · myofunctional appliance
+crowdAlias("Name an orthodontic treatment or biomechanics term", "overbite correction", "deepbite|deep bite");  // 2026-12-21 · 1 player · deep overbite
+crowdAlias("Name an orthopedic or musculoskeletal exam test", "ortolani maneuver", "ortlani");  // 2026-12-21 · 1 player · typo
+crowdAlias("Name something found in a hospital room", "oxygen outlet", "o2");  // 2026-12-21 · 3 players · abbreviation
+crowd("Name something found in a hospital room", 95, "iv tubing|iv line");  // 2026-12-21 · 1 player · hospital supply

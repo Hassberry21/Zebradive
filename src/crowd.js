@@ -11861,3 +11861,100 @@ crowd("Name an orthodontic treatment or biomechanics term", 94, "jiggling force|
 crowd("Name an orthodontic treatment or biomechanics term", 94, "open exposure|open eruption technique");  // 2026-12-23 · 1 player · impacted canine exposure
 crowd("Name an orthodontic treatment or biomechanics term", 94, "removable appliance|removable appliances");  // 2026-12-23 · 1 player · appliance category
 crowd("Name something found in a hospital room", 95, "compression stockings|ted hose|ted stockings");  // 2026-12-23 · 1 player · VTE prevention
+
+// ===== 2026-12-24 nightly review =====
+crowdAlias("Name a job in a dental office", "sterilization technician", "decontamination|decon|decontamination technician");  // 2026-12-24 · 5 players · decon = sterilization tech
+crowdAlias("Name a gynecologic condition", "genital herpes", "herpes");  // 2026-12-24 · 4 players · = genital herpes
+crowd("Name a respiratory physiology term", 88, "gas exchange");  // 2026-12-24 · 4 players · core respiratory physiology concept
+crowdAlias("Name a high-alert medication", "pregnancy category x drugs", "isotretinoin|accutane");  // 2026-12-24 · 4 players · ISMP ambulatory list: category X e.g. isotretinoin
+crowdAlias("Name a disease or sign named after a person", "klinefelter syndrome", "kleinfelter|kleinfelter syndrome|klinefelter");  // 2026-12-24 · 4 players · misspelling
+crowdAlias("Name a job in a dental office", "sterilization technician", "decon|decontamination");  // 2026-12-24 · 4 players · decon = sterilization tech
+crowd("Name a disease or sign named after a person", 78, "stokes adams attack|adams stokes attack|adams stokes syndrome|stokes adams syndrome|adams");  // 2026-12-24 · 4 players · eponymous syncope from heart block
+crowdAlias("Name a high-alert medication", "pregnancy category x drugs", "accutane|isotretinoin");  // 2026-12-24 · 3 players · ISMP ambulatory list: category X e.g. isotretinoin
+crowd("Name a disease or sign named after a person", 81, "lemierre syndrome|lemierre|lemierres syndrome|lemierre disease");  // 2026-12-24 · 3 players · eponymous septic jugular thrombophlebitis
+crowdAlias("Name a drug given in an outpatient infusion center", "chemotherapy", "methotrexate");  // 2026-12-24 · 3 players · chemo agent = chemotherapy entry
+crowdAlias("Name a cause of nephrotic syndrome", "hepatitis b", "hep b");  // 2026-12-24 · 3 players · abbreviation
+crowdAlias("Name a disease or sign named after a person", "babinski sign", "babinsky|babinsky sign");  // 2026-12-24 · 3 players · misspelling
+crowdAlias("Name a disease or sign named after a person", "hansen disease", "hanson|hansens disease|hanson disease");  // 2026-12-24 · 3 players · misspelling of Hansen
+crowd("Name a physical exam sign named after a person", 94, "adams forward bend test|adams test|adams forward bending test|adams");  // 2026-12-24 · 3 players · scoliosis screening test
+crowdAlias("Name a disease or sign named after a person", "wernicke encephalopathy", "wernickies|wernickes|wernicke");  // 2026-12-24 · 3 players · misspelling
+crowdAlias("Name a trigger of autonomic dysreflexia", "full bladder", "urinary retention");  // 2026-12-24 · 3 players · bladder distension
+crowdAlias("Name a medical emergency in the dental office", "adrenal crisis", "steroid crisis");  // 2026-12-24 · 3 players · = adrenal crisis
+crowdAlias("Name a dental, jaw or facial injury", "tmj dislocation", "dislocation");  // 2026-12-24 · 3 players · jaw dislocation
+crowdAlias("Name a cause of pulmonary hypertension", "chronic kidney disease", "kidney failure|renal failure");  // 2026-12-24 · 3 players · = CKD/ESRD
+crowdAlias("Name a sign of Cushing syndrome", "central obesity", "obesity");  // 2026-12-24 · 3 players · = central obesity
+crowdAlias("Name a disease or sign named after a person", "parkinson disease", "parkisons|parkinsons|parkinsons disease");  // 2026-12-24 · 3 players · misspelling
+crowdAlias("Name a cause of pulmonary hypertension", "chronic thromboembolic pulmonary hypertension", "blood clot|blood clots");  // 2026-12-24 · 3 players · = CTEPH
+crowdAlias("Name a structure of the knee", "articular cartilage", "cartilage");  // 2026-12-24 · 3 players · = articular cartilage
+crowdAlias("Name a side effect of a heart or blood pressure medication", "dizziness", "dizzy");  // 2026-12-24 · 3 players · = dizziness
+crowdAlias("Name a condition needing antibiotic prophylaxis before dental work", "prosthetic heart valve", "prosthetic valve");  // 2026-12-24 · 3 players · = prosthetic heart valve
+crowdAlias("Name a sign of a blood transfusion reaction", "chills", "shaking|shaking chills");  // 2026-12-24 · 3 players · = rigors
+crowdAlias("Name a dental diagnostic test", "periodontal probing", "6 point pocket chart|six point pocket chart|pocket chart");  // 2026-12-24 · 2 players · = perio charting
+crowdAlias("Name a painkiller", "acetaminophen", "acetometaphin");  // 2026-12-24 · 2 players · misspelling
+crowdAlias("Name a healthcare profession", "anesthesiologist assistant", "aa");  // 2026-12-24 · 2 players · abbreviation
+crowdAlias("Name a ligament or tendon", "a1 pulley", "a2");  // 2026-12-24 · 2 players · A2 pulley already an alias
+crowdAlias("Name a receptor in the human body", "serotonin receptor", "5ht|5 ht");  // 2026-12-24 · 2 players · = 5-HT receptor
+crowdAlias("Name a drug class", "ace inhibitors", "acei|aceis");  // 2026-12-24 · 2 players · abbreviation
+crowdAlias("Name a cause of hives or angioedema", "ace inhibitors", "acei|aceis");  // 2026-12-24 · 2 players · abbreviation
+crowdAlias("Name a sign of preeclampsia", "upper abdominal pain", "abdominal pain");  // 2026-12-24 · 2 players · = upper abdominal pain
+crowdAlias("Name something in a first aid kit", "elastic bandage", "ace");  // 2026-12-24 · 2 players · ACE bandage
+crowdAlias("Name a photosensitizing drug", "isotretinoin", "accutane");  // 2026-12-24 · 2 players · brand name
+crowdAlias("Name a drug with a boxed (black box) warning", "isotretinoin", "accutane");  // 2026-12-24 · 2 players · brand name
+crowdAlias("Name a type of fluoride", "prescription 5000 ppm", "5000ppm|5000 ppm");  // 2026-12-24 · 2 players · same product
+crowdAlias("Name a cause of microcephaly", "isotretinoin exposure", "accutane|isotretinoin");  // 2026-12-24 · 2 players · isotretinoin embryopathy
+crowd("Name an age-appropriate toy or play activity for a child", 80, "action figures|action figure");  // 2026-12-24 · 2 players · age-appropriate pretend play toy
+crowdAlias("Name a drug that commonly causes weight gain", "pioglitazone", "actos");  // 2026-12-24 · 2 players · brand name
+crowdAlias("Name a neurotransmitter", "acetylcholine", "acytecoline|acetylcholine");  // 2026-12-24 · 2 players · misspelling
+crowd("Name a protein in the human body", 92, "adamts13|adamts 13|adamts-13");  // 2026-12-24 · 2 players · vWF-cleaving protease
+crowdAlias("Name a chronic disease", "adhd", "add|attention deficit disorder");  // 2026-12-24 · 2 players · older name for ADHD
+crowdAlias("Name a common reason for a primary care visit", "substance use", "addiction");  // 2026-12-24 · 2 players · = substance use
+crowdAlias("Name a contraindication to nitrous oxide sedation", "substance abuse", "addiction");  // 2026-12-24 · 2 players · = substance abuse
+crowdAlias("Name a cause of hypercalcemia", "adrenal insufficiency", "addison|addisons|addison disease");  // 2026-12-24 · 2 players · adrenal insufficiency causes hypercalcemia
+crowd("Name a syndrome with dental manifestations", 81, "addison disease|addisons|addisons disease|addison|primary adrenal insufficiency");  // 2026-12-24 · 2 players · oral mucosal pigmentation
+crowdAlias("Name a hip replacement precaution", "don't cross legs", "adduction|no adduction|avoid adduction|no adduction past midline");  // 2026-12-24 · 2 players · adduction precaution
+crowdAlias("Name a cause of coughing up blood", "lung cancer", "adenocarcinoma");  // 2026-12-24 · 2 players · lung adenocarcinoma
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 88, "adenocarcinoma");  // 2026-12-24 · 2 players · glandular carcinoma term
+crowdAlias("Name a malignant tumor of the head and neck", "adenoid cystic carcinoma", "adenoid carcinoma");  // 2026-12-24 · 2 players · = adenoid cystic carcinoma
+crowd("Name an oncology term (cancer staging, treatment or tumor biology)", 88, "adenoma");  // 2026-12-24 · 2 players · benign glandular tumor term
+crowdAlias("Name a cause of loose teeth (tooth mobility)", "trauma", "accident");  // 2026-12-24 · 2 players · = trauma
+crowdAlias("Name a cause of loose teeth (tooth mobility)", "periodontal abscess", "abcess|abscess");  // 2026-12-24 · 2 players · abscess causes mobility
+crowdAlias("Name an endocrine test", "acth stimulation test", "acth stim test|acth stim");  // 2026-12-24 · 2 players · abbreviation
+crowdAlias("Name a cause of facial asymmetry", "trauma", "accident");  // 2026-12-24 · 2 players · = trauma
+crowdAlias("Name something included in a nursing handoff report", "mental status", "a and o|a&o|alert and oriented|aox4|aox3");  // 2026-12-24 · 2 players · = orientation
+crowdAlias("Name something in a first aid kit", "gauze", "4x4|4x4s|4x4 gauze");  // 2026-12-24 · 2 players · gauze pads
+crowdAlias("Name a cause of ST elevation", "stemi", "acs");  // 2026-12-24 · 2 players · ACS/STEMI
+crowdAlias("Name a cause of elevated troponin", "myocardial infarction", "acs");  // 2026-12-24 · 2 players · = acute coronary syndrome
+crowdAlias("Name a part of the brain", "cingulate", "acc");  // 2026-12-24 · 2 players · anterior cingulate cortex
+crowd("Name an oral histology term", 88, "acanthosis");  // 2026-12-24 · 2 players · epithelial spinous layer thickening
+crowdAlias("Name a complication of pregnancy", "placenta accreta", "acreta|accreta");  // 2026-12-24 · 2 players · misspelling
+crowdAlias("Name a ligament or tendon", "acromioclavicular", "ac|ac ligament|acromioclavicular ligament");  // 2026-12-24 · 2 players · abbreviation
+crowdAlias("Name a urine test or finding on a urinalysis", "microalbumin", "acr|uacr|urine albumin creatinine ratio");  // 2026-12-24 · 2 players · albumin-creatinine ratio
+crowdAlias("Name a workplace hazard for nurses", "workplace violence", "abuse|patient abuse");  // 2026-12-24 · 2 players · violence/abuse by patients
+crowd("Name a dental instrument", 84, "acorn burnisher|acorn");  // 2026-12-24 · 2 players · burnisher type, like ball/beavertail
+crowd("Name a medical abbreviation", 91, "abc|abcs|airway breathing circulation");  // 2026-12-24 · 2 players · airway breathing circulation
+crowdAlias("Name a cause of crooked teeth", "wisdom teeth", "3rd molars|third molars");  // 2026-12-24 · 2 players · = wisdom teeth
+crowdAlias("Name a toothbrushing or flossing technique or tip", "brush for 2 minutes", "2 minutes|2 mins");  // 2026-12-24 · 2 players · = brush two minutes
+crowdAlias("Name a bacterial toxin or virulence factor", "streptodornase", "dnase");  // 2026-12-24 · 1 player · = bacterial DNase
+crowdAlias("Name a bacterial toxin or virulence factor", "streptococcal pyrogenic exotoxin", "speb");  // 2026-12-24 · 1 player · SpeB
+crowdAlias("Name a bacterium that causes disease in humans", "staphylococcus aureus", "stat arous|staph arous|staph areus");  // 2026-12-24 · 1 player · misspelling
+crowdAlias("Name a cause of bad breath", "dental abscess", "infected pulp|pulp necrosis|necrotic pulp");  // 2026-12-24 · 1 player · pulpal infection
+crowdAlias("Name a cause of bad breath", "cannabis", "marijuana|marijuana smoking");  // 2026-12-24 · 1 player · = cannabis
+crowdAlias("Name a cause of chronic cough", "lung cancer", "small cell carcinoma|small cell lung cancer|sclc");  // 2026-12-24 · 1 player · lung cancer subtype
+crowdAlias("Name a cause of difficulty chewing", "cracked tooth", "vertical root fracture|vrf");  // 2026-12-24 · 1 player · tooth fracture
+crowdAlias("Name a cause of neutropenia", "chemotherapy", "doxorubicin|adriamycin");  // 2026-12-24 · 1 player · chemo agent
+crowdAlias("Name a cause of pulmonary hypertension", "acute pulmonary embolism", "saddle pe|saddle pulmonary embolism");  // 2026-12-24 · 1 player · massive PE subtype
+crowdAlias("Name a cause of short stature", "shox deficiency", "shox gene deficiency|shox");  // 2026-12-24 · 1 player · = SHOX deficiency
+crowd("Name a disease or sign named after a person", 92, "wilkie syndrome|superior mesenteric artery syndrome|sma syndrome|wilkie");  // 2026-12-24 · 1 player · eponym for SMA syndrome
+crowdAlias("Name a drug given by intramuscular (IM) injection", "influenza vaccine", "fluvax|flu vax|flu vaccine");  // 2026-12-24 · 1 player · flu vaccine brand
+crowd("Name a drug that commonly causes constipation", 89, "erenumab|aimovig");  // 2026-12-24 · 1 player · labeled constipation warning
+crowdAlias("Name a drug that commonly causes constipation", "anticholinergics", "atropine");  // 2026-12-24 · 1 player · anticholinergic
+crowdAlias("Name a drug that must be stored in the refrigerator", "lorazepam oral concentrate", "lorazepam liquid|liquid lorazepam|lorazepam solution");  // 2026-12-24 · 1 player · same product
+crowd("Name a drug that should be taken with food", 89, "trazodone|desyrel");  // 2026-12-24 · 1 player · label: take after a meal or snack
+crowdAlias("Name a high-alert medication", "chemotherapy", "bevacizumab|avastin");  // 2026-12-24 · 1 player · antineoplastic = chemotherapy entry
+crowdAlias("Name a job in a dental office", "treatment coordinator", "treatment plan coordinator");  // 2026-12-24 · 1 player · = treatment coordinator
+crowdAlias("Name a risk factor for dental caries", "low socioeconomic status", "socioeconimic status|socioeconomic status");  // 2026-12-24 · 1 player · = low SES
+crowdAlias("Name a structure of the knee", "ligament of humphrey", "meniscofemoral ligament|meniscofemoral ligaments");  // 2026-12-24 · 1 player · generic for Humphrey/Wrisberg
+crowdAlias("Name a symptom of autism spectrum disorder", "sensitivity to loud noises", "nosie sensitivityy|noise sensitivity");  // 2026-12-24 · 1 player · = noise sensitivity
+crowdAlias("Name an eye drop medication", "artificial tears", "hylo forte|hylo|hyaluronic acid drops");  // 2026-12-24 · 1 player · lubricant drop brand
+crowd("Name an implant surgery or osseointegration term", 89, "tissue level implant|tissue level");  // 2026-12-24 · 1 player · counterpart of bone level implant
+crowdAlias("Name an inborn error of metabolism", "glucose-6-phosphate dehydrogenase deficiency", "gd6p|g6pd");  // 2026-12-24 · 1 player · misspelling

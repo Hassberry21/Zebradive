@@ -11958,3 +11958,93 @@ crowdAlias("Name a symptom of autism spectrum disorder", "sensitivity to loud no
 crowdAlias("Name an eye drop medication", "artificial tears", "hylo forte|hylo|hyaluronic acid drops");  // 2026-12-24 · 1 player · lubricant drop brand
 crowd("Name an implant surgery or osseointegration term", 89, "tissue level implant|tissue level");  // 2026-12-24 · 1 player · counterpart of bone level implant
 crowdAlias("Name an inborn error of metabolism", "glucose-6-phosphate dehydrogenase deficiency", "gd6p|g6pd");  // 2026-12-24 · 1 player · misspelling
+
+// ===== 2026-12-25 nightly review =====
+crowd("Name a cause of short stature", 95, "ataxia telangiectasia|ataxia teletangia|louis bar syndrome");  // 2026-12-25 · 1 player · growth retardation is a feature of A-T
+crowd("Name a cause of short stature", 85, "rett syndrome|rett");  // 2026-12-25 · 4 players · growth failure is a supportive criterion
+crowd("Name a drug that must be stored in the refrigerator", 90, "diltiazem injection|diltiazem|iv diltiazem|cardizem injection");  // 2026-12-25 · 1 player · IV vials stored at 2-8 C
+crowd("Name a drug that must be stored in the refrigerator", 90, "fosphenytoin|cerebyx");  // 2026-12-25 · 1 player · label: store at 2-8 C
+crowd("Name a drug that must be stored in the refrigerator", 90, "alglucosidase alfa|lumizyme");  // 2026-12-25 · 1 player · label: refrigerate vials 2-8 C
+crowd("Name a drug that needs renal dose adjustment", 87, "imipenem|imipenem cilastatin|imipenem-cilastatin|primaxin");  // 2026-12-25 · 1 player · dose reduced by CrCl per label
+crowd("Name a drug that causes peripheral neuropathy", 85, "enfortumab vedotin|padcev");  // 2026-12-25 · 1 player · neuropathy common (MMAE payload)
+crowd("Name a molecular biology term (DNA, RNA or protein synthesis)", 93, "cccdna|covalently closed circular dna");  // 2026-12-25 · 1 player · HBV episomal DNA form
+crowd("Name a part of the head or face", 80, "hippocampus");  // 2026-12-25 · 3 players · brain structure (like amygdala)
+crowd("Name a part of the head or face", 69, "ventricles of the brain|ventricles|ventricle|lateral ventricles|cerebral ventricles");  // 2026-12-25 · 6 players · CSF spaces of the brain
+crowd("Name a part of the head or face", 80, "middle meningeal artery");  // 2026-12-25 · 3 players · artery inside the skull
+crowd("Name a part of the head or face", 80, "levator labii superioris");  // 2026-12-25 · 3 players · muscle of facial expression
+crowd("Name a structure in the thorax or mediastinum", 95, "ligament of marshall|marshall ligament|vein of marshall");  // 2026-12-25 · 1 player · left atrial fold, remnant of left SVC
+crowd("Name a structure in the thorax or mediastinum", 95, "tendon of todaro|todaro tendon|tendon of todorado");  // 2026-12-25 · 1 player · right atrial landmark of Koch triangle
+crowd("Name a structure of the pelvis or perineum", 95, "corona mortis");  // 2026-12-25 · 1 player · obturator-epigastric anastomosis over pubic ramus
+crowd("Name a sign or finding on a dental X-ray", 88, "odontogenic keratocyst|keratocyst|okc|keratocystic odontogenic tumor");  // 2026-12-25 · 1 player · multilocular jaw radiolucency
+crowd("Name a sign or finding on a dental X-ray", 75, "hyoid bone|hyoid");  // 2026-12-25 · 3 players · radiopaque landmark on panoramic films
+crowd("Name an inactive ingredient (excipient) in medications", 77, "binders|binder");  // 2026-12-25 · 3 players · standard tablet excipient class
+crowd("Name a cardiovascular physiology term", 92, "sodium potassium pump|na k atpase|sodium potassium atpase|na+/k+ atpase");  // 2026-12-25 · 2 players · sets myocyte resting potential
+crowd("Name a cause of anemia", 87, "chronic myeloid leukemia|cml|chronic myelogenous leukemia");  // 2026-12-25 · 2 players · like the other leukemias listed
+crowdAlias("Name a cause of bad breath", "dental abscess", "dentoalveolar abscess");  // 2026-12-25 · 1 player · same thing
+crowdAlias("Name a cause of bad breath", "tongue coating", "hairy tongue|black hairy tongue");  // 2026-12-25 · 4 players · coated tongue condition
+crowdAlias("Name a cause of bad breath", "medications", "drugs");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of difficulty chewing", "dry mouth", "hyposalivation");  // 2026-12-25 · 1 player · same thing
+crowdAlias("Name a cause of difficulty chewing", "trismus", "locked jaw");  // 2026-12-25 · 1 player · plain English
+crowdAlias("Name a cause of difficulty chewing", "tmj disorder", "tmjd");  // 2026-12-25 · 1 player · abbreviation
+crowdAlias("Name a risk factor for dental caries", "previous caries", "ecisting restorations|existing restorations");  // 2026-12-25 · 1 player · prior restorations
+crowdAlias("Name a risk factor for dental caries", "enamel hypoplasia", "enamel quality|poor enamel quality");  // 2026-12-25 · 1 player · enamel defects
+crowdAlias("Name a risk factor for dental caries", "genetics", "genes");  // 2026-12-25 · 1 player · same thing
+crowdAlias("Name a sign or finding on a dental X-ray", "carotid artery calcification", "xarotid calcilfication|carotid calcification");  // 2026-12-25 · 1 player · same finding
+crowdAlias("Name a sign or finding on a dental X-ray", "cavity", "decay");  // 2026-12-25 · 3 players · same finding
+crowdAlias("Name a structure of the pelvis or perineum", "ischial tuberosity", "tuber ischiadicum");  // 2026-12-25 · 1 player · Latin name
+crowdAlias("Name a structure of the pelvis or perineum", "pubis", "pubic ramus|pubic rami");  // 2026-12-25 · 1 player · part of pubic bone
+crowdAlias("Name a structure of the shoulder", "glenoid", "socket|shoulder socket");  // 2026-12-25 · 3 players · plain English
+crowdAlias("Name a feature of Down syndrome", "small ears", "low ears");  // 2026-12-25 · 3 players · low set ears
+crowdAlias("Name a drug given by intramuscular (IM) injection", "influenza vaccine", "flu");  // 2026-12-25 · 5 players · flu shot
+crowdAlias("Name a hospital-acquired infection or pathogen", "urinary tract infection", "uti");  // 2026-12-25 · 3 players · abbreviation
+crowdAlias("Name a drug that needs renal dose adjustment", "metformin", "glumetza");  // 2026-12-25 · 1 player · brand of metformin ER
+crowdAlias("Name a teeth whitening method or product", "hydrogen peroxide", "peroxide");  // 2026-12-25 · 1 player · same thing
+crowdAlias("Name a toothbrushing or flossing technique or tip", "bass technique", "bass method");  // 2026-12-25 · 4 players · same thing
+crowdAlias("Name a type of vasculitis", "primary cns vasculitis", "cerebral vasculitis|cns vasculitis|primary angiitis of the cns");  // 2026-12-25 · 1 player · same thing
+crowdAlias("Name an antipsychotic", "rexulti", "brexipip");  // 2026-12-25 · 1 player · misspelling of brexpiprazole
+crowdAlias("Name an infection acquired from water, soil or the environment", "hepatitis a", "hep a");  // 2026-12-25 · 4 players · abbreviation
+crowdAlias("Name an infection acquired from water, soil or the environment", "vibrio vulnificus", "vulnificus");  // 2026-12-25 · 1 player · same organism
+crowdAlias("Name an operating room or surgical term", "sponge count", "count|the count");  // 2026-12-25 · 3 players · surgical count
+crowdAlias("Name an item on a crash cart", "defibrillator", "zoll");  // 2026-12-25 · 3 players · defibrillator brand
+crowdAlias("Name a symptom of major depression", "significant weight change", "weight gain");  // 2026-12-25 · 3 players · DSM weight change
+crowdAlias("Name a contraindication to estrogen-containing birth control", "history of blood clots", "pulmonary embolism|history of pulmonary embolism");  // 2026-12-25 · 3 players · VTE
+crowdAlias("Name a symptom", "tremor", "shaking");  // 2026-12-25 · 3 players · plain English
+crowdAlias("Name a symptom", "chills", "shivering");  // 2026-12-25 · 3 players · plain English
+crowdAlias("Name a reportable (notifiable) disease", "varicella", "vzv");  // 2026-12-25 · 1 player · varicella zoster virus
+crowdAlias("Name a cause of blood in the urine", "acute interstitial nephritis", "ain");  // 2026-12-25 · 2 players · abbreviation
+crowdAlias("Name a cause of digital clubbing", "lung cancer", "small cell lung carcinoma");  // 2026-12-25 · 2 players · lung cancer type
+crowdAlias("Name a cause of digital clubbing", "ulcerative colitis", "uc");  // 2026-12-25 · 2 players · abbreviation
+crowdAlias("Name a cause of bleeding or easy bruising", "senile purpura", "thin skin");  // 2026-12-25 · 2 players · fragile aged skin
+crowdAlias("Name a cause of bleeding or easy bruising", "trauma", "injury");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of coughing up blood", "trauma", "stabbing|injury");  // 2026-12-25 · 4 players · penetrating chest trauma
+crowdAlias("Name a cause of coughing up blood", "lung cancer", "pancoast tumour|pancoast tumor");  // 2026-12-25 · 2 players · apical lung cancer
+crowdAlias("Name a bone or landmark of the skull", "condyle", "condylar process");  // 2026-12-25 · 2 players · same structure
+crowdAlias("Name a cause of dizziness or vertigo", "bppv", "otoliths");  // 2026-12-25 · 2 players · displaced otoconia
+crowdAlias("Name a cause of dizziness or vertigo", "multiple sclerosis", "ms");  // 2026-12-25 · 2 players · abbreviation
+crowdAlias("Name a cause of dizziness or vertigo", "medications", "drugs");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of dizziness or vertigo", "alcohol intoxication", "intoxication");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of dizziness or vertigo", "cannabis", "marijuana");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of dizziness or vertigo", "aspirin toxicity", "aspirin overdose");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of double vision (diplopia)", "strabismus", "cross eyed|cross eyes");  // 2026-12-25 · 2 players · plain English
+crowdAlias("Name a cause of double vision (diplopia)", "graves ophthalmopathy", "hyperthyroidism");  // 2026-12-25 · 2 players · thyroid eye disease
+crowdAlias("Name a cause of double vision (diplopia)", "head trauma", "blunt force trauma");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of double vision (diplopia)", "alcohol intoxication", "ethanol");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of double vision (diplopia)", "drug toxicity", "medicine|medication");  // 2026-12-25 · 2 players · medication side effect
+crowdAlias("Name a cause of dry mouth", "sjogren syndrome", "sjrogens disease|sjogrens disease");  // 2026-12-25 · 2 players · misspelling
+crowdAlias("Name a cause of dry mouth", "radiation therapy", "cancer treatment");  // 2026-12-25 · 2 players · head/neck cancer treatment
+crowdAlias("Name a cause of elevated liver enzymes", "hepatitis e", "hep e");  // 2026-12-25 · 2 players · abbreviation
+crowdAlias("Name a cause of elevated liver enzymes", "herbal supplements", "turmeric");  // 2026-12-25 · 2 players · documented herbal DILI (LiverTox)
+crowdAlias("Name a cause of elevated troponin", "chronic kidney disease", "aki|acute kidney injury");  // 2026-12-25 · 2 players · renal failure
+crowdAlias("Name a cause of elevated troponin", "tachyarrhythmia", "cardiac arrhythmia");  // 2026-12-25 · 2 players · same thing
+crowdAlias("Name a cause of elevated troponin", "rhabdomyolysis", "dermatomyositis");  // 2026-12-25 · 2 players · myositis already alias
+crowdAlias("Name a cause of disseminated intravascular coagulation (DIC)", "snake bite", "snake venom");  // 2026-12-25 · 2 players · envenomation
+crowdAlias("Name a cause of ataxia", "medications", "meds");  // 2026-12-25 · 2 players · abbreviation
+crowdAlias("Name a complication of cancer", "taste changes", "loss of taste");  // 2026-12-25 · 4 players · same thing
+crowdAlias("Name a factor that delays wound healing", "anticoagulants", "blood thinners");  // 2026-12-25 · 4 players · plain English
+crowdAlias("Name a food that is good for your teeth", "green tea", "tea");  // 2026-12-25 · 3 players · tea
+crowdAlias("Name a part of the head or face", "cranial nerves", "hypoglossal nerve|hypoglossus|vestibulocochlear nerve");  // 2026-12-25 · 12 players · cranial nerve
+crowdAlias("Name a part of the head or face", "brainstem", "midbrain");  // 2026-12-25 · 3 players · part of brainstem
+crowdAlias("Name a part of the head or face", "gums", "gingiva");  // 2026-12-25 · 3 players · medical term
+crowdAlias("Name a part of the head or face", "eyelids", "lid");  // 2026-12-25 · 3 players · same thing
+crowdAlias("Name a part of the head or face", "trigeminal nerve", "inferior alevolar negre|inferior alveolar nerve");  // 2026-12-25 · 1 player · trigeminal branch
+crowdAlias("Name a structure in the thorax or mediastinum", "left recurrent laryngeal nerve", "laryngeal nerve");  // 2026-12-25 · 1 player · recurrent laryngeal nerve

@@ -12048,3 +12048,112 @@ crowdAlias("Name a part of the head or face", "gums", "gingiva");  // 2026-12-25
 crowdAlias("Name a part of the head or face", "eyelids", "lid");  // 2026-12-25 · 3 players · same thing
 crowdAlias("Name a part of the head or face", "trigeminal nerve", "inferior alevolar negre|inferior alveolar nerve");  // 2026-12-25 · 1 player · trigeminal branch
 crowdAlias("Name a structure in the thorax or mediastinum", "left recurrent laryngeal nerve", "laryngeal nerve");  // 2026-12-25 · 1 player · recurrent laryngeal nerve
+crowdAlias("Name a primary immunodeficiency", "x-linked agammaglobulinemia", "agammaglobulinemia");  // 2026-12-26 · 4 players · usual shorthand for Bruton XLA
+crowdAlias("Name a symptom", "bruising", "purpura");  // 2026-12-26 · 4 players · purpura = bleeding into skin
+crowdAlias("Name a symptom", "tingling", "tingle");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a symptom", "tremor", "trembling");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a symptom", "runny nose", "coryza");  // 2026-12-26 · 3 players · coryza = rhinorrhea
+crowdAlias("Name a symptom", "somnolence", "drowsy");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a symptom", "polyphagia", "hungry|hunger");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a symptom", "light sensitivity", "photosensitivity");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a symptom", "anhedonia", "loss of interest");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a symptom", "flatulence", "fart|farting|farts");  // 2026-12-26 · 4 players · plain English
+crowdAlias("Name a symptom", "chest pain", "pleuritic pain|pleuritic chest pain");  // 2026-12-26 · 1 player · type of chest pain
+crowdAlias("Name a symptom", "blood in stool", "jelly currant stool|currant jelly stool");  // 2026-12-26 · 1 player · bloody mucoid stool
+crowdAlias("Name a symptom", "discharge", "pus|purulent discharge");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a warning sign of cancer", "asymmetric mole", "asymmetry");  // 2026-12-26 · 4 players · ABCDE: asymmetry
+crowdAlias("Name a warning sign of cancer", "night sweats", "sweating|sweats");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a palliative or hospice care term", "artificial nutrition and hydration", "tpn|total parenteral nutrition|g tube|parenteral nutrition");  // 2026-12-26 · 8 players · artificial nutrition at end of life
+crowdAlias("Name a palliative or hospice care term", "goals of care", "end of life counseling|end of life discussion");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a skin finding or type of skin lesion", "pustule", "pimple|pimples");  // 2026-12-26 · 3 players · plain English
+crowdAlias("Name a skin finding or type of skin lesion", "laceration", "cut");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a step in a dental cleaning visit", "ultrasonic scaling", "cavitron");  // 2026-12-26 · 3 players · brand of ultrasonic scaler
+crowdAlias("Name a step in a dental cleaning visit", "x rays", "radiographs|radiograph");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a cause of failure to thrive in a child", "congenital heart disease", "tof|pda|truncus arterious|tetralogy of fallot|patent ductus arteriosus|truncus arteriosus");  // 2026-12-26 · 5 players · CHD subtypes
+crowdAlias("Name a cause of failure to thrive in a child", "fetal alcohol syndrome", "alcohol|prenatal alcohol exposure");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a cause of failure to thrive in a child", "poverty", "socioeconomic status|money|low socioeconomic status");  // 2026-12-26 · 4 players · same answer
+crowdAlias("Name a cause of failure to thrive in a child", "maternal depression", "depression");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a diagnostic test for an infectious disease", "afb smear", "ziehl nielson|ziehl neelsen|ziehl nielsen");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a teeth whitening method or product", "kor whitening", "kor");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a teeth whitening method or product", "inside outside bleaching", "internal external bvleaching|internal external bleaching");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a body part that comes in pairs", "pinky toes", "little toe|little toes");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of sudden cardiac death", "acute myocardial infarction", "posterior mi|posterior myocardial infarction");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a cause of sudden cardiac death", "myocardial rupture", "ventricular septum rupture|ventricular septal rupture");  // 2026-12-26 · 1 player · mechanical MI complication
+crowdAlias("Name an interventional radiology procedure", "mechanical thrombectomy", "embolectomy|thrombectomy|catheter embolectomy");  // 2026-12-26 · 4 players · same answer
+crowdAlias("Name an interventional radiology procedure", "pulmonary embolism thrombectomy", "pulmonary artery thrombectomy");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name an interventional radiology procedure", "ureteral stent placement", "renal stent");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name an interventional radiology procedure", "central venous catheter placement", "venous catheter|venous catheter placement");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name an interventional radiology procedure", "hysterosalpingogram", "salpingogram");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a sign of teeth grinding (bruxism)", "enlarged masseter muscles", "big massester|big masseter|big masseters");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a sign of teeth grinding (bruxism)", "tooth mobility", "mobility");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a pediatric dentistry term or procedure", "pulpotomy", "baby root canal");  // 2026-12-26 · 1 player · colloquial name
+crowdAlias("Name a dental X-ray error", "double exposure", "double image");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a dental X-ray error", "foreshortening", "too short|images too short");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a dental X-ray error", "backwards film", "backward receptor|backwards receptor|reversed receptor");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a type of IV fluid", "normal saline", "nacl");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a cause of ST elevation", "cardiac contusion", "trauma|chest trauma|blunt chest trauma");  // 2026-12-26 · 3 players · same answer
+crowdAlias("Name a cause of blood in the urine", "trauma", "injury");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of erectile dysfunction", "ssris", "lexapro|escitalopram");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of erectile dysfunction", "aging", "old");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of erectile dysfunction", "benign prostatic hyperplasia", "enlarged prostate");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of excessive daytime sleepiness", "obstructive sleep apnea", "cpap noncompliance|untreated sleep apnea");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial asymmetry", "jaw fracture", "broken jaw");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial asymmetry", "malocclusion", "class 3|class iii|class iii malocclusion|class 3 malocclusion");  // 2026-12-26 · 4 players · same answer
+crowdAlias("Name a cause of a toothache", "vertical root fracture", "vrf");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of eosinophilia", "parasites", "tapeworm|pinworm|tapeworms|pinworms");  // 2026-12-26 · 4 players · same answer
+crowdAlias("Name a cause of eosinophilia", "schistosomiasis", "schistosoma");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fever", "hiv", "aids");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fever", "q fever", "coxiella|coxiella burnetii");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fever", "familial mediterranean fever", "mediterranean fever|fmf");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fever", "sepsis", "septic shock");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fever", "leukemia", "cml|chronic myeloid leukemia");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fever", "alcohol withdrawal", "withdrawal");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fatigue", "chronic fatigue syndrome", "cfs");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fatigue", "iron deficiency", "low ferritin");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fatigue", "leukemia", "cml|chronic myeloid leukemia");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of fatigue", "post viral fatigue", "chikungunya");  // 2026-12-26 · 2 players · chronic post-chikungunya fatigue
+crowdAlias("Name a cause of food poisoning", "hepatitis a", "hep a");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of frequent urination", "chronic kidney disease", "kidney failure");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of gingival enlargement", "gingival abscess", "abscess");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of gingival enlargement", "squamous cell carcinoma", "gum cancer");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of enamel hypoplasia or hypomineralization", "malnutrition", "nutrient deficiency");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of enamel hypoplasia or hypomineralization", "high fever in childhood", "childhood illness");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial swelling", "cheilitis granulomatosa", "ofg");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial swelling", "jaw fracture", "fracture");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of elevated troponin", "strenuous exercise", "workout");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of elevated troponin", "myocardial infarction", "reinfarction");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial nerve palsy", "ramsay hunt syndrome", "zoster|herpes zoster");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial nerve palsy", "temporal bone fracture", "tbi|head injury|traumatic brain injury");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a cause of facial nerve palsy", "facial nerve schwannoma", "schwannoma");  // 2026-12-26 · 2 players · same answer
+crowdAlias("Name a component or cell of the blood", "serum", "sera");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a course or subject in dental school", "cariology", "dental caries");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a dental bur or handpiece", "tapered fissure bur", "702|702 bur|701 bur");  // 2026-12-26 · 1 player · 700-series tapered crosscut
+crowdAlias("Name a medical emergency in the dental office", "hypertensive crisis", "malignant hypertension|hypertensive emergency");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name an infection control step in a dental office", "sharps container", "sharps in sharps bin|sharps disposal");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name an infection control step in a dental office", "impression disinfection", "disinfect alginate|disinfect impressions");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a ligament or tendon", "flexor carpi ulnaris tendon", "fcu tendon|fcu");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a molecular biology term (DNA, RNA or protein synthesis)", "topoisomerase", "topomierase");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a molecular biology term (DNA, RNA or protein synthesis)", "leucine zipper", "zipper");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a molecular biology term (DNA, RNA or protein synthesis)", "protein folding", "misfolding|protein misfolding");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a molecular biology term (DNA, RNA or protein synthesis)", "gel electrophoresis", "electrophoresis");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name a warning sign of oral cancer", "red and white patches", "discoloration|discolouration");  // 2026-12-26 · 4 players · same answer
+crowdAlias("Name a warning sign of oral cancer", "lump in mouth", "lump in gum");  // 2026-12-26 · 1 player · same answer
+crowdAlias("Name an over-the-counter medication", "vitamin b12", "b12");  // 2026-12-26 · 1 player · same answer
+crowd("Name a symptom", 79, "hyperactivity");  // 2026-12-26 · 3 players · core ADHD symptom
+crowd("Name a body part that comes in pairs", 73, "hamates|hamate");  // 2026-12-26 · 3 players · one per wrist, like lunate/scaphoid
+crowd("Name a body part that comes in pairs", 87, "styloid processes|styloid process");  // 2026-12-26 · 1 player · paired temporal styloids
+crowd("Name a body part that comes in pairs", 79, "acls|acl|anterior cruciate ligaments|anterior cruciate ligament");  // 2026-12-26 · 2 players · one per knee
+crowd("Name a skin finding or type of skin lesion", 87, "kaposi sarcoma|kaposis sarcoma");  // 2026-12-26 · 1 player · violaceous skin lesion; melanoma already listed
+crowd("Name a skin finding or type of skin lesion", 87, "squamous cell carcinoma|scc|cutaneous squamous cell carcinoma");  // 2026-12-26 · 1 player · skin cancer lesion
+crowd("Name a gastrointestinal disorder", 83, "colitis|infectious colitis");  // 2026-12-26 · 3 players · generic colitis
+crowd("Name a gastrointestinal disorder", 93, "gastric outlet obstruction|goo|pyloric obstruction");  // 2026-12-26 · 1 player · standard GI disorder
+crowd("Name a microbiology term", 92, "bacterium|bacteria");  // 2026-12-26 · 3 players · basic term; virus/fungi listed
+crowd("Name a teeth whitening method or product", 74, "enlighten|enlighten whitening|enlighten evolution");  // 2026-12-26 · 3 players · professional whitening system
+crowd("Name a drug that is a P-glycoprotein (P-gp) substrate, inhibitor or inducer", 71, "clopidogrel|plavix");  // 2026-12-26 · 3 players · P-gp (ABCB1) substrate
+crowd("Name a cause of fever", 87, "chagas disease|chagas|trypanosoma cruzi");  // 2026-12-26 · 2 players · acute Chagas causes fever
+crowd("Name a cause of fatigue", 86, "constrictive pericarditis");  // 2026-12-26 · 2 players · low output causes fatigue
+crowd("Name a cause of foot pain", 58, "foot injury|injury|trauma|stubbed toe");  // 2026-12-26 · 4 players · trauma to the foot
+crowd("Name a cause of thrombocytopenia", 94, "parvovirus b19|parvovirus|parvo b19");  // 2026-12-26 · 1 player · marrow suppression; HIV/EBV listed
+crowd("Name a drug that causes bradycardia", 85, "phenylephrine|neo-synephrine");  // 2026-12-26 · 1 player · reflex bradycardia (FDA label)
+crowd("Name a diagnostic test for an infectious disease", 96, "macconkey agar|macconkey|macconkey agar culture|mackongey agar");  // 2026-12-26 · 1 player · gram-negative culture medium
+crowd("Name an X-linked recessive disease", 94, "ipex syndrome|ipex|foxp3 deficiency");  // 2026-12-26 · 1 player · FOXP3, X-linked recessive

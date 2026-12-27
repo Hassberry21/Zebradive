@@ -12157,3 +12157,98 @@ crowd("Name a cause of thrombocytopenia", 94, "parvovirus b19|parvovirus|parvo b
 crowd("Name a drug that causes bradycardia", 85, "phenylephrine|neo-synephrine");  // 2026-12-26 · 1 player · reflex bradycardia (FDA label)
 crowd("Name a diagnostic test for an infectious disease", 96, "macconkey agar|macconkey|macconkey agar culture|mackongey agar");  // 2026-12-26 · 1 player · gram-negative culture medium
 crowd("Name an X-linked recessive disease", 94, "ipex syndrome|ipex|foxp3 deficiency");  // 2026-12-26 · 1 player · FOXP3, X-linked recessive
+
+// ===== 2026-12-27 nightly review =====
+crowd("Name a body part that comes in pairs", 69, "malleus|mallei");  // 2026-12-27 · 5 players · middle ear ossicle, one per ear (incus listed)
+crowd("Name a body part that comes in pairs", 73, "talus|tali|talus bones");  // 2026-12-27 · 4 players · ankle bone, one per foot
+crowd("Name a body part that comes in pairs", 77, "pcls|pcl|posterior cruciate ligaments|posterior cruciate ligament");  // 2026-12-27 · 3 players · one per knee (acls listed)
+crowd("Name a body part that comes in pairs", 77, "mcls|mcl|medial collateral ligaments|medial collateral ligament");  // 2026-12-27 · 3 players · one per knee
+crowd("Name a body part that comes in pairs", 83, "lcls|lcl|lateral collateral ligaments|lateral collateral ligament");  // 2026-12-27 · 2 players · one per knee
+crowd("Name a body part that comes in pairs", 83, "tragus|tragi");  // 2026-12-27 · 2 players · ear cartilage, one per ear
+crowd("Name a body part that comes in pairs", 83, "iliac veins|iliac vein|common iliac veins");  // 2026-12-27 · 2 players · left and right (iliac arteries listed)
+crowd("Name a cause of coughing up blood", 91, "amyloidosis|tracheobronchial amyloidosis|pulmonary amyloidosis");  // 2026-12-27 · 2 players · tracheobronchial amyloid presents with hemoptysis
+crowd("Name a cause of crooked teeth", 91, "ectodermal dysplasia");  // 2026-12-27 · 1 player · hypodontia, peg teeth, malocclusion
+crowd("Name a cause of disseminated intravascular coagulation (DIC)", 90, "staphylococcus aureus sepsis|staph aureus|staphylococcus aureus|s aureus");  // 2026-12-27 · 2 players · sepsis organism (pneumococcal sepsis listed)
+crowd("Name a cause of facial asymmetry", 87, "inferior alveolar nerve block|id block|ian block|inferior dental block|ianb");  // 2026-12-27 · 2 players · transient facial palsy from IANB into parotid
+crowd("Name a cause of hair loss", 86, "peripheral artery disease|pad|peripheral arterial disease");  // 2026-12-27 · 2 players · classic leg hair loss
+crowd("Name a cause of hearing loss", 65, "labyrinthitis|labrynthitis");  // 2026-12-27 · 2 players · inner ear inflammation, SNHL
+crowd("Name a cause of heart palpitations", 89, "chagas disease|chagas|chagas cardiomyopathy");  // 2026-12-27 · 2 players · arrhythmias of chagas cardiomyopathy
+crowd("Name a cause of hemolytic anemia", 82, "cirrhosis|spur cell anemia|liver disease");  // 2026-12-27 · 2 players · spur cell hemolytic anemia
+crowd("Name a drug that requires routine lab monitoring", 87, "cytarabine|ara-c|cytosine arabinoside");  // 2026-12-27 · 1 player · CBC monitoring per label
+crowd("Name a drug that requires routine lab monitoring", 87, "arsenic trioxide|trisenox");  // 2026-12-27 · 1 player · ECG/electrolyte monitoring (boxed warning)
+crowd("Name a drug usually taken at bedtime or in the evening", 73, "rivaroxaban|xarelto");  // 2026-12-27 · 4 players · AF dose taken with the evening meal (FDA label)
+crowd("Name a medical ethics or legal concept", 85, "tort|tort law");  // 2026-12-27 · 4 players · civil wrong; malpractice is a tort
+crowd("Name a word ending in -itis", 86, "mesenteritis|mesentritis|sclerosing mesenteritis");  // 2026-12-27 · 1 player · real -itis term
+crowd("Name a birth defect or congenital anomaly", 92, "ectodermal dysplasia");  // 2026-12-27 · 1 player · congenital genetic syndrome
+crowd("Name a birth defect or congenital anomaly", 86, "sickle cell disease|sickle cell anemia|sickle cell");  // 2026-12-27 · 2 players · inherited; March of Dimes birth defect (Turner/Klinefelter listed)
+crowdAlias("Name a body part that comes in pairs", "ears", "pinna|pinnae|auricle|auricles");  // 2026-12-27 · 4 players · same as ears
+crowdAlias("Name a body part that comes in pairs", "buttocks", "buttcheeks|butt cheeks");  // 2026-12-27 · 3 players · same as buttocks
+crowdAlias("Name a body part that comes in pairs", "pinky fingers", "pinkie|pinkies");  // 2026-12-27 · 1 player · same as pinky fingers
+crowdAlias("Name a cardiac procedure or intervention", "balloon atrial septostomy", "septostomy|atrial septostomy");  // 2026-12-27 · 2 players · same as balloon atrial septostomy
+crowdAlias("Name a cardiac procedure or intervention", "total artificial heart", "artificial heart");  // 2026-12-27 · 2 players · same as total artificial heart
+crowdAlias("Name a cardiac procedure or intervention", "transcatheter tricuspid valve repair", "tricuspid edge to edge repair|tricuspid teer");  // 2026-12-27 · 1 player · same as transcatheter tricuspid valve repair
+crowdAlias("Name a cause of a toothache", "acid erosion", "erosion|dental erosion|tooth erosion");  // 2026-12-27 · 2 players · same as acid erosion
+crowdAlias("Name a cause of a toothache", "cracked tooth", "cracked cusp");  // 2026-12-27 · 1 player · same as cracked tooth
+crowdAlias("Name a cause of a toothache", "periapical abscess", "pareriapical absceeess");  // 2026-12-27 · 1 player · same as periapical abscess
+crowdAlias("Name a cause of a toothache", "temporomandibular disorder", "tmd|tmd referred pain");  // 2026-12-27 · 1 player · same as temporomandibular disorder
+crowdAlias("Name a cause of crooked teeth", "losing baby teeth early", "early exfoliation|premature exfoliation");  // 2026-12-27 · 2 players · same as losing baby teeth early
+crowdAlias("Name a cause of disseminated intravascular coagulation (DIC)", "acute promyelocytic leukemia", "pml");  // 2026-12-27 · 2 players · same as acute promyelocytic leukemia
+crowdAlias("Name a cause of eosinophilia", "drug reaction", "lamotrigine|lamotri̇ji̇ne");  // 2026-12-27 · 1 player · same as drug reaction
+crowdAlias("Name a cause of facial nerve palsy", "facial trauma", "car crash");  // 2026-12-27 · 2 players · same as facial trauma
+crowdAlias("Name a cause of hair loss", "medications", "hydroxychloroquine|drugs");  // 2026-12-27 · 4 players · same as medications
+crowdAlias("Name a cause of hair loss", "ringworm", "fungal infection");  // 2026-12-27 · 2 players · same as ringworm
+crowdAlias("Name a cause of hair loss", "stress", "anxiety");  // 2026-12-27 · 2 players · same as stress
+crowdAlias("Name a cause of hand or wrist pain", "carpal tunnel syndrome", "carpel tunnel|chronic carpal tunnel");  // 2026-12-27 · 4 players · same as carpal tunnel syndrome
+crowdAlias("Name a cause of headache", "brain tumor", "glioma|astrocytoma");  // 2026-12-27 · 4 players · same as brain tumor
+crowdAlias("Name a cause of hearing loss", "ototoxic drugs", "gentamicin|vancomycin|antibiotics|ototoxicity");  // 2026-12-27 · 8 players · same as ototoxic drugs
+crowdAlias("Name a cause of hearing loss", "noise exposure", "loud noise|loud|music|loud music|explosion");  // 2026-12-27 · 8 players · same as noise exposure
+crowdAlias("Name a cause of hearing loss", "aging", "age");  // 2026-12-27 · 2 players · same as aging
+crowdAlias("Name a cause of heart failure", "coronary artery disease", "arteriosclerosis|atherosclerosis");  // 2026-12-27 · 2 players · same as coronary artery disease
+crowdAlias("Name a cause of heart failure", "mitral valve prolapse", "valve prolapse");  // 2026-12-27 · 2 players · same as mitral valve prolapse
+crowdAlias("Name a cause of heart palpitations", "hypertrophic cardiomyopathy", "hocm|hcm");  // 2026-12-27 · 2 players · same as hypertrophic cardiomyopathy
+crowdAlias("Name a cause of heart palpitations", "alcohol", "holiday heart|holiday heart syndrome");  // 2026-12-27 · 2 players · same as alcohol
+crowdAlias("Name a cause of heart palpitations", "anxiety", "panic disorder");  // 2026-12-27 · 2 players · same as anxiety
+crowdAlias("Name a cause of hemolytic anemia", "drug induced hemolysis", "cyclosporine|tacrolimus");  // 2026-12-27 · 4 players · same as drug induced hemolysis
+crowdAlias("Name a cause of hemolytic anemia", "transfusion reaction", "abo|abo incompatibility");  // 2026-12-27 · 2 players · same as transfusion reaction
+crowdAlias("Name a cause of high blood sugar", "infection", "uti");  // 2026-12-27 · 2 players · same as infection
+crowdAlias("Name a cause of high blood sugar", "sugary food", "sugary drinks");  // 2026-12-27 · 2 players · same as sugary food
+crowdAlias("Name a cause of hives or angioedema", "insect stings", "bee|bee sting");  // 2026-12-27 · 2 players · same as insect stings
+crowdAlias("Name a cause of hyperkalemia", "potassium supplements", "potassium overdose");  // 2026-12-27 · 3 players · same as potassium supplements
+crowdAlias("Name a cause of hyperkalemia", "congenital adrenal hyperplasia", "21 hydroxylase deficiency|classic 21 a hydroxlayse deficnty");  // 2026-12-27 · 1 player · same as congenital adrenal hyperplasia
+crowdAlias("Name a cause of hyperkalemia", "glomerulonephritis", "psgn|post streptococcal glomerulonephritis");  // 2026-12-27 · 1 player · same as glomerulonephritis
+crowdAlias("Name a cause of mouth sores", "biting your cheek", "bite");  // 2026-12-27 · 3 players · same as biting your cheek
+crowdAlias("Name a cause of rhabdomyolysis", "duchenne muscular dystrophy", "muscular dystrophy");  // 2026-12-27 · 4 players · same as duchenne muscular dystrophy
+crowdAlias("Name a cause of rhabdomyolysis", "strenuous exercise", "run|running|working out");  // 2026-12-27 · 4 players · same as strenuous exercise
+crowdAlias("Name a cause of rhabdomyolysis", "serotonin syndrome", "seritonin");  // 2026-12-27 · 1 player · same as serotonin syndrome
+crowdAlias("Name a complication of dental implants", "infection", "abscess|abcess");  // 2026-12-27 · 3 players · same as infection
+crowdAlias("Name a complication of dental implants", "peri implant mucositis", "mucositis");  // 2026-12-27 · 3 players · same as peri implant mucositis
+crowdAlias("Name a complication of dental implants", "sinus problems", "sinus involvment|sinus involvement");  // 2026-12-27 · 1 player · same as sinus problems
+crowdAlias("Name a component or cell of the blood", "t cells", "tcell");  // 2026-12-27 · 1 player · same as t cells
+crowdAlias("Name a disease linked to an HLA type", "ankylosing spondylitis", "ankilozan spondilit");  // 2026-12-27 · 1 player · same as ankylosing spondylitis
+crowdAlias("Name a drug that causes gynecomastia", "estrogens", "ocp|ocps|oral contraceptives|birth control pills");  // 2026-12-27 · 4 players · same as estrogens
+crowdAlias("Name a drug that requires routine lab monitoring", "tenofovir", "vemlidy|tenofovir alafenamide");  // 2026-12-27 · 1 player · same as tenofovir
+crowdAlias("Name a drug that requires routine lab monitoring", "statins", "pravastatin");  // 2026-12-27 · 1 player · same as statins
+crowdAlias("Name a gastrointestinal or liver infection", "amebic liver abscess", "amoebic abscess|amoebic liver abscess");  // 2026-12-27 · 1 player · same as amebic liver abscess
+crowdAlias("Name a gastrointestinal or liver infection", "diphyllobothrium latum", "diophlybothriu latun");  // 2026-12-27 · 1 player · same as diphyllobothrium latum
+crowdAlias("Name a gastrointestinal or liver infection", "schistosomiasis", "schistosoma");  // 2026-12-27 · 1 player · same as schistosomiasis
+crowdAlias("Name a heart condition", "ventricular tachycardia", "vtach|v tach");  // 2026-12-27 · 3 players · same as ventricular tachycardia
+crowdAlias("Name a medical imaging test", "mri", "mr");  // 2026-12-27 · 3 players · same as mri
+crowdAlias("Name a mental health disorder", "postpartum depression", "ppd");  // 2026-12-27 · 3 players · same as postpartum depression
+crowdAlias("Name a mental health disorder", "schizotypal personality", "schizotypical");  // 2026-12-27 · 3 players · same as schizotypal personality
+crowdAlias("Name a nursing organization or professional association", "sigma theta tau", "stti");  // 2026-12-27 · 1 player · same as sigma theta tau
+crowdAlias("Name a nutrient deficiency disease", "vitamin k deficiency", "vit k deficiency");  // 2026-12-27 · 3 players · same as vitamin k deficiency
+crowdAlias("Name a piece of equipment in a dental office", "minnesota retractor", "retractor|cheek retractor");  // 2026-12-27 · 4 players · same as minnesota retractor
+crowdAlias("Name a salivary gland disorder", "sialolithiasis", "sioloths|sialolith|sialoliths");  // 2026-12-27 · 3 players · same as sialolithiasis
+crowdAlias("Name a sign of a cavity", "pain on percussion", "ttp|tender to percussion");  // 2026-12-27 · 3 players · same as pain on percussion
+crowdAlias("Name a sign of a cavity", "pain at night", "nocturnal disturbance");  // 2026-12-27 · 1 player · same as pain at night
+crowdAlias("Name a sign of sepsis", "chills", "shaking|rigors");  // 2026-12-27 · 3 players · same as chills
+crowdAlias("Name a systemic disease with oral signs", "hand foot and mouth disease", "foot and mouth");  // 2026-12-27 · 3 players · same as hand foot and mouth disease
+crowdAlias("Name a tongue condition", "squamous cell carcinoma of tongue", "scc");  // 2026-12-27 · 1 player · same as squamous cell carcinoma of tongue
+crowdAlias("Name a way to prevent cavities", "dental checkups", "visit dentist|visit the dentist");  // 2026-12-27 · 1 player · same as dental checkups
+crowdAlias("Name a word ending in -itis", "cholecystitis", "cholesistis");  // 2026-12-27 · 1 player · same as cholecystitis
+crowdAlias("Name an infection control step in a dental office", "disinfecting surfaces", "disinfection|sanitize");  // 2026-12-27 · 7 players · same as disinfecting surfaces
+crowdAlias("Name an infection control step in a dental office", "n95 respirator", "ffp3 mask|ffp3");  // 2026-12-27 · 1 player · same as n95 respirator
+crowdAlias("Name something to teach new parents about newborn care", "swaddling", "wrap|wrapping");  // 2026-12-27 · 1 player · same as swaddling
+crowdAlias("Name a breastfeeding term or problem", "cracked nipples", "cracking");  // 2026-12-27 · 1 player · same as cracked nipples
+crowdAlias("Name a bacterium that causes disease in humans", "streptococcus", "strepcoccal");  // 2026-12-27 · 2 players · same as streptococcus
+crowdAlias("Name a complication of anesthesia or sedation", "cardiac arrest", "flatline");  // 2026-12-27 · 1 player · same as cardiac arrest

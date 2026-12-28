@@ -12252,3 +12252,67 @@ crowdAlias("Name something to teach new parents about newborn care", "swaddling"
 crowdAlias("Name a breastfeeding term or problem", "cracked nipples", "cracking");  // 2026-12-27 · 1 player · same as cracked nipples
 crowdAlias("Name a bacterium that causes disease in humans", "streptococcus", "strepcoccal");  // 2026-12-27 · 2 players · same as streptococcus
 crowdAlias("Name a complication of anesthesia or sedation", "cardiac arrest", "flatline");  // 2026-12-27 · 1 player · same as cardiac arrest
+
+// ===== 2026-12-28 nightly answer review =====
+crowd("Name a rehabilitation or physical medicine (PM&R) term", 90, "pain medicine|pain management");  // 2026-12-28 · 3 players · PM&R subspecialty
+crowd("Name a body part that comes in pairs", 83, "pisiform bones|pisiform|pisiforms");  // 2026-12-28 · 2 players · one per wrist
+crowd("Name a body part that comes in pairs", 83, "piriformis muscles|piriformis");  // 2026-12-28 · 2 players · bilateral muscle
+crowd("Name a cause of bleeding gums", 91, "periodontal abscess|periodontal abcess|gum abscess");  // 2026-12-28 · 1 player · gingival bleeding/suppuration with periodontal abscess
+crowd("Name a cause of hypoglycemia", 97, "acute fatty liver of pregnancy|aflp");  // 2026-12-28 · 1 player · hypoglycemia is a classic AFLP feature
+crowd("Name a drug that comes as a powder for reconstitution", 89, "sildenafil|revatio");  // 2026-12-28 · 1 player · Revatio powder for oral suspension
+crowd("Name a radiopaque jaw lesion", 89, "retained root tip|root tip|retained root|retained root fragment");  // 2026-12-28 · 1 player · retained root is a standard radiopacity
+crowdAlias("Name a healthy habit", "avoiding drugs", "no drugs");  // 2026-12-28 · 5 players · same habit
+crowdAlias("Name a complication of anesthesia or sedation", "anaphylaxis", "allergy|allergic reaction");  // 2026-12-28 · 4 players · plain English
+crowdAlias("Name an item on a preoperative checklist", "site marking", "correct limb|correct site");  // 2026-12-28 · 5 players · site/side verification
+crowdAlias("Name a food or drink that causes cavities", "soda", "fanta");  // 2026-12-28 · 4 players · soda brand
+crowdAlias("Name a rehabilitation or physical medicine (PM&R) term", "osteopathic manipulative treatment", "omm|osteopathic manipulative medicine");  // 2026-12-28 · 4 players · same thing
+crowdAlias("Name an item on a preoperative checklist", "skin prep", "iodine|betadine|chg wipes|chlorhexidine wipes");  // 2026-12-28 · 6 players · skin prep
+crowdAlias("Name an animal known for its teeth or tusks", "wild boar", "pig|pigs|boar");  // 2026-12-28 · 3 players · boars have tusks
+crowdAlias("Name a healthy habit", "getting vaccinated", "vaccine|vaccines");  // 2026-12-28 · 3 players · same habit
+crowdAlias("Name a rehabilitation or physical medicine (PM&R) term", "shoulder subluxation", "subluxation");  // 2026-12-28 · 3 players · hemiplegic shoulder subluxation
+crowdAlias("Name a food or drink that causes cavities", "energy drinks", "lucozade");  // 2026-12-28 · 3 players · sugary energy drink brand
+crowdAlias("Name an orthodontic appliance", "power chain", "chain|elastic chain");  // 2026-12-28 · 3 players · same appliance
+crowdAlias("Name a respiratory tract infection", "paracoccidioidomycosis", "paracoccidiodes|paracoccidioides");  // 2026-12-28 · 3 players · organism name
+crowdAlias("Name a renal or acid-base physiology term", "renal pyramid", "pyramid");  // 2026-12-28 · 3 players · same structure
+crowdAlias("Name a rehabilitation or physical medicine (PM&R) term", "cryotherapy", "ice");  // 2026-12-28 · 3 players · plain English
+crowdAlias("Name a gastrointestinal test or procedure", "ct abdomen", "ct|ct scan");  // 2026-12-28 · 3 players · CT
+crowdAlias("Name a healthy habit", "brushing teeth", "toothbrushing|tooth brushing");  // 2026-12-28 · 3 players · same habit
+crowdAlias("Name a reason people visit the dentist", "cleaning", "tartar|tartar removal");  // 2026-12-28 · 3 players · tartar = calculus, removed at cleaning
+crowdAlias("Name a cause of a chipped or broken tooth", "molar incisor hypomineralization", "mih");  // 2026-12-28 · 2 players · abbreviation
+crowdAlias("Name a cause of granulomatous inflammation", "chronic granulomatous disease", "nadph deficiency|nadph oxidase deficiency");  // 2026-12-28 · 2 players · CGD = NADPH oxidase deficiency
+crowdAlias("Name a cause of hypercalcemia", "renal cell carcinoma", "rcc");  // 2026-12-28 · 2 players · abbreviation
+crowdAlias("Name a cause of hypercalcemia", "multiple myeloma", "myeloma|mm");  // 2026-12-28 · 4 players · same entity
+crowdAlias("Name a cause of hyperkalemia", "potassium supplements", "exogenous potassium");  // 2026-12-28 · 2 players · same thing
+crowdAlias("Name a cause of hypercalcemia", "familial hypocalciuric hypercalcemia", "fhh");  // 2026-12-28 · 2 players · abbreviation
+crowdAlias("Name a cause of crooked teeth", "periodontal disease", "periodontitis");  // 2026-12-28 · 2 players · same entity
+crowdAlias("Name a cause of crooked teeth", "supernumerary teeth", "hyperdontia");  // 2026-12-28 · 2 players · same entity
+crowdAlias("Name a cause of hypoglycemia", "starvation", "malnourishment|malnutrition");  // 2026-12-28 · 2 players · same mechanism
+crowdAlias("Name a cause of hypoglycemia", "missed meal", "no eat|not eating");  // 2026-12-28 · 2 players · plain English
+crowdAlias("Name a cause of hypoglycemia", "von gierke disease", "von geirkes|von gierkes");  // 2026-12-28 · 2 players · misspelling
+crowdAlias("Name a cause of hypokalemia", "primary hyperaldosteronism", "aldosterone excess|hyperaldosterone|hyperaldosteronism");  // 2026-12-28 · 4 players · same entity
+crowdAlias("Name a cause of hypokalemia", "bartter syndrome", "barter|bartter|bartters");  // 2026-12-28 · 2 players · misspelling
+crowdAlias("Name a cause of hypokalemia", "low potassium intake", "fasting");  // 2026-12-28 · 2 players · low intake
+crowdAlias("Name a cause of hyponatremia", "kidney failure", "chronic kidney disease|ckd");  // 2026-12-28 · 4 players · renal failure
+crowdAlias("Name a cause of hyponatremia", "hyperglycemia", "diabetic ketoacidosis|dka");  // 2026-12-28 · 2 players · translocational hyponatremia from hyperglycemia
+crowdAlias("Name a cause of hyponatremia", "psychogenic polydipsia", "water intake|excess water intake");  // 2026-12-28 · 2 players · same thing
+crowdAlias("Name a cause of crooked teeth", "tooth loss", "extractions|extraction|tooth extraction");  // 2026-12-28 · 4 players · tooth loss from extraction -> drift
+crowdAlias("Name a cause of hives or angioedema", "arbs", "losartan");  // 2026-12-28 · 2 players · ARB
+crowdAlias("Name a cause of bleeding gums", "poor oral hygiene", "neglecting teeth|not brushing");  // 2026-12-28 · 2 players · plain-English poor oral hygiene
+crowdAlias("Name a cause of dry mouth", "cannabis", "edibles");  // 2026-12-28 · 1 player · cannabis edibles
+crowdAlias("Name a cause of mouth sores", "crohn disease", "chrons");  // 2026-12-28 · 1 player · misspelling
+crowdAlias("Name a common reason for a primary care visit", "itching", "itchy butt|pruritus ani");  // 2026-12-28 · 1 player · itching
+crowdAlias("Name a dental procedure", "resin infiltration", "icon|icon resin infiltration");  // 2026-12-28 · 1 player · ICON = resin infiltration brand
+crowdAlias("Name a drug name stem (a suffix or prefix like -pril)", "-gliflozin", "flozin");  // 2026-12-28 · 1 player · same stem
+crowdAlias("Name a feature of Down syndrome", "developmental delay", "developmental issues");  // 2026-12-28 · 1 player · plain English
+crowdAlias("Name a food or drink that causes cavities", "potato chips", "lays");  // 2026-12-28 · 1 player · chip brand
+crowdAlias("Name a lung disease", "hypersensitivity pneumonitis", "extrinsic allergic alevolitis|extrinsic allergic alveolitis");  // 2026-12-28 · 1 player · synonym
+crowdAlias("Name a medical condition that changes dental treatment", "radiation therapy", "radio therapy|radiotherapy");  // 2026-12-28 · 1 player · same thing
+crowdAlias("Name a nutrient deficiency disease", "rickets", "rhicits");  // 2026-12-28 · 1 player · misspelling
+crowdAlias("Name a pulmonary function test or lung procedure", "chest tube", "thoracostomy|tube thoracostomy");  // 2026-12-28 · 1 player · same procedure
+crowdAlias("Name a respiratory tract infection", "aspergillosis", "aspergillus fumigatus");  // 2026-12-28 · 1 player · organism name
+crowdAlias("Name a respiratory tract infection", "pneumocystis pneumonia", "pneumocystitis");  // 2026-12-28 · 1 player · misspelling
+crowdAlias("Name a respiratory tract infection", "pneumonic plague", "yersinia pestis");  // 2026-12-28 · 1 player · organism name
+crowdAlias("Name a way to prevent cavities", "limiting sugar", "dont eat sugar");  // 2026-12-28 · 1 player · plain English
+crowdAlias("Name a way to prevent cavities", "rinse with water after eating", "water rinse");  // 2026-12-28 · 1 player · same habit
+crowdAlias("Name an environmental or wilderness injury or illness", "coccidioidomycosis", "coccidioides");  // 2026-12-28 · 1 player · organism name
+crowdAlias("Name something to teach new parents about newborn care", "bulb syringe", "bulb suction");  // 2026-12-28 · 1 player · same thing

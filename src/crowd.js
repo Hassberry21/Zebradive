@@ -12451,3 +12451,81 @@ crowd("Name a gastrointestinal test or procedure", 90, "pringle maneuver|pringle
 crowd("Name a gastrointestinal test or procedure", 97, "ileocecal resection|ileocecectomy|ileocectomy");  // 2026-12-29 · 1 player · bowel resection
 crowd("Name a cause of low back pain", 87, "somatic dysfunction|lumbar somatic dysfunction");  // 2026-12-29 · 2 players · osteopathic diagnosis
 crowd("Name a cause of leg pain", 71, "trauma|leg injury");  // 2026-12-29 · 2 players · injury
+
+// ===== 2026-12-30 nightly review =====
+crowd("Name a drug that causes itching", 66, "methotrexate|mtx");  // 2026-12-30 · 4 players · pruritus in FDA labeling
+crowd("Name a drug with lung or breathing side effects", 68, "carvedilol|coreg");  // 2026-12-30 · 4 players · nonselective beta blocker, bronchospasm
+crowd("Name a drug with lung or breathing side effects", 87, "alprazolam|xanax");  // 2026-12-30 · 1 player · benzodiazepine respiratory depression
+crowd("Name an operating room or surgical term", 93, "tissue plane|plane|surgical plane|dissection plane");  // 2026-12-30 · 3 players · standard dissection term
+crowd("Name an operating room or surgical term", 97, "cranioplasty");  // 2026-12-30 · 1 player · skull reconstruction procedure
+crowd("Name an endodontic term", 90, "cementum");  // 2026-12-30 · 3 players · root tissue; cdj landmark in endodontics
+crowd("Name a public health program, agency or intervention", 96, "european medicines agency|ema");  // 2026-12-30 · 1 player · EU drug regulator, like FDA
+crowd("Name a public health program, agency or intervention", 96, "health products regulatory authority|hpra");  // 2026-12-30 · 1 player · Irish medicines regulator
+crowd("Name a public health program, agency or intervention", 96, "care quality commission|cqc");  // 2026-12-30 · 1 player · English health and care regulator
+crowd("Name a sign of drug or alcohol intoxication", 64, "glassy eyes|glossy eyes|glazed eyes");  // 2026-12-30 · 6 players · classic intoxication sign
+crowd("Name a cause of pleural effusion", 65, "pericarditis|pleuropericarditis");  // 2026-12-30 · 3 players · pericarditis with pleural effusion
+crowd("Name a drug that causes hallucinations", 73, "lorazepam|ativan");  // 2026-12-30 · 3 players · hallucinations in labeling (paradoxical reactions)
+crowd("Name a drug that causes hallucinations", 87, "fentanyl");  // 2026-12-30 · 1 player · opioid; hallucinations reported
+crowd("Name a cause of microcephaly", 92, "warfarin|fetal warfarin syndrome|warfarin embryopathy");  // 2026-12-30 · 2 players · fetal warfarin syndrome CNS defects
+crowd("Name a cause of nausea and vomiting", 88, "annular pancreas");  // 2026-12-30 · 2 players · duodenal obstruction, vomiting
+crowd("Name a body part that comes in pairs", 83, "greater trochanters|greater trochanter");  // 2026-12-30 · 2 players · one on each femur
+crowd("Name a birth defect or congenital anomaly", 92, "bicuspid aortic valve|bav");  // 2026-12-30 · 1 player · most common congenital heart defect
+crowd("Name a birth defect or congenital anomaly", 92, "dentinogenesis imperfecta");  // 2026-12-30 · 1 player · hereditary dentin defect
+crowd("Name a cause of an enlarged liver", 94, "dengue|dengue fever");  // 2026-12-30 · 2 players · hepatomegaly is a WHO dengue warning sign
+crowd("Name a condition with \"syndrome\" in its name", 90, "auto brewery syndrome|auto-brewery syndrome|gut fermentation syndrome");  // 2026-12-30 · 1 player · real syndrome
+crowd("Name a dental brand or company", 96, "dycal");  // 2026-12-30 · 1 player · Dentsply calcium hydroxide liner brand
+crowd("Name a dental school", 89, "university of baguio school of dentistry|university of baguio");  // 2026-12-30 · 1 player · Philippine dental school
+crowd("Name a hemostasis or coagulation term", 96, "apixaban|eliquis|eloquis");  // 2026-12-30 · 1 player · factor Xa inhibitor anticoagulant
+crowd("Name a drug that causes nausea or vomiting", 82, "glucagon");  // 2026-12-30 · 1 player · nausea/vomiting common in labeling
+crowd("Name a drug that causes itching", 86, "cetirizine|zyrtec");  // 2026-12-30 · 1 player · FDA 2025 warning: pruritus after stopping
+crowd("Name a drug that causes tachycardia", 87, "brompheniramine");  // 2026-12-30 · 1 player · anticholinergic antihistamine
+crowd("Name a reason someone goes to the ER", 88, "deep neck infection|deep neck space infection|deep space infection");  // 2026-12-30 · 1 player · airway-threatening emergency
+crowd("Name an eye or ENT exam or test", 96, "holmgren wool test|holmgren test|hongren wool test");  // 2026-12-30 · 1 player · color vision test
+crowdAlias("Name an eye or ENT exam or test", "tonometry", "glaucoma test|glaucoma pressure test");  // 2026-12-30 · 4 players · same as tonometry
+crowdAlias("Name an eye or ENT exam or test", "pupillary light reflex", "light reflex");  // 2026-12-30 · 3 players · same as pupillary light reflex
+crowdAlias("Name a sexually transmitted infection", "syphilis", "sifilis|siphalis");  // 2026-12-30 · 4 players · same as syphilis
+crowdAlias("Name a dental procedure", "silver diamine fluoride application", "sdf");  // 2026-12-30 · 3 players · same as silver diamine fluoride application
+crowdAlias("Name a critical care (ICU) term", "code status", "dni|do not intubate");  // 2026-12-30 · 3 players · same as code status
+crowdAlias("Name an operating room or surgical term", "asepsis", "sterility");  // 2026-12-30 · 3 players · same as asepsis
+crowdAlias("Name a condition needing antibiotic prophylaxis before dental work", "severe immunosuppression", "immunosuppression");  // 2026-12-30 · 3 players · same as severe immunosuppression
+crowdAlias("Name a public health program, agency or intervention", "state health department", "department of public health");  // 2026-12-30 · 3 players · same as state health department
+crowdAlias("Name a symptom of low blood sugar", "loss of consciousness", "unconscious");  // 2026-12-30 · 3 players · same as loss of consciousness
+crowdAlias("Name a cause of thrombocytopenia", "ttp", "thrombotic thrombocytopenia");  // 2026-12-30 · 1 player · same as ttp
+crowdAlias("Name a periodontal term or condition", "periodontal ligament", "ligament");  // 2026-12-30 · 3 players · same as periodontal ligament
+crowdAlias("Name a drug that comes in an extended-release form", "aspirin er", "aspirin|asprin");  // 2026-12-30 · 1 player · same as aspirin er
+crowdAlias("Name a cause of hyperkalemia", "blood transfusion", "transfusion");  // 2026-12-30 · 2 players · same as blood transfusion
+crowdAlias("Name a cause of hyperkalemia", "type 4 renal tubular acidosis", "rta 4|rta type 4");  // 2026-12-30 · 2 players · same as type 4 renal tubular acidosis
+crowdAlias("Name a cause of an enlarged liver", "right heart failure", "rhf");  // 2026-12-30 · 2 players · same as right heart failure
+crowdAlias("Name a cause of an enlarged liver", "brucellosis", "bruciella|brucella");  // 2026-12-30 · 1 player · same as brucellosis
+crowdAlias("Name a cause of an enlarged liver", "schistosomiasis", "schistosoma");  // 2026-12-30 · 1 player · same as schistosomiasis
+crowdAlias("Name a cause of meningitis or encephalitis", "eastern equine encephalitis", "equine encephalitis");  // 2026-12-30 · 2 players · same as eastern equine encephalitis
+crowdAlias("Name a cause of meningitis or encephalitis", "epstein barr virus", "mono|mononucleosis|infectious mononucleosis");  // 2026-12-30 · 2 players · same as epstein barr virus
+crowdAlias("Name a cause of microcephaly", "fetal alcohol syndrome", "alcohol abuse");  // 2026-12-30 · 2 players · same as fetal alcohol syndrome
+crowdAlias("Name a cause of mouth sores", "iron deficiency", "low iron");  // 2026-12-30 · 2 players · same as iron deficiency
+crowdAlias("Name a cause of mouth sores", "sodium lauryl sulfate", "sls");  // 2026-12-30 · 2 players · same as sodium lauryl sulfate
+crowdAlias("Name a cause of muscle weakness", "peripheral neuropathy", "neuropathy|nerve damage");  // 2026-12-30 · 4 players · same as peripheral neuropathy
+crowdAlias("Name a cause of muscle weakness", "sarcopenia", "old age");  // 2026-12-30 · 2 players · same as sarcopenia
+crowdAlias("Name a cause of nausea and vomiting", "concussion", "brain injury");  // 2026-12-30 · 2 players · same as concussion
+crowdAlias("Name a cause of nausea and vomiting", "kidney stones", "nephrolithiasis");  // 2026-12-30 · 2 players · same as kidney stones
+crowdAlias("Name a cause of nausea and vomiting", "radiation therapy", "radiotherapy");  // 2026-12-30 · 2 players · same as radiation therapy
+crowdAlias("Name a cause of neck pain", "neck fracture", "fracture");  // 2026-12-30 · 2 players · same as neck fracture
+crowdAlias("Name a cause of neck pain", "spinal tumor", "tumor");  // 2026-12-30 · 2 players · same as spinal tumor
+crowdAlias("Name a cause of nephrotic syndrome", "fsgs", "focal glomerular sclerosis");  // 2026-12-30 · 2 players · same as fsgs
+crowdAlias("Name a cause of metabolic acidosis or alkalosis", "kidney failure", "kidney disease");  // 2026-12-30 · 2 players · same as kidney failure
+crowdAlias("Name a cause of metabolic acidosis or alkalosis", "diabetic ketoacidosis", "ketoacidosis");  // 2026-12-30 · 2 players · same as diabetic ketoacidosis
+crowdAlias("Name a birth defect or congenital anomaly", "congenital cataract", "cataract");  // 2026-12-30 · 1 player · same as congenital cataract
+crowdAlias("Name a cause of hypopigmentation or white skin patches", "tinea versicolor", "malassezia furfur|furfur");  // 2026-12-30 · 2 players · same as tinea versicolor
+crowdAlias("Name a dosage form that should not be crushed", "soft gel capsules", "softgel|softgels");  // 2026-12-30 · 1 player · same as soft gel capsules
+crowdAlias("Name a drug that causes hyperkalemia", "arbs", "valsartan");  // 2026-12-30 · 1 player · ARB, same as arbs
+crowdAlias("Name a healthcare profession", "gastroenterologist", "gastrointestinologist");  // 2026-12-30 · 1 player · same as gastroenterologist
+crowdAlias("Name a hemostasis or coagulation term", "factor x", "coagulation 10|coagulation factor 10");  // 2026-12-30 · 1 player · same as factor x
+crowdAlias("Name a hemostasis or coagulation term", "hemophilia c", "factor xi deficiency|xi factor definincy|xi factor deficiency");  // 2026-12-30 · 1 player · same as hemophilia c
+crowdAlias("Name a hemostasis or coagulation term", "glanzmann thrombasthenia", "thrombasthenia");  // 2026-12-30 · 1 player · same as glanzmann thrombasthenia
+crowdAlias("Name a hemostasis or coagulation term", "virchow triad", "virckow");  // 2026-12-30 · 1 player · same as virchow triad
+crowdAlias("Name a hemostasis or coagulation term", "von willebrand disease", "von wilibrand");  // 2026-12-30 · 1 player · same as von willebrand disease
+crowdAlias("Name a lymphatic structure or lymph node group", "jugulodigastric node", "jd node");  // 2026-12-30 · 1 player · same as jugulodigastric node
+crowdAlias("Name an eye or ENT exam or test", "smell identification test", "olfactory smell test|olfactory test");  // 2026-12-30 · 1 player · same as smell identification test
+crowdAlias("Name an eye or ENT exam or test", "rinne test", "reinners");  // 2026-12-30 · 1 player · same as rinne test
+crowdAlias("Name a respiratory physiology term", "methemoglobin", "methemoglobinemia|methglobinemia");  // 2026-12-30 · 1 player · same as methemoglobin
+crowdAlias("Name a type of dental crown", "porcelain fused to metal", "porcelain fused to gold|porcelein fused to gold|porcelein fused to metal");  // 2026-12-30 · 2 players · same as porcelain fused to metal
+crowdAlias("Name a way to prevent medication errors", "no interruptions", "distraction free zone|no interruption zone");  // 2026-12-30 · 1 player · same as no interruptions

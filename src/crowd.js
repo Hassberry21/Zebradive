@@ -12690,3 +12690,99 @@ crowdAlias("Name a medical imaging test", "lateral cephalogram", "lateral cephal
 crowdAlias("Name a step in a filling, crown or root canal procedure", "cleaning and shaping", "step down|step back|crown down");  // 2027-01-01 · 1 player · canal shaping techniques
 crowdAlias("Name a cause of pericarditis", "viral infection", "viral illness");  // 2027-01-01 · 2 players · same
 crowdAlias("Name a cause of pericarditis", "streptococcus", "strep pyogenes");  // 2027-01-01 · 2 players · listed as streptococcus pyogenes
+crowdAlias("Name a muscle or musculoskeletal physiology term", "neuromuscular junction", "synapse");  // 2027-01-02 · 4 players · the muscle synapse
+crowdAlias("Name a muscle or musculoskeletal physiology term", "stretch reflex", "reflex");  // 2027-01-02 · 4 players · muscle reflex = stretch reflex
+crowdAlias("Name a cause of hypercalcemia", "vitamin d toxicity", "hypervitaminosis");  // 2027-01-02 · 3 players · vitamin D/A excess
+crowdAlias("Name a cause of tinnitus", "head injury", "tbi");  // 2027-01-02 · 3 players · same
+crowdAlias("Name a drug that commonly causes allergic reactions or anaphylaxis", "monoclonal antibodies", "humira");  // 2027-01-02 · 3 players · adalimumab is a monoclonal antibody
+crowdAlias("Name a chronic disease", "hepatitis b", "hep b");  // 2027-01-02 · 3 players · abbreviation
+crowd("Name a muscle or musculoskeletal physiology term", 89, "levator scapulae");  // 2027-01-02 · 3 players · muscle name
+crowdAlias("Name a cause of ascites", "cancer", "tumor");  // 2027-01-02 · 3 players · malignant ascites
+crowd("Name a famous person in medical history", 84, "charles mcburney|mcburney");  // 2027-01-02 · 3 players · surgeon, McBurney point
+crowd("Name an endocrine or reproductive physiology term", 90, "hypothalamus");  // 2027-01-02 · 3 players · master endocrine regulator
+crowdAlias("Name a problem with dentures", "broken denture", "break");  // 2027-01-02 · 3 players · same
+crowdAlias("Name an oral health problem common in older adults", "oral cancer", "cancer");  // 2027-01-02 · 3 players · same
+crowdAlias("Name a risk factor for depression", "seasonal lack of sunlight", "weather");  // 2027-01-02 · 3 players · seasonal
+crowd("Name a cause of skin hyperpigmentation", 90, "congenital adrenal hyperplasia|adrenal hyperplasia|cah");  // 2027-01-02 · 3 players · high ACTH in classic CAH
+crowdAlias("Name a workplace hazard for dental professionals", "hiv", "hiv exposure");  // 2027-01-02 · 3 players · same
+crowd("Name a vascular surgery procedure", 88, "coil embolization|coiling|embolization");  // 2027-01-02 · 3 players · endovascular embolization
+crowdAlias("Name a cause of tinnitus", "acoustic neuroma", "nf2");  // 2027-01-02 · 3 players · NF2 causes vestibular schwannomas
+crowdAlias("Name a dental diagnostic test", "ct scan", "ct");  // 2027-01-02 · 3 players · abbreviation
+crowdAlias("Name a cause of disseminated intravascular coagulation (DIC)", "snake bite", "venom");  // 2027-01-02 · 2 players · envenomation
+crowdAlias("Name a cause of pericarditis", "chest trauma", "gsw");  // 2027-01-02 · 2 players · penetrating trauma
+crowdAlias("Name a cause of disseminated intravascular coagulation (DIC)", "postpartum hemorrhage", "pph");  // 2027-01-02 · 2 players · abbreviation
+crowdAlias("Name a cause of ascites", "meigs syndrome", "miegs");  // 2027-01-02 · 2 players · misspelling
+crowdAlias("Name a cause of nosebleeds", "nasal trauma", "fracture");  // 2027-01-02 · 2 players · nasal fracture
+crowdAlias("Name a cause of seizures", "head injury", "head trauma");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of seizures", "head injury", "brain trauma");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of seizures", "brain tumor", "pilocytic astrocytoma");  // 2027-01-02 · 2 players · brain tumor type
+crowdAlias("Name a cause of short stature", "inhaled corticosteroids", "asthma");  // 2027-01-02 · 2 players · listed as severe asthma
+crowdAlias("Name a cause of short stature", "growth hormone deficiency", "gh");  // 2027-01-02 · 2 players · GH deficiency
+crowdAlias("Name a cause of short stature", "nutritional rickets", "osteomalacia");  // 2027-01-02 · 2 players · osteomalacia of growing bone = rickets
+crowdAlias("Name a cause of shortness of breath", "metabolic acidosis", "acidosis");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of shortness of breath", "coronary artery disease", "angina");  // 2027-01-02 · 2 players · anginal dyspnea
+crowdAlias("Name a cause of shortness of breath", "pulmonary vasculitis", "egpa");  // 2027-01-02 · 2 players · EGPA is a pulmonary vasculitis
+crowdAlias("Name a cause of shortness of breath", "heart failure", "hfref");  // 2027-01-02 · 2 players · HF subtype
+crowdAlias("Name a cause of shortness of breath", "arrhythmia", "tachycardia");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of shortness of breath", "tetralogy of fallot", "tof");  // 2027-01-02 · 2 players · abbreviation
+crowdAlias("Name a cause of shoulder pain", "fracture", "broken bone");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of shoulder pain", "shoulder instability", "subluxation");  // 2027-01-02 · 2 players · partial dislocation
+crowdAlias("Name a cause of secondary hypertension", "kidney disease", "renal insufficiency");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of secondary hypertension", "kidney disease", "renal failure");  // 2027-01-02 · 2 players · same
+crowd("Name a cause of secondary hypertension", 83, "neuroblastoma");  // 2027-01-02 · 2 players · catecholamine-secreting tumor
+crowdAlias("Name a cause of secondary hypertension", "pregnancy", "hellp");  // 2027-01-02 · 2 players · preeclampsia variant
+crowdAlias("Name a cause of secondary hypertension", "hyperthyroidism", "graves disease");  // 2027-01-02 · 2 players · cause of hyperthyroidism
+crowdAlias("Name a cause of interstitial lung disease", "bleomycin", "chemotherapy");  // 2027-01-02 · 2 players · chemo-induced ILD (bleomycin listed)
+crowd("Name a cause of secondary hypertension", 66, "medications|drugs|drug induced|drug|medication");  // 2027-01-02 · 6 players · drug-induced hypertension
+crowd("Name a cause of sore throat", 57, "herpes simplex|herpes|hsv|herpetic pharyngitis");  // 2027-01-02 · 2 players · HSV pharyngitis
+crowdAlias("Name a cause of ST elevation", "left ventricular hypertrophy", "hypertrophic cardiomyopathy");  // 2027-01-02 · 2 players · LVH pattern
+crowd("Name a cause of ST elevation", 91, "methamphetamine|meth|amphetamines");  // 2027-01-02 · 2 players · vasospasm/MI
+crowdAlias("Name a cause of ST elevation", "hyperkalemia", "potassium");  // 2027-01-02 · 2 players · hyperkalemia
+crowdAlias("Name a cause of ST elevation", "spontaneous coronary artery dissection", "scad");  // 2027-01-02 · 2 players · abbreviation
+crowdAlias("Name a cause of stroke", "high blood pressure", "blood pressure");  // 2027-01-02 · 2 players · hypertension
+crowdAlias("Name a cause of sudden cardiac death", "aortic dissection", "aneurysm");  // 2027-01-02 · 2 players · ruptured aortic aneurysm listed
+crowdAlias("Name a cause of sudden cardiac death", "coronary artery disease", "atherosclerosis");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of sudden cardiac death", "commotio cordis", "blunt force");  // 2027-01-02 · 2 players · blunt chest impact
+crowdAlias("Name a cause of sudden cardiac death", "commotio cordis", "blunt trauma");  // 2027-01-02 · 2 players · blunt chest impact
+crowdAlias("Name a cause of sudden cardiac death", "takotsubo cardiomyopathy", "broken heart disease");  // 2027-01-02 · 2 players · broken heart syndrome
+crowdAlias("Name a cause of sudden cardiac death", "myocardial rupture", "free wall rupture");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of sudden cardiac death", "takotsubo cardiomyopathy", "heartbreak");  // 2027-01-02 · 2 players · broken heart syndrome
+crowdAlias("Name a cause of sudden cardiac death", "lightning strike", "lighting");  // 2027-01-02 · 2 players · misspelling
+crowdAlias("Name a cause of sudden cardiac death", "aortic stenosis", "stenosis");  // 2027-01-02 · 2 players · aortic stenosis
+crowdAlias("Name a cause of sudden cardiac death", "aortic dissection", "triple a");  // 2027-01-02 · 2 players · ruptured AAA listed
+crowdAlias("Name a cause of sudden cardiac death", "myocardial rupture", "ventricular wall rupture");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of sudden cardiac death", "acute myocardial infarction", "widow maker");  // 2027-01-02 · 2 players · LAD MI
+crowdAlias("Name a cause of skin hyperpigmentation", "tinea versicolor", "malessia");  // 2027-01-02 · 2 players · Malassezia
+crowdAlias("Name a cause of thrombocytopenia", "heparin", "lovenox");  // 2027-01-02 · 2 players · enoxaparin
+crowd("Name a cause of hypotonia in an infant (floppy baby)", 90, "vitamin b12 deficiency|b12 deficiency|b12");  // 2027-01-02 · 2 players · infantile B12 deficiency
+crowdAlias("Name a cause of skin hyperpigmentation", "cushing disease", "excess acth");  // 2027-01-02 · 2 players · ACTH excess
+crowdAlias("Name a cause of pericarditis", "staphylococcus aureus", "mrsa");  // 2027-01-02 · 2 players · S. aureus
+crowdAlias("Name a cause of thrombocytopenia", "hus", "hemolytic uremia");  // 2027-01-02 · 2 players · HUS
+crowdAlias("Name a cause of thrombocytopenia", "itp", "idiopathic");  // 2027-01-02 · 2 players · ITP
+crowdAlias("Name a cause of thrombocytopenia", "cirrhosis", "liver disease");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of skin hyperpigmentation", "diabetes", "diabetes mellitus");  // 2027-01-02 · 2 players · same
+crowdAlias("Name a cause of muscle cramps", "overexertion", "excessive workout");  // 2027-01-02 · 1 player · same
+crowd("Name a cause of skin hyperpigmentation", 95, "congenital erythropoietic porphyria|cep|gunther disease");  // 2027-01-02 · 1 player · hyperpigmentation in CEP
+crowd("Name a cause of tinnitus", 96, "cerebral venous sinus thrombosis|venous sinus thrombosis|cvst");  // 2027-01-02 · 1 player · pulsatile tinnitus
+crowdAlias("Name a cause of tinnitus", "antidepressants", "wellbutrin");  // 2027-01-02 · 1 player · bupropion; tinnitus in label
+crowdAlias("Name a cause of wheezing", "chemical irritants", "paint fumes");  // 2027-01-02 · 1 player · fumes
+crowdAlias("Name a dental procedure", "crown lengthening", "gummy smile surgery");  // 2027-01-02 · 1 player · esthetic crown lengthening
+crowdAlias("Name a dental procedure", "root canal", "warm lateral condensation");  // 2027-01-02 · 1 player · obturation technique
+crowdAlias("Name a drug class", "tnf inhibitors", "anti tumor necrosis factor");  // 2027-01-02 · 1 player · same
+crowdAlias("Name a drug that causes weight loss", "orforglipron", "foundayo");  // 2027-01-02 · 1 player · FDA brand name (2026)
+crowdAlias("Name a drug that commonly causes allergic reactions or anaphylaxis", "monoclonal antibodies", "mepolizumab");  // 2027-01-02 · 1 player · monoclonal antibody
+crowdAlias("Name a lysosomal storage disease", "niemann pick", "neil pickman");  // 2027-01-02 · 1 player · misspelling
+crowdAlias("Name a muscle or musculoskeletal physiology term", "dihydropyridine receptor", "calcium channels");  // 2027-01-02 · 1 player · L-type calcium channel
+crowdAlias("Name a muscle or musculoskeletal physiology term", "excitation-contraction coupling", "contraction couojg");  // 2027-01-02 · 1 player · misspelling
+crowd("Name a muscle or musculoskeletal physiology term", 95, "fiber type grouping");  // 2027-01-02 · 1 player · reinnervation histology
+crowd("Name a muscle or musculoskeletal physiology term", 95, "flexion");  // 2027-01-02 · 1 player · joint movement
+crowd("Name a muscle or musculoskeletal physiology term", 95, "inferior rectus");  // 2027-01-02 · 1 player · muscle name
+crowd("Name a muscle or musculoskeletal physiology term", 95, "levator labii superioris");  // 2027-01-02 · 1 player · muscle name
+crowd("Name a muscle or musculoskeletal physiology term", 95, "repolarization");  // 2027-01-02 · 1 player · action potential phase
+crowd("Name a muscle or musculoskeletal physiology term", 95, "tendinitis|tendonitis");  // 2027-01-02 · 1 player · tendon inflammation
+crowdAlias("Name a piece of equipment in a dental office", "nitrous system", "nitrious oxide cylinder");  // 2027-01-02 · 1 player · nitrous oxide
+crowdAlias("Name a vascular surgery procedure", "first rib resection", "first rib removal");  // 2027-01-02 · 1 player · same
+crowdAlias("Name a workplace hazard for dental professionals", "cuts", "burs");  // 2027-01-02 · 1 player · bur injury
+crowdAlias("Name an endocrine or reproductive physiology term", "decidualization", "deciduation");  // 2027-01-02 · 1 player · misspelling
+crowdAlias("Name an occupational lung exposure or disease", "lung cancer", "adenocarcinoma");  // 2027-01-02 · 1 player · lung cancer type
+crowdAlias("Name an oral health problem common in older adults", "loss of vertical dimension", "loss of vdo");  // 2027-01-02 · 1 player · abbreviation
